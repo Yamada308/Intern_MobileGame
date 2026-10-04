@@ -46,6 +46,15 @@ public class ResultTextController : MonoBehaviour
     // 外部から爽やかさ読み込み用
     public int AddRefreshness => refreshness;
 
+    // 合計数値をリセットする
+    public void ResetStats()
+    {
+        sweetness = 0;
+        stimulus = 0;
+        refreshness = 0;
+        UpdateText(); // 値が変わったら表示も更新
+    }
+
 
     // プログラムから甘さを変えるメソッド
     public void SetSweetness(int value)

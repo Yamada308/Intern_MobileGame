@@ -106,7 +106,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\u7518\u3055 3\n\u523A\u6FC0 3"
+  m_text: "\u7518\u3055 3\n\u523A\u6FC0 4"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 67300cce40de92446b5773d1815fb950, type: 2}
   m_sharedMaterial: {fileID: -8161868471897154460, guid: 67300cce40de92446b5773d1815fb950, type: 2}
@@ -287,5 +287,5 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TaskData
   requestSweetness: 3
-  requestStimulation: 3
+  requestStimulation: 4
   requestRefreshness: 0

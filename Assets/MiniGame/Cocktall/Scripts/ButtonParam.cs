@@ -8,10 +8,12 @@ public class ButtonParam : MonoBehaviour
     [SerializeField][Header("爽やかさ")] private int buttonParamRefreshness = 0; // 爽やかさ
 
     [Header("材料の色")]
-    [SerializeField] private Vector4 DrinkColor = new Vector4(0.0f, 0.0f, 0.0f, 0.0f);
+    [SerializeField] private Color DrinkColor = new Color(0.0f, 0.0f, 0.0f, 0.0f);
 
     // 外部から数値を参照するためのプロパティ
     public int Sweetness => buttonParamSweetness;
     public int Stimulus => buttonParamStimulus;
     public int Refreshness => buttonParamRefreshness;
+
+    public Color GetColor => DrinkColor;
 }

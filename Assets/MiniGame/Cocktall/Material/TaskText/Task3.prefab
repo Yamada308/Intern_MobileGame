@@ -10,6 +10,10 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 987261455628684259, guid: a1c2d2a189dd0aa48865d5359f60240e, type: 3}
       propertyPath: requestSweetness
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 987261455628684259, guid: a1c2d2a189dd0aa48865d5359f60240e, type: 3}
+      propertyPath: requestRefreshness
       value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 987261455628684259, guid: a1c2d2a189dd0aa48865d5359f60240e, type: 3}
@@ -18,7 +22,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8012686570972380304, guid: a1c2d2a189dd0aa48865d5359f60240e, type: 3}
       propertyPath: m_text
-      value: "\u723D\u3084\u304B\u3055 3\n\u7518\u3055 3"
+      value: "\u7518\u3055 4\n\u723D\u3084\u304B\u3055 3"
       objectReference: {fileID: 0}
     - target: {fileID: 8012686570972380304, guid: a1c2d2a189dd0aa48865d5359f60240e, type: 3}
       propertyPath: m_fontStyle

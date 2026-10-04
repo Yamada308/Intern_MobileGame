@@ -10,7 +10,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 488353008173948898, guid: 3aa9e7534d25c004faa444894c016b80, type: 3}
       propertyPath: m_text
-      value: "\u723D\u3084\u304B\u3055 3\n\u523A\u6FC0 3"
+      value: "\u523A\u6FC0 3\n\u723D\u3084\u304B\u3055 4"
       objectReference: {fileID: 0}
     - target: {fileID: 1291024345300336292, guid: 3aa9e7534d25c004faa444894c016b80, type: 3}
       propertyPath: m_LocalPosition.x
@@ -62,6 +62,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7225823921814415505, guid: 3aa9e7534d25c004faa444894c016b80, type: 3}
       propertyPath: requestRefreshness
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 7225823921814415505, guid: 3aa9e7534d25c004faa444894c016b80, type: 3}
+      propertyPath: requestStimulation
       value: 3
       objectReference: {fileID: 0}
     m_RemovedComponents: []
