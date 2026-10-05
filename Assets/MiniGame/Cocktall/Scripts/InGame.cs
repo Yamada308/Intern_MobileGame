@@ -20,7 +20,7 @@ public class InGame : MonoBehaviour
 
 
     // 入れたドリンクの数を計算
-    int DrinkCount = 0;
+    int drinkCount = 0;
 
     bool isResult = false;
 
@@ -77,7 +77,7 @@ public class InGame : MonoBehaviour
         }
 
         // 目標達成できずに入れたドリンクの数が3以上なら失敗でリセット
-        else if (DrinkCount >= 3)
+        else if (drinkCount >= 3)
         {
             StartCoroutine(FailureReset());
         }
@@ -87,19 +87,19 @@ public class InGame : MonoBehaviour
     // 入れたドリンクの数を増やす
     public void AddDrinkCount()
     {
-        DrinkCount++;
+        drinkCount++;
     }
 
     // 入れたドリンクの数を返す
     public int GetDrinkCount()
     {
-        return DrinkCount;
+        return drinkCount;
     }
 
     // 入れたドリンクの数をリセット
     public void ResetDrinkCount()
     {
-        DrinkCount = 0;
+        drinkCount = 0;
     }
 
     // 成功でリセット

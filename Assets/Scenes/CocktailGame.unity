@@ -2732,11 +2732,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 69d4a019c5c6f894db719cace95511bd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InGameUIController
-  CharacterPrefabs:
+  characterPrefabs:
   - {fileID: 8471698314594380541, guid: 9a94f860ddeb26445b15277c3317db0b, type: 3}
   - {fileID: 8229929220379761337, guid: d11a1e7181d611d40a1d057837e0e822, type: 3}
   - {fileID: 1720637174292207996, guid: 41c19e336a64ad44d9c2c1063b1da420, type: 3}
-  TaskTextPrefabs:
+  taskTextPrefabs:
   - {fileID: 1535008790929703087, guid: 3aa9e7534d25c004faa444894c016b80, type: 3}
   - {fileID: 8987302347371570141, guid: a1c2d2a189dd0aa48865d5359f60240e, type: 3}
   - {fileID: 8946440086683486343, guid: 1d72e15445d3a7243b7d870ace0638a9, type: 3}

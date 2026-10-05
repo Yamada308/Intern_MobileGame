@@ -4,9 +4,9 @@ public class InGameUIController : MonoBehaviour
 {
 
     // インスペクターで使用するキャラクターを登録する
-    [SerializeField] public GameObject[] CharacterPrefabs;
+    [SerializeField][Header("ランダムで出てくるキャラクターのリスト")] public GameObject[] characterPrefabs;
     // インスペクターで使用する注文表を登録する
-    [SerializeField] public GameObject[] TaskTextPrefabs;
+    [SerializeField][Header("ランダムで出てくる注文票のリスト")] public GameObject[] taskTextPrefabs;
 
     // キャラクターを生成する初期位置
     private Vector3 spawnCharacterPosition = new Vector3(-7.0f, 1.0f, 0.0f);
@@ -33,7 +33,7 @@ public class InGameUIController : MonoBehaviour
     public int nextTaskTextIndex { get; private set; } = -1;
 
     // 現在有効な注文データ
-    public TaskData CurrentTaskData { get; private set; }
+    public TaskData currentTaskData { get; private set; }
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -54,12 +54,12 @@ public class InGameUIController : MonoBehaviour
     private void SpawnRandomCharacter()
     {
         // 配列が空でないか確認
-        if (CharacterPrefabs != null && CharacterPrefabs.Length > 0)
+        if (characterPrefabs != null && characterPrefabs.Length > 0)
         {
             do
             {
                 // 0 ～ (要素数 - 1) の範囲でランダムなインデックスを取得
-                nextCharacterIndex = Random.Range(0, CharacterPrefabs.Length);
+                nextCharacterIndex = Random.Range(0, characterPrefabs.Length);
 
 
             } while (nextCharacterIndex == currentCharacterIndex); // 直前のキャラクターと同じインデックスが出た場合は再度ランダム値を取得する
@@ -74,7 +74,7 @@ public class InGameUIController : MonoBehaviour
             }
 
             // 指定した位置に生成
-            currentCharacterPrefabs = Instantiate(CharacterPrefabs[currentCharacterIndex], spawnCharacterPosition, Quaternion.identity);
+            currentCharacterPrefabs = Instantiate(characterPrefabs[currentCharacterIndex], spawnCharacterPosition, Quaternion.identity);
         }
     }
 
@@ -82,12 +82,12 @@ public class InGameUIController : MonoBehaviour
     private void SpawnRandomTaskText()
     {
         // 配列が空でないか確認
-        if (TaskTextPrefabs != null && TaskTextPrefabs.Length > 0)
+        if (taskTextPrefabs != null && taskTextPrefabs.Length > 0)
         {
             do
             {
                 // 決まったランダム値を CurrentTaskTextIndex に保存
-                nextTaskTextIndex = Random.Range(0, TaskTextPrefabs.Length);
+                nextTaskTextIndex = Random.Range(0, taskTextPrefabs.Length);
 
             } while (nextTaskTextIndex == currentTaskTextIndex);
 
@@ -100,10 +100,10 @@ public class InGameUIController : MonoBehaviour
             }
 
             // 決定した注文票を生成
-            currentTaskText = Instantiate(TaskTextPrefabs[currentTaskTextIndex], spawnTaskTextPosition, Quaternion.identity);
+            currentTaskText = Instantiate(taskTextPrefabs[currentTaskTextIndex], spawnTaskTextPosition, Quaternion.identity);
 
             // 生成された実体（currentTaskText）から TaskData を取得
-            CurrentTaskData = currentTaskText.GetComponent<TaskData>();
+            currentTaskData = currentTaskText.GetComponent<TaskData>();
         }
     }
 
