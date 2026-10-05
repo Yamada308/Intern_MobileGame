@@ -4,7 +4,7 @@ using UnityEngine;
 public class TotalResultTextController : MonoBehaviour
 {
     // インスペクターから表示したいTextMeshProを割り当てる枠
-    [SerializeField] private TextMeshProUGUI textMeshPro;
+    [SerializeField][Header("成功数と失敗数を表示するテキスト")] private TextMeshProUGUI textMeshPro;
 
     // 表示したい数値の変数
     private int success = 0;   // 成功数

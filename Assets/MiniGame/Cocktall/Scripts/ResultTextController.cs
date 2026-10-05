@@ -4,7 +4,7 @@ using TMPro; // TextMeshProを使うために必須
 public class ResultTextController : MonoBehaviour
 {
     // インスペクターから表示したいTextMeshProを割り当てる枠
-    [SerializeField] private TextMeshProUGUI textMeshPro;
+    [SerializeField][Header("入れた材料の合計を表示するテキスト")] private TextMeshProUGUI textMeshPro;
 
     // 表示したい数値の変数
     private int sweetness = 0;   // 甘さ
