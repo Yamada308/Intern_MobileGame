@@ -1,0 +1,43 @@
+{
+ "ProjectInfo": {
+  "Project": {
+   "Name": "Intern_MobileGame_WwiseProject",
+   "GUID": "{44665B14-EFDF-4BFA-A3BB-7B3797B51C80}",
+   "Generator": "2025.1.11.9262"
+  },
+  "CacheRoot": "../.cache",
+  "Platforms": [
+   {
+    "Name": "Android",
+    "GUID": "{30249A0F-FC64-4DD6-8F57-6B043F98C6BD}",
+    "BasePlatform": "Android",
+    "BasePlatformGUID": "{A2D401DE-B8B6-4FEB-8142-137C34D507CA}",
+    "Path": "Android"
+   },
+   {
+    "Name": "Mac",
+    "GUID": "{BC7DCF97-3E1C-4EB8-A319-04973B913D4F}",
+    "BasePlatform": "Mac",
+    "BasePlatformGUID": "{9C6217D5-DD11-4795-87C1-6CE02853C540}",
+    "Path": "Mac"
+   },
+   {
+    "Name": "Windows",
+    "GUID": "{EEF0B315-2413-47D3-96C9-420DE61317DA}",
+    "BasePlatform": "Windows",
+    "BasePlatformGUID": "{6E0CB257-C6C8-4C5C-8366-2740DFC441EB}",
+    "Path": "Windows"
+   }
+  ],
+  "Languages": [
+   {
+    "Name": "English(US)",
+    "Id": "684519430",
+    "GUID": "{548512C3-1459-4ED6-A333-6C46E2711B46}",
+    "Default": "true",
+    "UseAsStandIn": "true"
+   }
+  ],
+  "FileHash": "{56EE80F7-2DA9-AA12-9C2C-4AF76BBA05F4}"
+ }
+}

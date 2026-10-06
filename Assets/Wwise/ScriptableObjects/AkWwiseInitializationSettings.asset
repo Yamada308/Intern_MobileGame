@@ -13,9 +13,11 @@ MonoBehaviour:
   m_Name: AkWwiseInitializationSettings
   m_EditorClassIdentifier: AK.Wwise.Unity.API::AkWwiseInitializationSettings
   PlatformSettingsNameList:
+  - Android
   - Mac
   - Windows
   PlatformSettingsList:
+  - {fileID: 11400000, guid: fc942f36f89ebec42bd8623b28fbbbd7, type: 2}
   - {fileID: 11400000, guid: 58601c0737277924db139c5cd43f814d, type: 2}
   - {fileID: 11400000, guid: 8ec7622e643a13745a9db74b82031d27, type: 2}
   InvalidReferencePlatforms: []
