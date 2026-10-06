@@ -105,3 +105,7 @@ InitTestScene*.unity*
 
 # Auto-generated scenes by play mode tests
 /[Aa]ssets/[Ii]nit[Tt]est[Ss]cene*.unity*
+
+Intern_MobileGame_WwiseProject/.cache/
+Intern_MobileGame_WwiseProject/Cache/
+Intern_MobileGame_WwiseProject/*.wsettings
