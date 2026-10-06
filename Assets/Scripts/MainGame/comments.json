@@ -116,7 +116,29 @@
     { "tag": "fail", "text": "惜しいいいい" },
     { "tag": "fail", "text": "まだ舞える" },
     { "tag": "fail", "text": "ここからや!" },
-    { "tag": "fail", "text": "次こそ!" }
+    { "tag": "fail", "text": "次こそ!" },
+
+
+    { "tag": "troll", "text": "つまんね" },
+    { "tag": "troll", "text": "もう寝るわ" },
+    { "tag": "troll", "text": "宣伝乙" },
+    { "tag": "troll", "text": "ここの空気悪いな" },
+    { "tag": "troll", "text": "お前下手くそだな" },
+    { "tag": "troll", "text": "もうやめろよ" },
+    { "tag": "troll", "text": "つまんねえ配信だな" },
+    { "tag": "troll", "text": "お前の声うるさい" },
+    { "tag": "troll", "text": "このゲーム飽きた" },
+    { "tag": "troll", "text": "お前の顔見たくない" },
+    { "tag": "troll", "text": "お前のプレイ下手すぎ" },
+    { "tag": "troll", "text": "もう配信やめろ" },
+    { "tag": "troll", "text": "お前の声キモい" },
+    { "tag": "troll", "text": "このゲームつまんねえ" },
+    { "tag": "troll", "text": "お前の顔ブサイクだな" },
+    { "tag": "troll", "text": "もう見たくない" },
+    { "tag": "troll", "text": "お前のプレイセンスないな" },
+    { "tag": "troll", "text": "雑魚乙" },
+    { "tag": "troll", "text": "TOEICで942点。都内85階建タワマン住み。SuicaとPASMOに10万ずつ入ってて、ランボルギーニムルシエラ乗り。高校時代棒高跳び6m。年収500万以上。身長180センチ超え。ギャンブルも女遊びもしない。星野源似。ハーバード卒。の僕はおかしいですか？"},
+    { "tag": "troll", "text": "もう配信やめろよ" }
   ],
   "superChats": [
     { "text": "お布施です", "yen": 500 },

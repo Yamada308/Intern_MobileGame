@@ -22,21 +22,23 @@ public class ChatView : MonoBehaviour
             DestroyImmediate(content.GetChild(i).gameObject);
     }
 
-    /// 通常コメントを1行追加する
-    public void AddMessage(string user, string msg)
+    /// 通常コメントを1行追加して、その行を返す
+    public ChatRow AddMessage(string user, string msg)
     {
         var row = Instantiate(rowPrefab, content); // 行Prefabを生成し、contentの子にする
         row.SetNormal(user, msg);
         if (previewText) previewText.text = user + "  " + msg;
         AfterAdd();
+        return row;
     }
 
-    /// スパチャを1行追加する(色は呼び出し側が決めて渡す)
-    public void AddSuperChat(string user, int yen, string msg, Color background, Color textColor)
+    /// スパチャを1行追加して、その行を返す(色は呼び出し側が決めて渡す)
+    public ChatRow AddSuperChat(string user, int yen, string msg, Color background, Color textColor)
     {
         var row = Instantiate(rowPrefab, content);
         row.SetSuper(user, yen, msg, background, textColor);
         AfterAdd();
+        return row;
     }
 
     void AfterAdd()

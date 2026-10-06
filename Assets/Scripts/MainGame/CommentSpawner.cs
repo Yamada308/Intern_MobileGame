@@ -4,6 +4,7 @@ using UnityEngine;
 /// <summary>
 /// 自動コメントを流す担当。
 /// 視聴者数(ViewerCounter)で流す量を、雰囲気(MoodController)で内容を決める。
+/// 流した通常コメントは、スワイプできる行にして、判定担当(SwipeJudge)につなぐ。
 /// ゲームの出来事から PostComment / PostSuperChat を呼んで単発で流すこともできる。
 /// </summary>
 public class CommentSpawner : MonoBehaviour
@@ -14,12 +15,17 @@ public class CommentSpawner : MonoBehaviour
     [SerializeField] MoodController mood;          // 今のタグ
     [SerializeField] ViewerCounter viewers;        // 視聴者数
     [SerializeField] SuperChatManager superChats;  // スパチャ
+    [SerializeField] SwipeJudge judge;             // スワイプの判定(任意)
 
     [Header("設定")]
     [SerializeField] bool autoComments = true;     // 自動コメントを流すか
     [SerializeField, Range(0f, 1f)] float autoSuperChatRate = 0.06f; // 自動コメントのうちスパチャにする割合
     [SerializeField] float commentsPerViewerPerSec = 0.0008f;        // 視聴者1人あたりの毎秒コメント数
     [SerializeField] Vector2 intervalClamp = new Vector2(0.15f, 4f); // コメント間隔の下限・上限(秒)
+
+    [Header("悪いコメント(スワイプで消す対象)")]
+    [SerializeField] string trollTag = "troll";                      // JSONのタグ名
+    [SerializeField, Range(0f, 1f)] float trollRate = 0.25f;         // 自動コメントのうち悪いコメントにする割合
 
     void Start()
     {
@@ -30,8 +36,15 @@ public class CommentSpawner : MonoBehaviour
     public bool PostComment(string tag)
     {
         string text = database.PickText(tag);   // 指定タグのコメントから、直前と違うものを1つ選ぶ
-        if (text == null) return false;         // 見つからなければfalse
-        view.AddMessage(database.RandomUser(), text);
+        if (text == null)
+        {
+            // 見つからなければfalse(タグの綴り違い・JSONへの追加忘れに気づけるよう警告を出す)
+            Debug.LogWarning("タグ「" + tag + "」のコメントが comments.json にありません");
+            return false;
+        }
+
+        ChatRow row = view.AddMessage(database.RandomUser(), text);
+        MakeSwipeable(row, tag);
         return true;
     }
 
@@ -44,6 +57,16 @@ public class CommentSpawner : MonoBehaviour
         return true;
     }
 
+    // 行をスワイプできるようにして、判定担当につなぐ
+    void MakeSwipeable(ChatRow row, string tag)
+    {
+        SwipeableRow swipe = row.GetComponent<SwipeableRow>();
+        if (swipe == null) return; // Prefab に SwipeableRow が付いていなければ、スワイプなし
+
+        swipe.Setup(tag);
+        if (judge != null) swipe.Swiped += judge.OnSwiped;
+    }
+
     IEnumerator AutoCommentLoop()
     {
         while (true)
@@ -52,6 +75,7 @@ public class CommentSpawner : MonoBehaviour
             if (!database.IsReady) continue;
 
             if (Random.value < autoSuperChatRate && PostSuperChat()) continue;
+            if (Random.value < trollRate && PostComment(trollTag)) continue;
             PostComment(mood.Tag);
         }
     }
