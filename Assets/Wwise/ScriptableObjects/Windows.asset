@@ -9,7 +9,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0e94709ab980f6f459e27dbedf44644f, type: 3}
+  m_Script: {fileID: 11500000, guid: 134de047d24c06743af360c9877db967, type: 3}
   m_Name: Windows
   m_EditorClassIdentifier: AK.Wwise.Unity.API::AkWindowsSettings
   IgnorePropertyNameList: []
