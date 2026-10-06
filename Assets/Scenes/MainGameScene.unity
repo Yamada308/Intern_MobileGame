@@ -165,7 +165,7 @@ MonoBehaviour:
   commentsPerViewerPerSec: 0.0008
   intervalClamp: {x: 0.15, y: 4}
   trollTag: troll
-  trollRate: 0.25
+  trollRate: 1
 --- !u!114 &52604634
 MonoBehaviour:
   m_ObjectHideFlags: 0
