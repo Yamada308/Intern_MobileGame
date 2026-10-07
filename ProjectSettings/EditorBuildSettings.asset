@@ -15,26 +15,26 @@ EditorBuildSettings:
     path: Assets/Scenes/MainGameScene.unity
     guid: c7beb2e7048fe9548841d405d7632ba5
   - enabled: 1
-    path: Assets/Scenes/CocktailGame.unity
-    guid: d3910fc5a30110542a2e78c45e70be43
+    path: Assets/Scenes/HomeScene.unity
+    guid: b74441db6834c5d4098b5f36be546d09
+  - enabled: 1
+    path: Assets/Scenes/DummyGameScene.unity
+    guid: 38fe7d6c67328044885f70fa605c45de
   - enabled: 1
     path: Assets/Scenes/MainResultScene.unity
     guid: 957018d15847af9469381998863bd794
   - enabled: 1
-    path: Assets/Scenes/MiniGameSelectScene.unity
-    guid: 621985fd44d3cd1438e546ee22e40be8
+    path: Assets/Scenes/ShopScene.unity
+    guid: 253020d9ebe06d34da13355dfe420c3d
   - enabled: 1
-    path: Assets/Scenes/MiniResultScene.unity
-    guid: 01ad85308caf93743a2f6c6efc590558
+    path: Assets/Scenes/BuyScene.unity
+    guid: 968c1af4ef72f9b428ed68958fc4f937
   - enabled: 1
-    path: Assets/Scenes/SelectScene.unity
-    guid: ee9edc116ca701348b451352b96d3571
+    path: Assets/Scenes/CollectionScene.unity
+    guid: 4a11c5983b3842c409e1df2e088f27a1
   - enabled: 1
-    path: Assets/Scenes/TestMiniGame_1.unity
-    guid: 04623081ec4bc9d488beac947f74b482
-  - enabled: 1
-    path: Assets/Scenes/TestMiniGame_2.unity
-    guid: 590af8f54713b4d46ae13147f0dd0a6e
+    path: Assets/Scenes/DressUpScene.unity
+    guid: 607b612c630ade848838e0b2a9b1e080
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0

@@ -1,6 +1,11 @@
 fileFormatVersion: 2
+<<<<<<<< HEAD:Assets/Wwise/API/CHANGELOG.md.meta
 guid: f9ec94a321a4d2e41b3747ab14d802b9
 TextScriptImporter:
+========
+guid: 4a11c5983b3842c409e1df2e088f27a1
+DefaultImporter:
+>>>>>>>> origin/feature/transition:Assets/Scenes/CollectionScene.unity.meta
   externalObjects: {}
   userData: 
   assetBundleName: 
