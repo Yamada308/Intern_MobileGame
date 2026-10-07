@@ -1,0 +1,702 @@
+fileFormatVersion: 2
+guid: 4de5d948c0845b141bc5f936dfd20a34
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4766656895942726777
+    second: CharacterShoe_0
+  - first:
+      213: 7205527640412109751
+    second: CharacterShoe_1
+  - first:
+      213: -834166072681575529
+    second: CharacterShoe_2
+  - first:
+      213: 7445734848880332820
+    second: CharacterShoe_3
+  - first:
+      213: -3543455609422303045
+    second: CharacterShoe_4
+  - first:
+      213: 2188591826343303787
+    second: CharacterShoe_5
+  - first:
+      213: -1988185038139176053
+    second: CharacterShoe_6
+  - first:
+      213: 4236975149109766361
+    second: CharacterShoe_7
+  - first:
+      213: -5434111507829811910
+    second: CharacterShoe_8
+  - first:
+      213: 5758136398186261284
+    second: CharacterShoe_9
+  - first:
+      213: -5086342077549300246
+    second: CharacterShoe_10
+  - first:
+      213: 6947132143691634573
+    second: CharacterShoe_11
+  - first:
+      213: -2488151177774568897
+    second: CharacterShoe_12
+  - first:
+      213: 970135943069099204
+    second: CharacterShoe_13
+  - first:
+      213: 3089679316350278917
+    second: CharacterShoe_14
+  - first:
+      213: -6203701785116781199
+    second: CharacterShoe_15
+  - first:
+      213: -4142870403416577420
+    second: CharacterShoe_16
+  - first:
+      213: 446252002736472909
+    second: CharacterShoe_17
+  - first:
+      213: 929511000415734930
+    second: CharacterShoe_18
+  - first:
+      213: 391959779324133989
+    second: CharacterShoe_19
+  - first:
+      213: -8228705165764100704
+    second: CharacterShoe_20
+  - first:
+      213: 3073793523115700464
+    second: CharacterShoe_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: CharacterShoe_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 830
+        width: 19
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97415d82131962240800000000000000
+      internalID: 4766656895942726777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CharacterShoe_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 705
+        width: 31
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bbb502663d2ff360800000000000000
+      internalID: 7205527640412109751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CharacterShoe_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 644
+        width: 19
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79bc12260627c64f0800000000000000
+      internalID: -834166072681575529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CharacterShoe_3
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 561
+        width: 368
+        height: 433
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41052475560945760800000000000000
+      internalID: 7445734848880332820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CharacterShoe_4
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 629
+        width: 28
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb0b403b5ed13dec0800000000000000
+      internalID: -3543455609422303045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CharacterShoe_5
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 613
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6a148f9ba07f5e10800000000000000
+      internalID: 2188591826343303787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CharacterShoe_6
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 645
+        width: 21
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8bc7fddd3c8864e0800000000000000
+      internalID: -1988185038139176053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CharacterShoe_7
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 607
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d868dc1372ccca30800000000000000
+      internalID: 4236975149109766361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CharacterShoe_8
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 547
+        width: 29
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3511f1ff582694b0800000000000000
+      internalID: -5434111507829811910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CharacterShoe_9
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 597
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42ba326db8209ef40800000000000000
+      internalID: 5758136398186261284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CharacterShoe_10
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 625
+        width: 47
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae53d8d34dea969b0800000000000000
+      internalID: -5086342077549300246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CharacterShoe_11
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 769
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d87107090eb296060800000000000000
+      internalID: 6947132143691634573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CharacterShoe_12
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 670
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3ae645cfaf487dd0800000000000000
+      internalID: -2488151177774568897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CharacterShoe_13
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 547
+        width: 25
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c4e87e008d967d00800000000000000
+      internalID: 970135943069099204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CharacterShoe_14
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 649
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50d1ee8e7feb0ea20800000000000000
+      internalID: 3089679316350278917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CharacterShoe_15
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 553
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17558a5581608e9a0800000000000000
+      internalID: -6203701785116781199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CharacterShoe_16
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 543
+        width: 25
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47a20e561519186c0800000000000000
+      internalID: -4142870403416577420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CharacterShoe_17
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 607
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d430a6705d7613600800000000000000
+      internalID: 446252002736472909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CharacterShoe_18
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 621
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29c0992845946ec00800000000000000
+      internalID: 929511000415734930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CharacterShoe_19
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 646
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5620bd4b755807500800000000000000
+      internalID: 391959779324133989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CharacterShoe_20
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 0
+        width: 173
+        height: 371
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ad7531df34cdcd80800000000000000
+      internalID: -8228705165764100704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CharacterShoe_21
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 13
+        width: 190
+        height: 531
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f035327cee48aa20800000000000000
+      internalID: 3073793523115700464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      CharacterShoe_0: 4766656895942726777
+      CharacterShoe_1: 7205527640412109751
+      CharacterShoe_10: -5086342077549300246
+      CharacterShoe_11: 6947132143691634573
+      CharacterShoe_12: -2488151177774568897
+      CharacterShoe_13: 970135943069099204
+      CharacterShoe_14: 3089679316350278917
+      CharacterShoe_15: -6203701785116781199
+      CharacterShoe_16: -4142870403416577420
+      CharacterShoe_17: 446252002736472909
+      CharacterShoe_18: 929511000415734930
+      CharacterShoe_19: 391959779324133989
+      CharacterShoe_2: -834166072681575529
+      CharacterShoe_20: -8228705165764100704
+      CharacterShoe_21: 3073793523115700464
+      CharacterShoe_3: 7445734848880332820
+      CharacterShoe_4: -3543455609422303045
+      CharacterShoe_5: 2188591826343303787
+      CharacterShoe_6: -1988185038139176053
+      CharacterShoe_7: 4236975149109766361
+      CharacterShoe_8: -5434111507829811910
+      CharacterShoe_9: 5758136398186261284
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
