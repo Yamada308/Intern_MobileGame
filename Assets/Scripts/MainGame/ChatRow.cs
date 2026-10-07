@@ -42,7 +42,7 @@ public class ChatRow : MonoBehaviour
         header.color = fg;                               // ヘッダーの文字色を設定
         header.text = user + "  ¥" + yen.ToString("N0"); // ユーザー名と金額を表示
         text.gameObject.SetActive(msg.Length > 0);       // 本文がある場合のみ表示
-        text.color = fg;                                 // 本文の文字色を設定
+        text.color = fg;                                 // 本文の文字色を設s定
         text.text = msg;                                 // 本文を表示
         PaintAvatar(user);                               // ユーザー名ごとに決まった色を付ける(仮アイコン)
         gameObject.SetActive(true);                      // 行を表示
