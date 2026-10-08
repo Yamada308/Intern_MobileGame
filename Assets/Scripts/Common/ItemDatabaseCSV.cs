@@ -1,6 +1,14 @@
 using System.Collections.Generic;
 using UnityEngine;
 
+public enum ItemCategory
+{
+    Headpiece,  // 頭
+    Clothes,    // 服
+    Pants,      // ズボン
+    NonCategory,  // カテゴリなし
+}
+
 // アイテムデータの構造体/クラス
 public class ItemData
 {
@@ -9,7 +17,7 @@ public class ItemData
     public string explanation;  // アイテムの説明
     public int price;       // アイテムの値段
     public string assetsPass;   // アイテムの画像のパス
-    public string category; // アイテムのカテゴリ
+    public ItemCategory category; // アイテムのカテゴリ
 
 }
 
@@ -43,7 +51,9 @@ public class ItemDatabaseCSV : MonoBehaviour
         }
     }
 
-    // CSVファイルを読み込む
+    /// <summary>
+    /// CSVファイルを読み込む
+    /// </summary>
     private void LoadCSV()
     {
         // CSVファイルをTextAssetとして読み込む
@@ -86,8 +96,11 @@ public class ItemDatabaseCSV : MonoBehaviour
                 explanation = values[2],    // アイテム説明を取得
                 price = int.Parse(values[3]),   // intでアイテムの値段を取得
                 assetsPass = values[4],     // アイテムの画像などのパスを取得
-                category = values[5]        // アイテムカテゴリーを取得
+                category = System.Enum.TryParse(values[5], true, out ItemCategory parsedCategory)   // アイテムカテゴリーを取得
+                           ? parsedCategory
+                           : ItemCategory.NonCategory  // 変換に失敗した場合はNonCategoryを設定
             };
+            
 
             // アイテムIDの重複を確認し、していなければ辞書に登録する
             if (!itemDict.ContainsKey(item.id))
@@ -100,7 +113,9 @@ public class ItemDatabaseCSV : MonoBehaviour
         Debug.Log($"{itemDict.Count} 件のCSVアイテムデータを読み込みました。");
     }
 
-    // アイテムデータを取得する
+    /// <summary>
+    /// アイテムデータを取得する
+    /// </summary>
     public ItemData GetItem(int id)
     {
         // アイテム辞書の中に指定されたIDが存在するか確認し、アイテムデータを渡す
@@ -110,5 +125,27 @@ public class ItemDatabaseCSV : MonoBehaviour
         }
         // 存在しない場合はnullを返す
         return null;
+    }
+
+    /// <summary>
+    /// 指定されたカテゴリに一致するアイテムの一覧を取得する
+    /// </summary>
+    public List<int> GetItemsByCategory(ItemCategory category)
+    {
+
+        // アイテムIDを入れるための空リスト
+        List<int> resultList = new List<int>();
+
+        // 辞書内のすべてのアイテムを1つずつチェック
+        foreach (var item in itemDict.Values)
+        {
+            // カテゴリが一致していたらIDをリストに追加
+            if (item.category == category)
+            {
+                resultList.Add(item.id); // ここでIDを追加する
+            }
+        }
+
+        return resultList;
     }
 }
