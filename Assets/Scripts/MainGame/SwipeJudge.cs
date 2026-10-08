@@ -1,11 +1,11 @@
 using System;
-using TMPro;
 using UnityEngine;
 
 /// <summary>
 /// スワイプの良し悪しを判定する担当。
 /// 「悪いコメント」のタグ(badTags)を左(NG)に、それ以外を右(OK)に振り分けられたら正解。
-/// 結果はスコアと Judged イベントで返す(視聴者数への反映などは、このイベントを使って別スクリプトで行う)。
+/// 結果はスコアと、Judged / Changed イベントで返す。
+/// 画面への表示は知らない(ScoreView の仕事)。視聴者数への反映なども、このイベントを使って別スクリプトで行う。
 /// </summary>
 public class SwipeJudge : MonoBehaviour
 {
@@ -16,8 +16,8 @@ public class SwipeJudge : MonoBehaviour
     [SerializeField] int correctPoint = 100;
     [SerializeField] int wrongPoint = -50;
 
-    [Header("表示(任意)")]
-    [SerializeField] TMP_Text scoreText;
+    [Header("倍率(任意)")]
+    [SerializeField] ComboMultiplier multiplier;   // 未登録なら、いつも1倍
 
     int score;
     int correctCount;
@@ -26,14 +26,28 @@ public class SwipeJudge : MonoBehaviour
     /// 判定が出たときに呼ばれる(true = 正解)
     public event Action<bool> Judged;
 
+    /// スコアや正解数が変わったときに呼ばれる(スコア, 正解数, 不正解数)
+    public event Action<int, int, int> Changed;
+
     public int Score
     {
         get { return score; }
     }
 
+    public int CorrectCount
+    {
+        get { return correctCount; }
+    }
+
+    public int WrongCount
+    {
+        get { return wrongCount; }
+    }
+
     void Start()
     {
-        Refresh();
+        if (multiplier == null)
+            Debug.Log("SwipeJudge: Multiplier が未登録なので、倍率はかかりません(いつも1倍)。", this);
     }
 
     /// SwipeableRow.Swiped に登録して使う
@@ -48,7 +62,10 @@ public class SwipeJudge : MonoBehaviour
 
         if (correct)
         {
-            score += correctPoint;
+            // 正解の点数には、今の連続成功の倍率をかける(不正解の減点にはかけない)
+            float m = 1f;
+            if (multiplier != null) m = multiplier.Current;
+            score += Mathf.RoundToInt(correctPoint * m);
             correctCount++;
         }
         else
@@ -57,7 +74,7 @@ public class SwipeJudge : MonoBehaviour
             wrongCount++;
         }
 
-        Refresh();
+        if (Changed != null) Changed(score, correctCount, wrongCount);
         if (Judged != null) Judged(correct);
     }
 
@@ -66,10 +83,5 @@ public class SwipeJudge : MonoBehaviour
         foreach (var t in badTags)
             if (t == tag) return true;
         return false;
-    }
-
-    void Refresh()
-    {
-        if (scoreText) scoreText.text = "スコア " + score + "  ○" + correctCount + " ×" + wrongCount;
     }
 }

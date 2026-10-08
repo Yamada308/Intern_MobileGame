@@ -59,6 +59,6 @@ public class ViewerCounter : MonoBehaviour
 
     void Refresh()
     {
-        if (viewerText) viewerText.text = "視聴者 " + viewers.ToString("N0") + "人";
+        if (viewerText) viewerText.text = "視聴者：" + viewers.ToString("N0") + "人";
     }
 }
