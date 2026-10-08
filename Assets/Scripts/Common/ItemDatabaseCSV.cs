@@ -46,12 +46,12 @@ public class ItemDatabaseCSV : MonoBehaviour
     // CSVファイルを読み込む
     private void LoadCSV()
     {
-        // Resources/StackItemList.csv を TextAsset として読み込む
-        TextAsset csvFile = Resources.Load<TextAsset>("items");
+        // CSVファイルをTextAssetとして読み込む
+        TextAsset csvFile = Resources.Load<TextAsset>("Itemlist/ItemList");
 
         if (csvFile == null)
         {
-            Debug.LogError("CSVファイルが見つかりません: Resources/StackItemList.csv");
+            Debug.LogError("CSVファイルが見つかりません: Assets/Resources/Itemlist/ItemList.csv");
             return;
         }
 

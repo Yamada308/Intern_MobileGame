@@ -1,0 +1,78 @@
+using TMPro;
+using UnityEngine;
+using UnityEngine.UI; // Imageを使用するために必要
+
+public class ItemDisplayManager : MonoBehaviour
+{
+    // インスペクターからアイテム名を表示したいTextMeshProを割り当てる枠
+    [SerializeField][Header("アイテムの名前を表示するテキスト")] private TextMeshProUGUI itemNameTextMesh;
+    // インスペクターからアイテム画像を表示したいImageを割り当てる枠
+    [SerializeField][Header("アイテムの画像？を表示するテキスト")] private Image itemImageUI;
+    // インスペクターからアイテム説明を表示したいTextMeshProを割り当てる枠
+    [SerializeField][Header("アイテムの説明を表示するテキスト")] private TextMeshProUGUI itemExplanationTextMesh;
+
+    // インスペクターから表示したいアイテムのIDを設定(デバッグ機能)
+    [SerializeField][Header("表示するアイテムID")] private int itemeID = 1;
+
+    // アイテムデータを格納する変数
+    public ItemData itemData;
+
+    private void Awake()
+    {
+        
+    }
+
+    void Start()
+    {
+        // オブジェクトで初期シーンのデータを取得
+        itemData = ItemDatabaseCSV.Instance.GetItem(itemeID);
+
+        // 最初のアイテム名表示を更新
+        UpdateItemeNameText();
+        // 最初のアイテム説明表示を更新
+        UpdateItemeExplanationText();
+        // 最初のアイテム画像表示を更新
+        UpdateItemImage();
+
+    }
+
+    // アイテム名テキストの表示内容を更新するメソッド
+    public void UpdateItemeNameText()
+    {
+        if (itemNameTextMesh != null)
+        {
+            // テキストをセット
+            itemNameTextMesh.text = $"{itemData.name}";
+        }
+    }
+
+    // アイテム説明テキストの表示内容を更新するメソッド
+    public void UpdateItemeExplanationText()
+    {
+        if (itemExplanationTextMesh != null)
+        {
+            // テキストをセット
+            itemExplanationTextMesh.text = $"{itemData.explanation}";
+        }
+    }
+
+    // アイテム画像の表示内容を更新するメソッド
+    public void UpdateItemImage()
+    {
+        if (itemImageUI == null || itemData == null) return;
+
+        // Resources/ 以下のパスからSpriteとしてロード
+        Sprite itemSprite = Resources.Load<Sprite>(itemData.assetsPass);
+
+        if (itemSprite != null)
+        {
+            itemImageUI.color = Color.white; // 画像がある場合は白色に
+            itemImageUI.sprite = itemSprite;
+            itemImageUI.enabled = true;
+        }
+        else
+        {
+            Debug.LogError($"画像の読み込みに失敗しました: {itemData.assetsPass}");
+        }
+    }
+}
