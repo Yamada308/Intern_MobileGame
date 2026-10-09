@@ -1,11 +1,12 @@
 using TMPro;
+using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.UI;
 
 public class ShopItemIconManager : MonoBehaviour
 {
     // インスペクターからアイテム画像を表示したいImageを割り当てる枠
-    [SerializeField][Header("アイテムの画像？を表示するテキスト")] private Image itemImageUI;
+    [SerializeField][Header("アイテムの画像を表示するイメージ")] private Image itemImageUI;
     // インスペクターからアイテムの値段を表示したいTextMeshProを割り当てる枠
     [SerializeField][Header("アイテムの金額を表示するテキスト")] private TextMeshProUGUI itemPriceTextMesh;
 
@@ -33,6 +34,27 @@ public class ShopItemIconManager : MonoBehaviour
 
     }
 
+    /// <summary>
+    /// ショップに表示するアイテムID
+    /// </summary>
+    public void SetItemID(int ID)
+    {
+        itemeID = ID;
+
+    }
+
+    /// <summary>
+    /// ショップのアイコンの更新
+    /// </summary>
+    public void UpdateItemIcon()
+    {
+        // オブジェクトで今持っているIDのデータを取得
+        itemData = ItemDatabaseCSV.Instance.GetItem(itemeID);
+
+        UpdateItemImage();
+        UpdateItemePriceText();
+    }
+
     // アイテム画像の表示内容を更新するメソッド
     public void UpdateItemImage()
     {
@@ -50,7 +72,7 @@ public class ShopItemIconManager : MonoBehaviour
         }
         else
         {
-            Debug.LogError($"画像の読み込みに失敗しました: {itemData.assetsPass}");
+            Debug.Log($"画像の読み込みに失敗しました: {itemData.assetsPass}");
         }
     }
 
