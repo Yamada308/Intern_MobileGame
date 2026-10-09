@@ -15,14 +15,23 @@ public class ViewerCounter : MonoBehaviour
     [SerializeField, Range(0f, 0.2f)] float drift = 0.03f;         // 1回あたりの揺れ幅(割合)
     [SerializeField, Range(-0.1f, 0.1f)] float trend = 0f;         // 上昇率(+で増えやすい / -で減りやすい)
 
+    int peak;   // このゲーム中の最高同時接続数
+
     /// 現在の視聴者数
     public int Viewers
     {
         get { return viewers; }
     }
 
+    /// このゲーム中の最高同時接続数
+    public int Peak
+    {
+        get { return peak; }
+    }
+
     void Start()
     {
+        peak = viewers;
         Refresh();
         StartCoroutine(Loop());
     }
@@ -31,6 +40,7 @@ public class ViewerCounter : MonoBehaviour
     public void AddViewers(int delta)
     {
         viewers = Mathf.Clamp(viewers + delta, viewerRange.x, viewerRange.y);
+        if (viewers > peak) peak = viewers;
         Refresh();
     }
 
@@ -59,6 +69,6 @@ public class ViewerCounter : MonoBehaviour
 
     void Refresh()
     {
-        if (viewerText) viewerText.text = "視聴者：" + viewers.ToString("N0") + "人";
+        if (viewerText) viewerText.text = "視聴者 " + viewers.ToString("N0") + "人";
     }
 }

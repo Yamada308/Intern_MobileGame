@@ -12,9 +12,9 @@ public class SwipeJudge : MonoBehaviour
     [Header("判定")]
     [SerializeField] string[] badTags = { "troll" };   // このタグのコメントは「悪い」(左へスワイプが正解)
 
-    [Header("スコア")]
-    [SerializeField] int correctPoint = 100;
-    [SerializeField] int wrongPoint = -50;
+    public const int MaxScore = 999999999;   // スコアの上限(9桁)
+    int correctPoint = 100;   // stages.json の値で上書きされる(Inspector には出さない)。上書きがないときの初期値
+    int wrongPoint = -50;     // 不正解の点数。stages.json の値で上書きされる(Inspector には出さない)
 
     [Header("倍率(任意)")]
     [SerializeField] ComboMultiplier multiplier;   // 未登録なら、いつも1倍
@@ -42,6 +42,13 @@ public class SwipeJudge : MonoBehaviour
     public int WrongCount
     {
         get { return wrongCount; }
+    }
+
+    /// 正解と不正解の点数を変える(ステージの設定から呼ぶ)。不正解は、プラスで渡してもマイナスの点数になる
+    public void SetPoints(int correct, int wrong)
+    {
+        correctPoint = correct;
+        wrongPoint = -Mathf.Abs(wrong);
     }
 
     void Start()
@@ -73,6 +80,9 @@ public class SwipeJudge : MonoBehaviour
             score += wrongPoint;
             wrongCount++;
         }
+
+        // 上限を超えないようにする
+        if (score > MaxScore) score = MaxScore;
 
         if (Changed != null) Changed(score, correctCount, wrongCount);
         if (Judged != null) Judged(correct);

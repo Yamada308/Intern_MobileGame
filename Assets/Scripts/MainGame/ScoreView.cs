@@ -1,3 +1,4 @@
+using System.Globalization;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
@@ -6,17 +7,6 @@ using UnityEngine.UI;
 /// スコアと、正解(○)・不正解(×)の数の表示担当。
 /// ・スコアの文字の書き方は、Score Format で変えられる
 /// ・○と×は、文字ではなく、ヒエラルキーに置いた Image(アイコン画像)で見せる。画像は Image の Source Image に入れ替えるだけ
-/// 点数の計算は知らない(SwipeJudge の仕事)。
-///
-/// ヒエラルキーの例:
-///   ScorePanel                 ← このスクリプト
-///   ├─ ScoreText               ← 「スコア 200」
-///   ├─ CorrectGroup            ← Horizontal Layout Group
-///   │   ├─ CorrectIcon         ← ○の画像(Image)
-///   │   └─ CorrectCount        ← 正解の数(TMP)
-///   └─ WrongGroup
-///       ├─ WrongIcon           ← ×の画像(Image)
-///       └─ WrongCount          ← 不正解の数(TMP)
 /// </summary>
 public class ScoreView : MonoBehaviour
 {
@@ -59,9 +49,9 @@ public class ScoreView : MonoBehaviour
         if (wrongCountText) wrongCountText.text = Apply(wrongFormat, wrong);
     }
 
-    // {0} を数字に入れ替える(書き方を間違えてもエラーにならない)
+    // {0} を、3桁ごとにカンマを入れた数字(例: 1,234,567)に入れ替える(書き方を間違えてもエラーにならない)
     string Apply(string format, int value)
     {
-        return format.Replace("{0}", value.ToString());
+        return format.Replace("{0}", value.ToString("N0", CultureInfo.InvariantCulture));
     }
 }
