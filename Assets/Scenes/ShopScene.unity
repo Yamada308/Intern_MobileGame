@@ -327,6 +327,7 @@ GameObject:
   - component: {fileID: 148184331}
   - component: {fileID: 148184330}
   - component: {fileID: 148184329}
+  - component: {fileID: 148184332}
   m_Layer: 5
   m_Name: Button (8)
   m_TagString: Untagged
@@ -449,6 +450,21 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 148184327}
   m_CullTransparentMesh: 1
+--- !u!114 &148184332
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 148184327}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a73a20ec76fdb04888ef5e6b0a4d7c2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShopItemIconManager
+  itemImageUI: {fileID: 1698592084}
+  itemPriceTextMesh: {fileID: 1810129943}
+  itemeID: 6
 --- !u!1 &213552237
 GameObject:
   m_ObjectHideFlags: 0
@@ -809,7 +825,6 @@ RectTransform:
   m_Children:
   - {fileID: 2100066678}
   - {fileID: 1143506625}
-  - {fileID: 531640630}
   m_Father: {fileID: 255367132}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
@@ -1178,6 +1193,7 @@ GameObject:
   - component: {fileID: 380013039}
   - component: {fileID: 380013038}
   - component: {fileID: 380013037}
+  - component: {fileID: 380013040}
   m_Layer: 5
   m_Name: Button (7)
   m_TagString: Untagged
@@ -1300,6 +1316,21 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 380013035}
   m_CullTransparentMesh: 1
+--- !u!114 &380013040
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 380013035}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a73a20ec76fdb04888ef5e6b0a4d7c2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShopItemIconManager
+  itemImageUI: {fileID: 10807370}
+  itemPriceTextMesh: {fileID: 1219029382}
+  itemeID: 15
 --- !u!1 &409781068
 GameObject:
   m_ObjectHideFlags: 0
@@ -1782,6 +1813,7 @@ GameObject:
   - component: {fileID: 512880977}
   - component: {fileID: 512880976}
   - component: {fileID: 512880975}
+  - component: {fileID: 512880978}
   m_Layer: 5
   m_Name: Button (6)
   m_TagString: Untagged
@@ -1904,81 +1936,21 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 512880973}
   m_CullTransparentMesh: 1
---- !u!1 &531640629
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 531640630}
-  - component: {fileID: 531640632}
-  - component: {fileID: 531640631}
-  m_Layer: 5
-  m_Name: Image (2)
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!224 &531640630
-RectTransform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 531640629}
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 287257941}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 100, y: 0}
-  m_SizeDelta: {x: 50, y: 50}
-  m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &531640631
+--- !u!114 &512880978
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 531640629}
+  m_GameObject: {fileID: 512880973}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Script: {fileID: 11500000, guid: 6a73a20ec76fdb04888ef5e6b0a4d7c2, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
-  m_Material: {fileID: 0}
-  m_Color: {r: 0.5254902, g: 0.5254902, b: 0.5254902, a: 1}
-  m_RaycastTarget: 1
-  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
-  m_Maskable: 1
-  m_OnCullStateChanged:
-    m_PersistentCalls:
-      m_Calls: []
-  m_Sprite: {fileID: 8026048721938573776, guid: 45d8b5c5d41ddac42a989fcdfec1ee63, type: 3}
-  m_Type: 0
-  m_PreserveAspect: 0
-  m_FillCenter: 1
-  m_FillMethod: 4
-  m_FillAmount: 1
-  m_FillClockwise: 1
-  m_FillOrigin: 0
-  m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 1
---- !u!222 &531640632
-CanvasRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 531640629}
-  m_CullTransparentMesh: 1
+  m_EditorClassIdentifier: Assembly-CSharp::ShopItemIconManager
+  itemImageUI: {fileID: 969975961}
+  itemPriceTextMesh: {fileID: 909873951}
+  itemeID: 14
 --- !u!1 &641991788
 GameObject:
   m_ObjectHideFlags: 0
@@ -2616,6 +2588,7 @@ GameObject:
   - component: {fileID: 742851385}
   - component: {fileID: 742851384}
   - component: {fileID: 742851383}
+  - component: {fileID: 742851386}
   m_Layer: 5
   m_Name: Button (3)
   m_TagString: Untagged
@@ -2738,6 +2711,21 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 742851381}
   m_CullTransparentMesh: 1
+--- !u!114 &742851386
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 742851381}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a73a20ec76fdb04888ef5e6b0a4d7c2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShopItemIconManager
+  itemImageUI: {fileID: 445677512}
+  itemPriceTextMesh: {fileID: 1777730324}
+  itemeID: 11
 --- !u!1 &760447091
 GameObject:
   m_ObjectHideFlags: 0
@@ -2825,6 +2813,7 @@ GameObject:
   - component: {fileID: 799243991}
   - component: {fileID: 799243990}
   - component: {fileID: 799243989}
+  - component: {fileID: 799243992}
   m_Layer: 5
   m_Name: Button (2)
   m_TagString: Untagged
@@ -2947,6 +2936,21 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 799243987}
   m_CullTransparentMesh: 1
+--- !u!114 &799243992
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 799243987}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a73a20ec76fdb04888ef5e6b0a4d7c2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShopItemIconManager
+  itemImageUI: {fileID: 911493522}
+  itemPriceTextMesh: {fileID: 1868773887}
+  itemeID: 4
 --- !u!1 &851061111
 GameObject:
   m_ObjectHideFlags: 0
@@ -3125,7 +3129,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 1/3
+  m_text: 1/2
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -4320,7 +4324,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 60, y: 0}
   m_SizeDelta: {x: 50, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1143506626
@@ -5015,7 +5019,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\u30DC\u30BF\u30F31"
+  m_text: "\u7740\u305B\u66FF\u3048"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 7e57cb8143da7324facff07c48fefcd0, type: 2}
   m_sharedMaterial: {fileID: 7905788153346202586, guid: 7e57cb8143da7324facff07c48fefcd0, type: 2}
@@ -5042,8 +5046,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 50
-  m_fontSizeBase: 50
+  m_fontSize: 40
+  m_fontSizeBase: 40
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -5152,7 +5156,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\u30DC\u30BF\u30F34"
+  m_text: "\u30E1\u30F3\u30D0\u30FC\u30B7\u30C3\u30D7"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 7e57cb8143da7324facff07c48fefcd0, type: 2}
   m_sharedMaterial: {fileID: 7905788153346202586, guid: 7e57cb8143da7324facff07c48fefcd0, type: 2}
@@ -5179,8 +5183,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 50
-  m_fontSizeBase: 50
+  m_fontSize: 35
+  m_fontSizeBase: 35
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -5319,6 +5323,7 @@ GameObject:
   - component: {fileID: 1329696142}
   - component: {fileID: 1329696141}
   - component: {fileID: 1329696140}
+  - component: {fileID: 1329696143}
   m_Layer: 5
   m_Name: Button
   m_TagString: Untagged
@@ -5441,6 +5446,21 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1329696138}
   m_CullTransparentMesh: 1
+--- !u!114 &1329696143
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1329696138}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a73a20ec76fdb04888ef5e6b0a4d7c2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShopItemIconManager
+  itemImageUI: {fileID: 1895590496}
+  itemPriceTextMesh: {fileID: 2104522821}
+  itemeID: 1
 --- !u!1 &1452479816
 GameObject:
   m_ObjectHideFlags: 0
@@ -5528,6 +5548,7 @@ GameObject:
   - component: {fileID: 1505700891}
   - component: {fileID: 1505700890}
   - component: {fileID: 1505700889}
+  - component: {fileID: 1505700892}
   m_Layer: 5
   m_Name: Button (1)
   m_TagString: Untagged
@@ -5650,6 +5671,21 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1505700887}
   m_CullTransparentMesh: 1
+--- !u!114 &1505700892
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1505700887}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a73a20ec76fdb04888ef5e6b0a4d7c2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShopItemIconManager
+  itemImageUI: {fileID: 1303635194}
+  itemPriceTextMesh: {fileID: 996773563}
+  itemeID: 2
 --- !u!1 &1596867474
 GameObject:
   m_ObjectHideFlags: 0
@@ -5738,6 +5774,7 @@ GameObject:
   - component: {fileID: 1604552844}
   - component: {fileID: 1604552843}
   - component: {fileID: 1604552842}
+  - component: {fileID: 1604552845}
   m_Layer: 5
   m_Name: Button (4)
   m_TagString: Untagged
@@ -5860,6 +5897,21 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1604552840}
   m_CullTransparentMesh: 1
+--- !u!114 &1604552845
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1604552840}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a73a20ec76fdb04888ef5e6b0a4d7c2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShopItemIconManager
+  itemImageUI: {fileID: 290776769}
+  itemPriceTextMesh: {fileID: 2075202704}
+  itemeID: 12
 --- !u!1 &1690520966
 GameObject:
   m_ObjectHideFlags: 0
@@ -6212,6 +6264,7 @@ GameObject:
   - component: {fileID: 1782291233}
   - component: {fileID: 1782291232}
   - component: {fileID: 1782291231}
+  - component: {fileID: 1782291234}
   m_Layer: 5
   m_Name: Button (5)
   m_TagString: Untagged
@@ -6334,6 +6387,21 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1782291229}
   m_CullTransparentMesh: 1
+--- !u!114 &1782291234
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1782291229}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a73a20ec76fdb04888ef5e6b0a4d7c2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShopItemIconManager
+  itemImageUI: {fileID: 1452479818}
+  itemPriceTextMesh: {fileID: 1012583079}
+  itemeID: 13
 --- !u!1 &1810129941
 GameObject:
   m_ObjectHideFlags: 0
@@ -6779,7 +6847,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\u30DC\u30BF\u30F33"
+  m_text: "\u753B\u9762\u7740\u305B\u66FF\u3048"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 7e57cb8143da7324facff07c48fefcd0, type: 2}
   m_sharedMaterial: {fileID: 7905788153346202586, guid: 7e57cb8143da7324facff07c48fefcd0, type: 2}
@@ -6806,8 +6874,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 50
-  m_fontSizeBase: 50
+  m_fontSize: 40
+  m_fontSizeBase: 40
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -7184,7 +7252,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -100, y: 0}
+  m_AnchoredPosition: {x: -60, y: 0}
   m_SizeDelta: {x: 50, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &2100066679
@@ -7556,7 +7624,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\u30DC\u30BF\u30F32"
+  m_text: "\u30B0\u30C3\u30BA"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 7e57cb8143da7324facff07c48fefcd0, type: 2}
   m_sharedMaterial: {fileID: 7905788153346202586, guid: 7e57cb8143da7324facff07c48fefcd0, type: 2}
@@ -7583,8 +7651,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 50
-  m_fontSizeBase: 50
+  m_fontSize: 40
+  m_fontSizeBase: 40
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
