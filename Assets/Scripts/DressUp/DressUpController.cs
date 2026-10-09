@@ -14,7 +14,54 @@ public class DressUpController : MonoBehaviour
 
     void Start()
     {
+        //データの窓口
         source = new CsvClothDataSource();
         
+        //所持している衣装を取得し、リストにして持っておく
+        owned = source.GetOwnedItems().ToList();
+
+        //前回の装備を復元
+        foreach (var id in source.GetEquippedIds())
+        {
+            var item = owned.Find(x => x.id == id);
+
+            if (item != null)
+            {
+                state.Equip(item);
+            }
+        }
+
+        state.Changed += OnChanged;
+
+        //最初の画面の表示
+        Refresh();
+    }
+
+    //このオブジェクトが破棄されるときに呼ばれる
+    void OnDestroy() => state.Changed -= OnChanged;
+
+    //左のタブボタンが押されたときに呼ばれる
+    public void OnTabSelected(int tabIndex) => Refresh();
+
+    void OnChanged()
+    {
+        //今着ている衣装のidだけを取り出し、リストにして保存
+        source.SaveEquippedIds(state.Items.Select(x => x.id).ToList());
+
+        //画面の表示を更新
+        Refresh();
+    }
+
+    void Refresh()
+    {
+        //左のキャラの見た目を更新
+        character.Refresh(state);
+
+        //下の所持している衣装のリストを更新
+        //タップされたら身に着ける
+        ownedList.Show(owned, item => state.Equip(item));
+
+        //右にキャラが今身に着けている衣装を並べるタップで脱ぐ
+        equippedList.Show(state.Items.ToList(), item => state.Unequip(item.category));
     }
 }
