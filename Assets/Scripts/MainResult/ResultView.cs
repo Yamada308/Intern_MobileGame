@@ -39,12 +39,19 @@ public class ResultView : MonoBehaviour
     {
         Show(peakViewersText, peakViewersFormat, GameResult.PeakViewers);
         Show(coinsEarnedText, coinsEarnedFormat, GameResult.CoinsEarned);
-        Show(totalCoinsText, totalCoinsFormat, PlayerMoney.Money);
+        Show(totalCoinsText, totalCoinsFormat, CurrentMoney());
         Show(scoreText, scoreFormat, GameResult.Score);
         Show(correctText, correctFormat, GameResult.CorrectCount);
         Show(wrongText, wrongFormat, GameResult.WrongCount);
         Show(accuracyText, accuracyFormat, GameResult.AccuracyPercent);
         Show(bestComboText, bestComboFormat, GameResult.BestCombo);
+    }
+
+    // 今の所持金(MoneyManager がなければ 0)
+    int CurrentMoney()
+    {
+        if (MoneyManager.Instance == null) return 0;
+        return MoneyManager.Instance.Money;
     }
 
     void Show(TMP_Text target, string format, int value)

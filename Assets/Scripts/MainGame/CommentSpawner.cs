@@ -16,6 +16,7 @@ public class CommentSpawner : MonoBehaviour
     [SerializeField] ViewerCounter viewers;        // 視聴者数
     [SerializeField] SuperChatManager superChats;  // スパチャ
     [SerializeField] SwipeJudge judge;             // スワイプの判定(任意)
+    [SerializeField] ChatRowStyler styler;         // タグごとの行の見た目(任意。troll の枠を変えるなど)
     [SerializeField] DifficultyScaler difficulty;  // 難易度(任意。あれば troll の割合とコメントの速さを難易度で決める)
 
     [Header("設定")]
@@ -45,6 +46,7 @@ public class CommentSpawner : MonoBehaviour
         }
 
         ChatRow row = view.AddMessage(database.RandomUser(), text);
+        if (styler != null) styler.Apply(row, tag);   // タグに合う見た目にする
         MakeSwipeable(row, tag);
         return true;
     }
