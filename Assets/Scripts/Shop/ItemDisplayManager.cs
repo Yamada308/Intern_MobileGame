@@ -69,6 +69,7 @@ public class ItemDisplayManager : MonoBehaviour
             itemImageUI.color = Color.white; // ‰æ‘œ‚ª‚ ‚éê‡‚Í”’F‚É
             itemImageUI.sprite = itemSprite;
             itemImageUI.enabled = true;
+            //.preserveAspect = true;
         }
         else
         {

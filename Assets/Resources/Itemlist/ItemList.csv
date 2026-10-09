@@ -1,8 +1,8 @@
 ﻿id(アイテムID),name(アイテム名),explanation(アイテム説明),price(アイテムの値段),assets(アイテム画像等のパス),category(アイテムカテゴリー)
 1,かわいい服,とてもかわいい服,100,ItemImages/Testpng/蛍,clothes
-2,ゴージャスな服,結構ゴージャスな服,250,ItemImages/Testpng/ヴォジャ,clothes
+2,ゴージャスな服,結構ゴージャスな服,50000,ItemImages/Testpng/ヴォジャ,clothes
 3,アンティークな服,なんかアンティークっぽい服,250,ItemImages/Testpng/蛍,clothes
-4,カーニバルな服,カーニバルっぽい,250,ItemImages/Testpng/蛍,clothes
+4,カーニバルな服,カーニバルっぽい,2500,ItemImages/Testpng/蛍,clothes
 5,チェックのパンツ,一般的なチェックのズボン,100,ItemImages/Testpng/ヴォジャ,pants
 6,ボーダーパンツ,しましまなズボン,300,ItemImages/Testpng/蛍,pants
 7,めいさいぱんつ,見にくいズボン,250,ItemImages/Testpng/蛍,pants
@@ -10,3 +10,7 @@
 9,めだしぼう,すごく怪しい被り物,50,ItemImages/Testpng/ヴォジャ,headpiece
 10,こあくまなつの,小悪魔になりきれる角,300,ItemImages/Testpng/蛍,headpiece
 11,とてもセクシーな服,なんかすごくとてもセクシーな服,500,ItemImages/Testpng/雷電,clothes
+12,紫の置物,置いておくといいことあるかも,4444,ItemImages/Testpng/八重,goods
+13,めでたい置物,めでたい時に置いておきたい,77777,ItemImages/Testpng/胡桃,goods
+14,小さい壁紙,とても小さな壁紙,100,ItemImages/Testpng/ナヒ,screencustomization
+15,陽気な壁紙,すごく楽しそうな壁紙,3333,ItemImages/Testpng/パカル,screencustomization
