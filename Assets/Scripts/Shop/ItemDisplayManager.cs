@@ -76,4 +76,9 @@ public class ItemDisplayManager : MonoBehaviour
             Debug.LogError($"‰æ‘œ‚Ì“Ç‚İ‚İ‚É¸”s‚µ‚Ü‚µ‚½: {itemData.assetsPass}");
         }
     }
+
+    public void UpdateItemID(int ID)
+    {
+        itemeID = ID;
+    }
 }
