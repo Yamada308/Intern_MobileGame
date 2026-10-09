@@ -27,6 +27,9 @@ public class CharacterView : MonoBehaviour
             return;
         }
 
+        img.type = Image.Type.Simple;
+        img.preserveAspect = true;
+
         //ˆß‘•‚Ì‰æ‘œ‚ğ“Ç‚İ‚ñ‚ÅƒZƒbƒg
         img.sprite = ItemSpriteLoader.Load(item);
 

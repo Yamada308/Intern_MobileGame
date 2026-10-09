@@ -15,6 +15,9 @@ public class ClothItemButton : MonoBehaviour
         //–¼‘O‚ğ•\¦
         nameText.text = item.name;
 
+        icon.type = Image.Type.Simple;
+        icon.preserveAspect = true;
+
         //‰æ‘œ‚ğ“Ç‚İ‚ñ‚Å•\¦
         icon.sprite = ItemSpriteLoader.Load(item);
 
