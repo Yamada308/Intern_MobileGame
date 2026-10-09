@@ -7,7 +7,7 @@ public class ItemDisplayManager : MonoBehaviour
     // インスペクターからアイテム名を表示したいTextMeshProを割り当てる枠
     [SerializeField][Header("アイテムの名前を表示するテキスト")] private TextMeshProUGUI itemNameTextMesh;
     // インスペクターからアイテム画像を表示したいImageを割り当てる枠
-    [SerializeField][Header("アイテムの画像？を表示するテキスト")] private Image itemImageUI;
+    [SerializeField][Header("アイテムの画像を表示するイメージ")] private Image itemImageUI;
     // インスペクターからアイテム説明を表示したいTextMeshProを割り当てる枠
     [SerializeField][Header("アイテムの説明を表示するテキスト")] private TextMeshProUGUI itemExplanationTextMesh;
 

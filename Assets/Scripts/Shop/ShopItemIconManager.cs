@@ -5,7 +5,7 @@ using UnityEngine.UI;
 public class ShopItemIconManager : MonoBehaviour
 {
     // インスペクターからアイテム画像を表示したいImageを割り当てる枠
-    [SerializeField][Header("アイテムの画像？を表示するテキスト")] private Image itemImageUI;
+    [SerializeField][Header("アイテムの画像を表示するイメージ")] private Image itemImageUI;
     // インスペクターからアイテムの値段を表示したいTextMeshProを割り当てる枠
     [SerializeField][Header("アイテムの金額を表示するテキスト")] private TextMeshProUGUI itemPriceTextMesh;
 

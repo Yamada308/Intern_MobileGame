@@ -464,7 +464,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ShopItemIconManager
   itemImageUI: {fileID: 1698592084}
   itemPriceTextMesh: {fileID: 1810129943}
-  itemeID: 6
+  itemeID: 7
 --- !u!1 &213552237
 GameObject:
   m_ObjectHideFlags: 0
@@ -765,6 +765,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 255367132}
+  - component: {fileID: 255367133}
   m_Layer: 5
   m_Name: PageCount
   m_TagString: Untagged
@@ -793,6 +794,24 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &255367133
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 255367131}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fc40c4e36fc725f49846be20642aac5e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PageCountManager
+  itemNameTextMesh: {fileID: 851172506}
+  itemImageUI:
+  - {fileID: 2100066679}
+  - {fileID: 1143506626}
+  selectedColor: {r: 0.20784314, g: 0.20784314, b: 0.20784314, a: 1}
+  notSelectedColor: {r: 0.5254902, g: 0.5254902, b: 0.5254902, a: 1}
 --- !u!1 &287257940
 GameObject:
   m_ObjectHideFlags: 0
@@ -805,7 +824,7 @@ GameObject:
   - component: {fileID: 287257943}
   - component: {fileID: 287257942}
   m_Layer: 5
-  m_Name: Image
+  m_Name: PageImage
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1330,7 +1349,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ShopItemIconManager
   itemImageUI: {fileID: 10807370}
   itemPriceTextMesh: {fileID: 1219029382}
-  itemeID: 15
+  itemeID: 16
 --- !u!1 &409781068
 GameObject:
   m_ObjectHideFlags: 0
@@ -1950,7 +1969,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ShopItemIconManager
   itemImageUI: {fileID: 969975961}
   itemPriceTextMesh: {fileID: 909873951}
-  itemeID: 14
+  itemeID: 15
 --- !u!1 &641991788
 GameObject:
   m_ObjectHideFlags: 0
@@ -2725,7 +2744,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ShopItemIconManager
   itemImageUI: {fileID: 445677512}
   itemPriceTextMesh: {fileID: 1777730324}
-  itemeID: 11
+  itemeID: 12
 --- !u!1 &760447091
 GameObject:
   m_ObjectHideFlags: 0
@@ -2950,7 +2969,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ShopItemIconManager
   itemImageUI: {fileID: 911493522}
   itemPriceTextMesh: {fileID: 1868773887}
-  itemeID: 4
+  itemeID: 5
 --- !u!1 &851061111
 GameObject:
   m_ObjectHideFlags: 0
@@ -3084,7 +3103,7 @@ GameObject:
   - component: {fileID: 851172507}
   - component: {fileID: 851172506}
   m_Layer: 5
-  m_Name: Text (TMP)
+  m_Name: PageText
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3106,7 +3125,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 433, y: -710}
+  m_AnchoredPosition: {x: 420, y: -723}
   m_SizeDelta: {x: 200, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &851172506
@@ -3717,6 +3736,9 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1004127768}
+  - component: {fileID: 1004127771}
+  - component: {fileID: 1004127770}
+  - component: {fileID: 1004127769}
   m_Layer: 5
   m_Name: Item
   m_TagString: Untagged
@@ -3745,13 +3767,66 @@ RectTransform:
   - {fileID: 512880974}
   - {fileID: 380013036}
   - {fileID: 148184328}
+  - {fileID: 1481010834}
   m_Father: {fileID: 1690520967}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 1}
   m_AnchorMax: {x: 0.5, y: 1}
   m_AnchoredPosition: {x: 0, y: -1080}
-  m_SizeDelta: {x: 100, y: 100}
+  m_SizeDelta: {x: 1080, y: 1350}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1004127769
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1004127767}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 18669facd2c861c44843677fff4db0cf, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SwipeController
+  swipeThreshold: 50
+  totalPages: 2
+--- !u!114 &1004127770
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1004127767}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 0, g: 1, b: 0.9980495, a: 0}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 0}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &1004127771
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1004127767}
+  m_CullTransparentMesh: 1
 --- !u!1 &1012583077
 GameObject:
   m_ObjectHideFlags: 0
@@ -3898,7 +3973,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1019527681}
-  - component: {fileID: 1019527682}
   - component: {fileID: 1019527683}
   m_Layer: 0
   m_Name: ItemDatabase
@@ -3922,22 +3996,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1019527682
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1019527680}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4cc3525eb5d049b4b8630907236069e7, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ItemDisplayManager
-  itemNameTextMesh: {fileID: 641991791}
-  itemImageUI: {fileID: 760447094}
-  itemExplanationTextMesh: {fileID: 710042324}
-  itemeID: 11
 --- !u!114 &1019527683
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4302,7 +4360,7 @@ GameObject:
   - component: {fileID: 1143506627}
   - component: {fileID: 1143506626}
   m_Layer: 5
-  m_Name: Image (1)
+  m_Name: Page2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4772,6 +4830,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1220133472}
   - component: {fileID: 1220133471}
+  - component: {fileID: 1220133473}
   m_Layer: 0
   m_Name: PopupManager
   m_TagString: Untagged
@@ -4807,6 +4866,22 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1220133473
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1220133470}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4cc3525eb5d049b4b8630907236069e7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ItemDisplayManager
+  itemNameTextMesh: {fileID: 641991791}
+  itemImageUI: {fileID: 760447094}
+  itemExplanationTextMesh: {fileID: 710042324}
+  itemeID: 1
 --- !u!1 &1240337002
 GameObject:
   m_ObjectHideFlags: 0
@@ -5536,6 +5611,41 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1452479816}
   m_CullTransparentMesh: 1
+--- !u!1 &1481010833
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1481010834}
+  m_Layer: 5
+  m_Name: PageOne
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1481010834
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1481010833}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1004127768}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 100, y: 100}
+  m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &1505700887
 GameObject:
   m_ObjectHideFlags: 0
@@ -5685,7 +5795,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ShopItemIconManager
   itemImageUI: {fileID: 1303635194}
   itemPriceTextMesh: {fileID: 996773563}
-  itemeID: 2
+  itemeID: 3
 --- !u!1 &1596867474
 GameObject:
   m_ObjectHideFlags: 0
@@ -5911,7 +6021,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ShopItemIconManager
   itemImageUI: {fileID: 290776769}
   itemPriceTextMesh: {fileID: 2075202704}
-  itemeID: 12
+  itemeID: 13
 --- !u!1 &1690520966
 GameObject:
   m_ObjectHideFlags: 0
@@ -6401,7 +6511,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ShopItemIconManager
   itemImageUI: {fileID: 1452479818}
   itemPriceTextMesh: {fileID: 1012583079}
-  itemeID: 13
+  itemeID: 14
 --- !u!1 &1810129941
 GameObject:
   m_ObjectHideFlags: 0
@@ -7230,7 +7340,7 @@ GameObject:
   - component: {fileID: 2100066680}
   - component: {fileID: 2100066679}
   m_Layer: 5
-  m_Name: Image
+  m_Name: Page1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
