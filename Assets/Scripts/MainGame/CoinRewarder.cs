@@ -3,9 +3,10 @@ using UnityEngine;
 
 /// <summary>
 /// ゲームの結果を、お金に換える担当(ゲームのシーンに置く)。
-/// 時間切れになったとき、最終スコアをそのままお金(コイン)として所持金に足して保存する。
+/// 時間切れになったとき、最終スコアをそのままお金として所持金に足す。
 /// スコアがマイナスなら 0(減らさない)。
-/// スコアの計算(SwipeJudge)や、お金の記録(PlayerMoney)は知らない。
+/// スコアの計算(SwipeJudge)や、お金の記録(MoneyManager)は知らない。
+/// ※ MoneyManager は TitleScene に置いてある。ゲームのシーンだけで試すときは、そのシーンにも MoneyManager を置く。
 /// </summary>
 public class CoinRewarder : MonoBehaviour
 {
@@ -21,18 +22,29 @@ public class CoinRewarder : MonoBehaviour
     void OnEnable()
     {
         timeLimit.Finished += Pay;
-        PlayerMoney.Changed += Refresh;
     }
 
     void OnDisable()
     {
         timeLimit.Finished -= Pay;
-        PlayerMoney.Changed -= Refresh;
     }
 
     void Start()
     {
-        Refresh();
+        if (MoneyManager.Instance == null)
+        {
+            Debug.LogWarning("CoinRewarder: MoneyManager がシーンにありません。お金は入りません。", this);
+            return;
+        }
+
+        MoneyManager.Instance.OnMoneyChanged += Refresh;
+        Refresh(MoneyManager.Instance.Money);
+    }
+
+    void OnDestroy()
+    {
+        if (MoneyManager.Instance != null)
+            MoneyManager.Instance.OnMoneyChanged -= Refresh;
     }
 
     /// 今のスコアでもらえるお金(マイナスなら 0)。足すことはしない
@@ -46,11 +58,13 @@ public class CoinRewarder : MonoBehaviour
     {
         if (paid) return;
         paid = true;
-        PlayerMoney.Add(CalcReward());
+
+        if (MoneyManager.Instance == null) return;
+        MoneyManager.Instance.Add(CalcReward());
     }
 
-    void Refresh()
+    void Refresh(int money)
     {
-        if (coinText) coinText.text = "所持金 " + PlayerMoney.Money.ToString("N0");
+        if (coinText) coinText.text = "所持金 " + money.ToString("N0");
     }
 }

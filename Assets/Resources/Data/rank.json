@@ -1,0 +1,19 @@
+{
+  "accuracyWeight": 70,
+  "comboWeight": 30,
+  "sRank": 90,
+  "aRank": 70,
+  "bRank": 50,
+  "comments": [
+    { "rank": "S", "messages": ["神配信すぎる!!", "完璧すぎて草", "今日のコメ欄の守護神だ", "伝説の回きた"] },
+    { "rank": "A", "messages": ["いい配信だった!", "安定してるね〜", "また見に来るわ", "なかなかやるじゃん"] },
+    { "rank": "B", "messages": ["まあまあかな", "惜しい!もう少し", "荒らしに負けるな", "次に期待してる"] },
+    { "rank": "C", "messages": ["荒らしに飲まれた…", "次はがんばれ", "コメ欄が大変なことに", "リベンジ待ってる"] }
+  ],
+  "themes": [
+    { "rank": "S", "background": "#FFF3C4", "accent": "#E6A700" },
+    { "rank": "A", "background": "#FFE0E0", "accent": "#D9534F" },
+    { "rank": "B", "background": "#DCEBFA", "accent": "#4A90D9" },
+    { "rank": "C", "background": "#E3E3E3", "accent": "#7A7A7A" }
+  ]
+}
