@@ -6,6 +6,8 @@ public enum ItemCategory
     Headpiece,  // 頭
     Clothes,    // 服
     Pants,      // ズボン
+    Goods,      // グッズ
+    ScreenCustomization,    // 画面着せ替え
     NonCategory,  // カテゴリなし
 }
 

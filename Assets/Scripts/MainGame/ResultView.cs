@@ -1,0 +1,55 @@
+using System.Globalization;
+using TMPro;
+using UnityEngine;
+
+/// <summary>
+/// リザルト画面の表示担当(リザルトのシーンに置く)。
+/// GameResult の中身を、文字にして見せるだけ。文字の書き方は Inspector の Format で変えられる({0} が数字に入れ替わる)。
+/// 使わない項目は、Text 欄を空にしておけば表示されない。
+/// </summary>
+public class ResultView : MonoBehaviour
+{
+    [Header("最高同時接続数")]
+    [SerializeField] TMP_Text peakViewersText;
+    [SerializeField] string peakViewersFormat = "{0}人";
+
+    [Header("お金")]
+    [SerializeField] TMP_Text coinsEarnedText;
+    [SerializeField] string coinsEarnedFormat = "+{0}";
+    [SerializeField] TMP_Text totalCoinsText;        // 獲得分を足したあとの所持金
+    [SerializeField] string totalCoinsFormat = "{0}";
+
+    [Header("スコア(使わないなら空のまま)")]
+    [SerializeField] TMP_Text scoreText;
+    [SerializeField] string scoreFormat = "{0}";
+
+    [Header("正解 / 不正解")]
+    [SerializeField] TMP_Text correctText;
+    [SerializeField] string correctFormat = "{0}";
+    [SerializeField] TMP_Text wrongText;
+    [SerializeField] string wrongFormat = "{0}";
+
+    [Header("そのほか")]
+    [SerializeField] TMP_Text accuracyText;
+    [SerializeField] string accuracyFormat = "正解率 {0}%";
+    [SerializeField] TMP_Text bestComboText;
+    [SerializeField] string bestComboFormat = "最大 {0} 連続";
+
+    void Start()
+    {
+        Show(peakViewersText, peakViewersFormat, GameResult.PeakViewers);
+        Show(coinsEarnedText, coinsEarnedFormat, GameResult.CoinsEarned);
+        Show(totalCoinsText, totalCoinsFormat, PlayerMoney.Money);
+        Show(scoreText, scoreFormat, GameResult.Score);
+        Show(correctText, correctFormat, GameResult.CorrectCount);
+        Show(wrongText, wrongFormat, GameResult.WrongCount);
+        Show(accuracyText, accuracyFormat, GameResult.AccuracyPercent);
+        Show(bestComboText, bestComboFormat, GameResult.BestCombo);
+    }
+
+    void Show(TMP_Text target, string format, int value)
+    {
+        if (target == null) return;
+        target.text = format.Replace("{0}", value.ToString("N0", CultureInfo.InvariantCulture));
+    }
+}

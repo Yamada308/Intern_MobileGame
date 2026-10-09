@@ -1,0 +1,12 @@
+fileFormatVersion: 2
+guid: 66a36c3372b1ff64185fe6bf6950f9e5
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - stageJson: {fileID: 4900000, guid: aa0dc2672b967724db2760fadc1cd375, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

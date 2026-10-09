@@ -16,6 +16,7 @@ public class CommentSpawner : MonoBehaviour
     [SerializeField] ViewerCounter viewers;        // 視聴者数
     [SerializeField] SuperChatManager superChats;  // スパチャ
     [SerializeField] SwipeJudge judge;             // スワイプの判定(任意)
+    [SerializeField] DifficultyScaler difficulty;  // 難易度(任意。あれば troll の割合とコメントの速さを難易度で決める)
 
     [Header("設定")]
     [SerializeField] bool autoComments = true;     // 自動コメントを流すか
@@ -75,9 +76,16 @@ public class CommentSpawner : MonoBehaviour
             if (!database.IsReady) continue;
 
             if (Random.value < autoSuperChatRate && PostSuperChat()) continue;
-            if (Random.value < trollRate && PostComment(trollTag)) continue;
+            if (Random.value < CurrentTrollRate() && PostComment(trollTag)) continue;
             PostComment(mood.Tag);
         }
+    }
+
+    // 悪いコメントの割合。難易度があればそちらを使う
+    float CurrentTrollRate()
+    {
+        if (difficulty != null) return difficulty.TrollRate;
+        return trollRate;
     }
 
     // 視聴者数に応じたコメント間隔(視聴者が多いほど短い)
@@ -86,6 +94,7 @@ public class CommentSpawner : MonoBehaviour
         float perSec = Mathf.Max(0.0001f, viewers.Viewers * commentsPerViewerPerSec);
         float interval = 1f / perSec;
         interval *= Random.Range(0.6f, 1.4f);   // ばらつき
+        if (difficulty != null) interval /= Mathf.Max(0.1f, difficulty.SpeedMultiplier);   // 難易度が高いほど短い
         return Mathf.Clamp(interval, intervalClamp.x, intervalClamp.y);
     }
 }

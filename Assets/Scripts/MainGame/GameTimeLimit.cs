@@ -8,7 +8,7 @@ using UnityEngine;
 /// </summary>
 public class GameTimeLimit : MonoBehaviour
 {
-    [SerializeField] float durationSeconds = 180f;  // 制限時間(秒)
+    float durationSeconds = 60f;                    // 制限時間(秒)。stages.json の値で上書きされる(Inspector には出さない)
     [SerializeField] bool autoStart = true;         // 再生と同時に数え始めるか
 
     float elapsed;
@@ -63,6 +63,12 @@ public class GameTimeLimit : MonoBehaviour
             running = false;
             if (Finished != null) Finished();
         }
+    }
+
+    /// 制限時間を変える(ステージの設定から呼ぶ)
+    public void SetDuration(float seconds)
+    {
+        durationSeconds = Mathf.Max(1f, seconds);
     }
 
     /// 数え始める(autoStart を OFF にしたときに、ボタンやイベントから呼ぶ)
