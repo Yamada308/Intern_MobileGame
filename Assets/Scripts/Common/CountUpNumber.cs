@@ -23,7 +23,7 @@ public class CountUpNumber : MonoBehaviour
     /// 今見えている数字から、目標までなめらかに動かす
     public void CountTo(int target)
     {
-        Begin((int)shown, target);
+        Begin((int)System.Math.Round(shown), target);   // 見えている数字(四捨五入)から始める。切り捨てだと1だけ戻って見える
     }
 
     /// 開始の数字から、目標まで動かす
