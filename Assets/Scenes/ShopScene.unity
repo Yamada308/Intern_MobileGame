@@ -119,6 +119,61 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+--- !u!1 &1891781
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1891783}
+  - component: {fileID: 1891782}
+  m_Layer: 0
+  m_Name: ShopManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1891782
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1891781}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67abdc1e0b2388241a300cbc537c9983, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShopManager
+  itemSlots:
+  - {fileID: 1329696143}
+  - {fileID: 1505700892}
+  - {fileID: 799243992}
+  - {fileID: 742851386}
+  - {fileID: 1604552845}
+  - {fileID: 1782291234}
+  - {fileID: 512880978}
+  - {fileID: 380013040}
+  - {fileID: 148184332}
+  pageCountManager: {fileID: 255367133}
+--- !u!4 &1891783
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1891781}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.37236, y: 0.45597, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &10807368
 GameObject:
   m_ObjectHideFlags: 0
@@ -206,6 +261,7 @@ GameObject:
   - component: {fileID: 80238136}
   - component: {fileID: 80238135}
   - component: {fileID: 80238134}
+  - component: {fileID: 80238137}
   m_Layer: 5
   m_Name: Button (2)
   m_TagString: Untagged
@@ -276,7 +332,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 80238135}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 80238137}
+        m_TargetAssemblyTypeName: TabButtonEvent, Assembly-CSharp
+        m_MethodName: UpdateButtonEvent
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &80238135
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -315,6 +383,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 80238132}
   m_CullTransparentMesh: 1
+--- !u!114 &80238137
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 80238132}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 880abbebfb2f96c49b57d34def3eef1d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TabButtonEvent
+  tabButton: {fileID: 80238132}
+  buttonTab: 2
 --- !u!1 &148184327
 GameObject:
   m_ObjectHideFlags: 0
@@ -647,6 +729,7 @@ GameObject:
   - component: {fileID: 218507000}
   - component: {fileID: 218506999}
   - component: {fileID: 218506998}
+  - component: {fileID: 218507001}
   m_Layer: 5
   m_Name: Button
   m_TagString: Untagged
@@ -717,7 +800,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 218506999}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 218507001}
+        m_TargetAssemblyTypeName: TabButtonEvent, Assembly-CSharp
+        m_MethodName: UpdateButtonEvent
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &218506999
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -756,6 +851,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 218506996}
   m_CullTransparentMesh: 1
+--- !u!114 &218507001
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 218506996}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 880abbebfb2f96c49b57d34def3eef1d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TabButtonEvent
+  tabButton: {fileID: 218506996}
+  buttonTab: 0
 --- !u!1 &255367131
 GameObject:
   m_ObjectHideFlags: 0
@@ -1238,7 +1347,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 330, y: 0}
+  m_AnchoredPosition: {x: 0, y: -440}
   m_SizeDelta: {x: 300, y: 400}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &380013037
@@ -1574,6 +1683,7 @@ GameObject:
   - component: {fileID: 482470861}
   - component: {fileID: 482470860}
   - component: {fileID: 482470859}
+  - component: {fileID: 482470862}
   m_Layer: 5
   m_Name: Button (1)
   m_TagString: Untagged
@@ -1644,7 +1754,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 482470860}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 482470862}
+        m_TargetAssemblyTypeName: TabButtonEvent, Assembly-CSharp
+        m_MethodName: UpdateButtonEvent
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &482470860
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1683,6 +1805,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 482470857}
   m_CullTransparentMesh: 1
+--- !u!114 &482470862
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 482470857}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 880abbebfb2f96c49b57d34def3eef1d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TabButtonEvent
+  tabButton: {fileID: 482470857}
+  buttonTab: 1
 --- !u!1 &507156160
 GameObject:
   m_ObjectHideFlags: 0
@@ -1858,7 +1994,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 330, y: 440}
+  m_AnchoredPosition: {x: -330, y: -440}
   m_SizeDelta: {x: 300, y: 400}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &512880975
@@ -2633,7 +2769,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 440}
+  m_AnchoredPosition: {x: -330, y: 0}
   m_SizeDelta: {x: 300, y: 400}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &742851383
@@ -2858,7 +2994,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -330, y: -440}
+  m_AnchoredPosition: {x: 330, y: 440}
   m_SizeDelta: {x: 300, y: 400}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &799243989
@@ -2982,6 +3118,7 @@ GameObject:
   - component: {fileID: 851061115}
   - component: {fileID: 851061114}
   - component: {fileID: 851061113}
+  - component: {fileID: 851061116}
   m_Layer: 5
   m_Name: Button (3)
   m_TagString: Untagged
@@ -3052,7 +3189,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 851061114}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 851061116}
+        m_TargetAssemblyTypeName: TabButtonEvent, Assembly-CSharp
+        m_MethodName: UpdateButtonEvent
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &851061114
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3091,6 +3240,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 851061111}
   m_CullTransparentMesh: 1
+--- !u!114 &851061116
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 851061111}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 880abbebfb2f96c49b57d34def3eef1d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TabButtonEvent
+  tabButton: {fileID: 851061111}
+  buttonTab: 3
 --- !u!1 &851172504
 GameObject:
   m_ObjectHideFlags: 0
@@ -5684,7 +5847,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -330, y: 0}
+  m_AnchoredPosition: {x: 0, y: 440}
   m_SizeDelta: {x: 300, y: 400}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1505700889
@@ -6400,7 +6563,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: -440}
+  m_AnchoredPosition: {x: 330, y: 0}
   m_SizeDelta: {x: 300, y: 400}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1782291231
@@ -7825,3 +7988,4 @@ SceneRoots:
   - {fileID: 1019527681}
   - {fileID: 1781612442}
   - {fileID: 1220133472}
+  - {fileID: 1891783}

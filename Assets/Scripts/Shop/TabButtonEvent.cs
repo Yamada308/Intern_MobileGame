@@ -1,5 +1,4 @@
 using System.Collections.Generic;
-using System.Diagnostics;
 using UnityEngine;
 
 public class TabButtonEvent : MonoBehaviour
@@ -19,8 +18,7 @@ public class TabButtonEvent : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        // ゲーム始まったら
-        buttonTab = ButtonTab.Dressup;
+        
     }
 
     // Update is called once per frame
@@ -34,21 +32,29 @@ public class TabButtonEvent : MonoBehaviour
 
     public void UpdateButtonEvent()
     {
+        List<int> dressupItemIDs = new List<int>();   // ドレスアップタグの場合服飾系をまとめるリスト
+
         switch (buttonTab)
         {
             case ButtonTab.Dressup: // 着せ替えタブの場合
-                List<int> headpieceItemIDs = ItemDatabaseCSV.Instance.GetItemsByCategory(ItemCategory.Headpiece);   // 頭のアイテムIDリスト
-                List<int> clothesItemIDs = ItemDatabaseCSV.Instance.GetItemsByCategory(ItemCategory.Clothes);       // 服のアイテムIDリスト
-                List<int> pantsItemIDs = ItemDatabaseCSV.Instance.GetItemsByCategory(ItemCategory.Pants);           // ズボンのアイテムIDリスト
+                dressupItemIDs.AddRange(ItemDatabaseCSV.Instance.GetItemsByCategory(ItemCategory.Headpiece));   // 頭のアイテムIDリストを追加
+                dressupItemIDs.AddRange(ItemDatabaseCSV.Instance.GetItemsByCategory(ItemCategory.Clothes));     // 服のアイテムIDリストを追加
+                dressupItemIDs.AddRange(ItemDatabaseCSV.Instance.GetItemsByCategory(ItemCategory.Pants));       // ズボンのアイテムIDリストを追加
+                ShopManager.Instance.SelectTab(dressupItemIDs);
+                Debug.Log($"Dressupタブに変更しました");
                 break;
 
             case ButtonTab.Goods:   // グッズタブの場合
                 List<int> goodsItemIDs = ItemDatabaseCSV.Instance.GetItemsByCategory(ItemCategory.Goods);   // グッズのアイテムIDリスト
+                ShopManager.Instance.SelectTab(goodsItemIDs);
+                Debug.Log($"Goodsタブに変更しました");
                 break;
 
             case ButtonTab.ScreenCustomization: // 画面着せ替えタブの場合
-                List<int> screenCustomization = ItemDatabaseCSV.Instance.GetItemsByCategory(ItemCategory.ScreenCustomization);  // 画面着せ替えのアイテムIDリスト
-            break;
+                List<int> screenCustomizationIDs = ItemDatabaseCSV.Instance.GetItemsByCategory(ItemCategory.ScreenCustomization);  // 画面着せ替えのアイテムIDリスト
+                ShopManager.Instance.SelectTab(screenCustomizationIDs);
+                Debug.Log($"ScreenCustomizationタブに変更しました");
+                break;
 
             case ButtonTab.Membership:  // メンバーシップタブの場合
 
