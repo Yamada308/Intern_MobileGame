@@ -43,11 +43,13 @@ public class SwipeController : MonoBehaviour, IBeginDragHandler, IDragHandler, I
             {
                 // 左へスワイプ（次のページへ）
                 NextPage();
+                ShopItemManager.Instance.ChangePage(1);     // 次のページに
             }
             else
             {
                 // 右へスワイプ（前のページへ）
                 PrevPage();
+                ShopItemManager.Instance.ChangePage(-1);    // 前のページに
             }
         }
     }

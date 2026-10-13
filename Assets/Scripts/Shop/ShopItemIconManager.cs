@@ -9,6 +9,10 @@ public class ShopItemIconManager : MonoBehaviour
     [SerializeField][Header("アイテムの画像を表示するイメージ")] private Image itemImageUI;
     // インスペクターからアイテムの値段を表示したいTextMeshProを割り当てる枠
     [SerializeField][Header("アイテムの金額を表示するテキスト")] private TextMeshProUGUI itemPriceTextMesh;
+    // ポップアップ時に表示させるディスプレイを割り当てる
+    [SerializeField][Header("アイテムの詳細欄を表示するディスプレイ")] private ItemDisplayManager itemDisplayManager;
+    // ポップアップさせるscript
+    [SerializeField][Header("アイテムの詳細ポップアップを表示するscript")] private PopupManager popupManager;
 
     // インスペクターから表示したいアイテムのIDを設定(デバッグ機能)
     [SerializeField][Header("表示するアイテムID")] private int itemeID = 1;
@@ -18,7 +22,15 @@ public class ShopItemIconManager : MonoBehaviour
 
     private void Awake()
     {
-
+        // 割り当て忘れがあったら自動で入れる
+        if (itemDisplayManager == null)
+        {
+            itemDisplayManager = FindFirstObjectByType<ItemDisplayManager>();
+        }
+        if (popupManager == null)
+        {
+            popupManager = FindFirstObjectByType<PopupManager>();
+        }
     }
 
     void Start()
@@ -84,6 +96,19 @@ public class ShopItemIconManager : MonoBehaviour
             // テキストをセット
             itemPriceTextMesh.text = $"{itemData.price:#,##0}円";
         }
+    }
+
+    public void OnClickd()
+    {
+        // アイテム詳細欄に自分のIDを送る
+        itemDisplayManager.UpdateItemID(itemeID);
+
+        // アイテム詳細欄を更新する
+        itemDisplayManager.UpdateDetailAll();
+
+        // ポップアップを立ち上げる
+        popupManager.OpenPopup();
+
     }
 }
 

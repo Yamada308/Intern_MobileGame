@@ -1,10 +1,10 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-public class ShopManager : MonoBehaviour
+public class ShopItemManager : MonoBehaviour
 {
     // 他のスクリプトから簡単に呼び出せるようにするためのシングルトンインスタンス
-    public static ShopManager Instance { get; private set; }
+    public static ShopItemManager Instance { get; private set; }
 
     [SerializeField][Header("アイテムを表示するスロット")] private List<ShopItemIconManager> itemSlots;
     [SerializeField][Header("ページ番号を管理するscript(PageCountManager)")] private PageCountManager pageCountManager;
@@ -36,12 +36,12 @@ public class ShopManager : MonoBehaviour
 
     void Start()
     {
+        List<int> startCategoryItemID = new List<int>();
         // ゲーム起動時の初期表示として指定したカテゴリを読み込んで表示する
-        currentCategoryItemID.AddRange(ItemDatabaseCSV.Instance.GetItemsByCategory(ItemCategory.Headpiece));
-        currentCategoryItemID.AddRange(ItemDatabaseCSV.Instance.GetItemsByCategory(ItemCategory.Clothes));
-        currentCategoryItemID.AddRange(ItemDatabaseCSV.Instance.GetItemsByCategory(ItemCategory.Pants));
-        Debug.Log($"初期タブを設定");
-        SelectTab(currentCategoryItemID);
+        startCategoryItemID.AddRange(ItemDatabaseCSV.Instance.GetItemsByCategory(ItemCategory.Headpiece));
+        startCategoryItemID.AddRange(ItemDatabaseCSV.Instance.GetItemsByCategory(ItemCategory.Clothes));
+        startCategoryItemID.AddRange(ItemDatabaseCSV.Instance.GetItemsByCategory(ItemCategory.Pants));
+        SelectTab(startCategoryItemID);
         
     }
 
@@ -67,6 +67,8 @@ public class ShopManager : MonoBehaviour
     /// </summary>
     public void RefreshPageDisplay()
     {
+        // 総ページ数は2
+        int totalPages = 2;
 
         // 現在のページに表示し始めるデータの開始インデックスを計算する
         int startIndex = (currentPage - 1) * ItemMaxSlot;
@@ -76,7 +78,7 @@ public class ShopManager : MonoBehaviour
         {
             int dataIndex = startIndex + i; // 全体リストの中でのデータの位置
 
-            // リストの範囲内であれば実際のアイテムIDをセットする
+            // リストの範囲内であればアイテムIDをセットする
             if (dataIndex < currentCategoryItemID.Count)
             {
                 itemSlots[i].SetItemID(currentCategoryItemID[dataIndex]);
@@ -90,7 +92,8 @@ public class ShopManager : MonoBehaviour
             // 各スロットのアイコン画像や金額テキストの表示を更新させる
             itemSlots[i].UpdateItemIcon();
         }
-        Debug.Log($"アイコン表示");
+
+        pageCountManager.UpdatePageIndicator(currentPage, totalPages);
     }
 
     /// <summary>
