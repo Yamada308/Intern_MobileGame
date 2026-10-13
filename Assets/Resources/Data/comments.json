@@ -138,7 +138,28 @@
     { "tag": "troll", "text": "お前のプレイセンスないな" },
     { "tag": "troll", "text": "雑魚乙" },
     { "tag": "troll", "text": "TOEICで942点。都内85階建タワマン住み。SuicaとPASMOに10万ずつ入ってて、ランボルギーニムルシエラ乗り。高校時代棒高跳び6m。年収500万以上。身長180センチ超え。ギャンブルも女遊びもしない。星野源似。ハーバード卒。の僕はおかしいですか？"},
-    { "tag": "troll", "text": "もう配信やめろよ" }
+    { "tag": "troll", "text": "もう配信やめろよ" },
+
+    { "tag": "greeting", "text": "こんにちは!" },
+    { "tag": "greeting", "text": "こんばんは〜" },
+    { "tag": "greeting", "text": "初見です、よろしくお願いします" },
+    { "tag": "greeting", "text": "待ってました!" },
+    { "tag": "greeting", "text": "はじまった!" },
+    { "tag": "greeting", "text": "こんにちは〜" },
+    { "tag": "greeting", "text": "お邪魔します" },
+    { "tag": "greeting", "text": "今日も来たよ〜" },
+    { "tag": "greeting", "text": "配信ありがとう!" },
+    { "tag": "greeting", "text": "よろしくです" },
+    { "tag": "greeting", "text": "こん" },
+    { "tag": "greeting", "text": "つ旦" },
+    { "tag": "greeting", "text": "わこつ" },
+    { "tag": "greeting", "text": "Yo" },
+    { "tag": "greeting", "text": "こんちゃー" },
+    { "tag": "greeting", "text": "待ってた" },
+    { "tag": "greeting", "text": "きーたよ" },
+    { "tag": "greeting", "text": "こんちは～" },
+    { "tag": "greeting", "text": "よろーん" }
+
   ],
   "superChats": [
     { "text": "お布施です", "yen": 500 },

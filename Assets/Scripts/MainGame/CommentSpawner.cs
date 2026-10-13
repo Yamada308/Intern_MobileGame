@@ -16,6 +16,9 @@ public class CommentSpawner : MonoBehaviour
     [SerializeField] ViewerCounter viewers;        // 視聴者数
     [SerializeField] SuperChatManager superChats;  // スパチャ
     [SerializeField] SwipeJudge judge;             // スワイプの判定(任意)
+    [SerializeField] ChatRowStyler styler;         // タグごとの行の見た目(任意。troll の枠を変えるなど)
+    [SerializeField] DifficultyScaler difficulty;  // 難易度(任意。あれば troll の割合とコメントの速さを難易度で決める)
+    [SerializeField] GreetingPhase greeting;       // 挨拶フェーズ(任意。あれば挨拶中は自動コメントを流さない)
 
     [Header("設定")]
     [SerializeField] bool autoComments = true;     // 自動コメントを流すか
@@ -44,6 +47,7 @@ public class CommentSpawner : MonoBehaviour
         }
 
         ChatRow row = view.AddMessage(database.RandomUser(), text);
+        if (styler != null) styler.Apply(row, tag);   // タグに合う見た目にする
         MakeSwipeable(row, tag);
         return true;
     }
@@ -73,19 +77,33 @@ public class CommentSpawner : MonoBehaviour
         {
             yield return new WaitForSeconds(CurrentInterval());
             if (!database.IsReady) continue;
-
+            if (greeting != null && greeting.IsActive)
+            {
+                PostComment(greeting.Tag);   // 挨拶タイムは挨拶だけ(スパチャ・troll・通常は流さない)
+                continue;
+            }
             if (Random.value < autoSuperChatRate && PostSuperChat()) continue;
-            if (Random.value < trollRate && PostComment(trollTag)) continue;
+            if (Random.value < CurrentTrollRate() && PostComment(trollTag)) continue;
+
             PostComment(mood.Tag);
         }
+    }
+
+    // 悪いコメントの割合。難易度があればそちらを使う
+    float CurrentTrollRate()
+    {
+        if (difficulty != null) return difficulty.TrollRate;
+        return trollRate;
     }
 
     // 視聴者数に応じたコメント間隔(視聴者が多いほど短い)
     float CurrentInterval()
     {
+        if (greeting != null && greeting.IsActive) return greeting.Interval;
         float perSec = Mathf.Max(0.0001f, viewers.Viewers * commentsPerViewerPerSec);
         float interval = 1f / perSec;
         interval *= Random.Range(0.6f, 1.4f);   // ばらつき
+        if (difficulty != null) interval /= Mathf.Max(0.1f, difficulty.SpeedMultiplier);   // 難易度が高いほど短い
         return Mathf.Clamp(interval, intervalClamp.x, intervalClamp.y);
     }
 }

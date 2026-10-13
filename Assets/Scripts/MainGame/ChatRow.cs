@@ -11,6 +11,7 @@ public class ChatRow : MonoBehaviour
 {
     [Header("参照(Prefab内でつなぐ)")]
     [SerializeField] Image background;   // 行全体の背景(通常は透明、スパチャは色付き)
+    [SerializeField] Image frame;        // フレームの模様(任意。背景の上に重ねる画像。Raycast Target は OFF)
     [SerializeField] Image avatar;       // アイコン(任意)
     [SerializeField] TMP_Text header;    // 名前(スパチャは「名前 ¥金額」)
     [SerializeField] TMP_Text text;      // 通常コメント / スパチャ本文
@@ -19,6 +20,12 @@ public class ChatRow : MonoBehaviour
     [SerializeField] Color normalBackground = new Color(0, 0, 0, 0);
     [SerializeField] Color normalTextColor = Color.white;
     [SerializeField] string nameColorHex = "B0B0B8"; // 名前の色
+
+    void Awake()
+    {
+        // フレームは、見た目を設定されるまで隠しておく
+        if (frame) frame.gameObject.SetActive(false);
+    }
 
     public void SetNormal(string user, string msg)
     {
@@ -42,10 +49,34 @@ public class ChatRow : MonoBehaviour
         header.color = fg;                               // ヘッダーの文字色を設定
         header.text = user + "  ¥" + yen.ToString("N0"); // ユーザー名と金額を表示
         text.gameObject.SetActive(msg.Length > 0);       // 本文がある場合のみ表示
-        text.color = fg;                                 // 本文の文字色を設s定
+        text.color = fg;                                 // 本文の文字色を設定
         text.text = msg;                                 // 本文を表示
         PaintAvatar(user);                               // ユーザー名ごとに決まった色を付ける(仮アイコン)
         gameObject.SetActive(true);                      // 行を表示
+    }
+
+    /// 背景の形・色とフレームの模様を変える(SetNormal / SetSuper のあとに呼ぶ)
+    public void ApplyStyle(RowStyle style)
+    {
+        if (style == null) return;
+
+        // コメントの背景
+        if (style.backgroundSprite != null)
+        {
+            background.sprite = style.backgroundSprite;
+            background.type = Image.Type.Sliced;   // 枠として、角を保ったまま伸び縮みさせる
+        }
+        background.color = style.backgroundColor;
+
+        // フレームの模様(画像がなければ隠す)
+        if (frame == null) return;
+        bool hasFrame = style.frameSprite != null;
+        frame.gameObject.SetActive(hasFrame);
+        if (!hasFrame) return;
+
+        frame.sprite = style.frameSprite;
+        frame.type = Image.Type.Sliced;
+        frame.color = style.frameColor;
     }
 
     // 名前の色(nameColorHex)。読めなければグレー

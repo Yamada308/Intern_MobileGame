@@ -15,14 +15,14 @@ EditorBuildSettings:
     path: Assets/Scenes/MainGameScene.unity
     guid: c7beb2e7048fe9548841d405d7632ba5
   - enabled: 1
+    path: Assets/Scenes/MainResultScene.unity
+    guid: 957018d15847af9469381998863bd794
+  - enabled: 1
     path: Assets/Scenes/HomeScene.unity
     guid: b74441db6834c5d4098b5f36be546d09
   - enabled: 1
     path: Assets/Scenes/DummyGameScene.unity
     guid: 38fe7d6c67328044885f70fa605c45de
-  - enabled: 1
-    path: Assets/Scenes/MainResultScene.unity
-    guid: 957018d15847af9469381998863bd794
   - enabled: 1
     path: Assets/Scenes/ShopScene.unity
     guid: 253020d9ebe06d34da13355dfe420c3d
