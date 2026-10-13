@@ -42,7 +42,7 @@ public class CharacterFullScreen : MonoBehaviour
 
             //çLÇ∞ÇÈ
             characterArea.anchorMin = Vector2.zero;
-            characterArea.anchorMax = Vector2.zero;
+            characterArea.anchorMax = Vector2.one;
             characterArea.offsetMin = Vector2.zero;
             characterArea.offsetMax = Vector2.zero;
 
