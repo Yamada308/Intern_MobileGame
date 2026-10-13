@@ -21,6 +21,7 @@ public class ResultView : MonoBehaviour
     [SerializeField] TMP_Text totalCoinsText;        // 獲得分を足したあとの所持金
     [SerializeField] string totalCoinsFormat = "{0}";
     [SerializeField] CountUpNumber totalCoinsCountUp;    // 任意。獲得前の所持金から、獲得後の所持金までカウントアップ
+    [SerializeField] DeltaPopup totalCoinsDelta;         // 任意。所持金の下などに「+獲得金額」を出す(出しっぱなしにするなら Stay Visible をON)
 
     [Header("スコア(使わないなら空のまま)")]
     [SerializeField] TMP_Text scoreText;
@@ -61,6 +62,8 @@ public class ResultView : MonoBehaviour
 
         if (totalCoinsCountUp != null) totalCoinsCountUp.Play(before, total);
         else Show(totalCoinsText, totalCoinsFormat, total);
+
+        if (totalCoinsDelta != null) totalCoinsDelta.Show(earned);
     }
 
     // 今の所持金(MoneyManager がなければ 0)

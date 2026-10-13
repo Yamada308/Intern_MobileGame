@@ -18,6 +18,7 @@ public class ScoreView : MonoBehaviour
     [SerializeField] TMP_Text scoreText;
     [SerializeField] string scoreFormat = "スコア {0}";   // {0} がスコアの数字に入れ替わる
     [SerializeField] CountUpNumber scoreCountUp;         // 任意。つなぐと、スコアがカウントアップする(その場合 Score Text / Format は使わない)
+    [SerializeField] DeltaPopup scoreDelta;              // 任意。つなぐと、増えた分(+100 など)を数字の近くに出す
 
     [Header("正解(○)")]
     [SerializeField] Image correctIcon;              // 画像は Image 側の Source Image で差し替える
@@ -28,6 +29,8 @@ public class ScoreView : MonoBehaviour
     [SerializeField] Image wrongIcon;
     [SerializeField] TMP_Text wrongCountText;
     [SerializeField] string wrongFormat = "{0}";
+
+    int lastScore;   // 前回のスコア(増減を出すために覚えておく)
 
     void OnEnable()
     {
@@ -41,12 +44,17 @@ public class ScoreView : MonoBehaviour
 
     void Start()
     {
+        lastScore = judge.Score;
         if (scoreCountUp != null) scoreCountUp.SetImmediate(judge.Score);
         Refresh(judge.Score, judge.CorrectCount, judge.WrongCount);
     }
 
     void Refresh(int score, int correct, int wrong)
     {
+        int diff = score - lastScore;
+        lastScore = score;
+        if (scoreDelta != null && diff != 0) scoreDelta.Show(diff);
+
         if (scoreCountUp != null)
         {
             scoreCountUp.CountTo(score);
