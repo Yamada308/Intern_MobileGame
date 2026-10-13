@@ -3,6 +3,7 @@ using UnityEngine;
 
 public enum ItemCategory
 {
+    NoData,     // ‰Šú‚â‰½‚à“ü‚Á‚Ä‚È‚¢ê‡
     Headpiece,  // “ª
     Clothes,    // •
     Pants,      // ƒYƒ{ƒ“
