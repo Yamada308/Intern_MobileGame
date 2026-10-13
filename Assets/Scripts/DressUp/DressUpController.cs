@@ -7,6 +7,8 @@ public class DressUpController : MonoBehaviour
     [SerializeField] CharacterView character;
     [SerializeField] ClothListView ownedList;
     [SerializeField] ClothListView equippedList;
+    [SerializeField] RectTransform[] tabButtons;
+    [SerializeField] float selectedScale = 1.2f;
 
     IClothDataSource source;
     List<ItemData> owned;
@@ -33,6 +35,8 @@ public class DressUpController : MonoBehaviour
 
         state.Changed += OnChanged;
 
+        UpdateTabVisual(0);
+
         //最初の画面の表示
         Refresh();
     }
@@ -41,7 +45,12 @@ public class DressUpController : MonoBehaviour
     void OnDestroy() => state.Changed -= OnChanged;
 
     //左のタブボタンが押されたときに呼ばれる
-    public void OnTabSelected(int tabIndex) => Refresh();
+    public void OnTabSelected(int tabIndex)
+    {
+        Debug.Log($"タブ{tabIndex}が押されました。");
+        UpdateTabVisual(tabIndex);
+        Refresh();
+    }
 
     void OnChanged()
     {
@@ -63,5 +72,14 @@ public class DressUpController : MonoBehaviour
 
         //右にキャラが今身に着けている衣装を並べるタップで脱ぐ
         equippedList.Show(state.Items.ToList(), item => state.Unequip(item.category));
+    }
+
+    void UpdateTabVisual(int selectedIndex)
+    {
+        for(int i = 0; i < tabButtons.Length; i++)
+        {
+            float scale = (i == selectedIndex) ? selectedScale : 1f;
+            tabButtons[i].localScale = Vector3.one * scale;
+        }
     }
 }

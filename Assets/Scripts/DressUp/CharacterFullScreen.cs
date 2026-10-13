@@ -1,0 +1,76 @@
+using UnityEngine;
+using UnityEngine.UI;
+
+public class CharacterFullScreen : MonoBehaviour
+{
+    [SerializeField] RectTransform characterArea;
+    [SerializeField] GameObject[] hideOnFullScreen;
+    [SerializeField] Button toggleButton;
+
+    [SerializeField] Image buttonIcon;
+    [SerializeField] Sprite enterSprite;
+    [SerializeField] Sprite exitSprite;
+
+    bool IsFullScreen;
+
+    Vector2 savedAnchorMin, savedAnchorMax, savedOffsetMin, savedOffsetMax;
+    int savedSiblingIndex;
+
+    void Awake()
+    {
+        //ボタンを押されたらtoggleを呼ぶ。
+        //インスペクターのonClickには設定しないこと
+        toggleButton.onClick.AddListener(Toggle);    
+    }
+
+    public void Toggle() => SetFullScreen(!IsFullScreen);
+
+    void SetFullScreen(bool on)
+    {
+        if (on == IsFullScreen) return;
+
+        IsFullScreen = on;
+
+        if(on)
+        {
+            //今の大きさ・位置・重なり順を保存
+            savedAnchorMin = characterArea.anchorMin;
+            savedAnchorMax = characterArea.anchorMax;
+            savedOffsetMin = characterArea.offsetMin;
+            savedOffsetMax = characterArea.offsetMax;
+            savedSiblingIndex = characterArea.GetSiblingIndex();
+
+            //広げる
+            characterArea.anchorMin = Vector2.zero;
+            characterArea.anchorMax = Vector2.one;
+            characterArea.offsetMin = Vector2.zero;
+            characterArea.offsetMax = Vector2.zero;
+
+            //一番手前に出す   
+            characterArea.SetAsLastSibling();
+        }
+        else
+        {
+            //保存しておいた状態に戻す
+            characterArea.anchorMin = savedAnchorMin;
+            characterArea.anchorMax = savedAnchorMax;
+            characterArea.offsetMin = savedOffsetMin;
+            characterArea.offsetMax = savedOffsetMax;
+            characterArea.SetSiblingIndex(savedSiblingIndex);
+        }
+
+        //他のUIを隠す
+        foreach(var go in hideOnFullScreen)
+        {
+            if(go != null)
+            {
+                go.SetActive(!on);
+            }
+        }
+
+        if(buttonIcon != null && enterSprite != null && exitSprite != null)
+        {
+            buttonIcon.sprite = on ?exitSprite : enterSprite;
+        }
+    }
+}
