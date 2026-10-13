@@ -3,15 +3,17 @@ using System.Collections;
 using UnityEngine;
 
 /// <summary>
-/// ゲーム開始前のカウントダウン担当(3, 2, 1, START!)。
-/// 数える間はゲームの時間を止め(Time.timeScale = 0)、終わったら再開するだけ。
-/// 見た目は CountdownView が担当する。
+/// ゲーム開始前の演出担当。
+/// (任意)中央のアイコンをタップ → 3, 2, 1, START! の順に進めて、ゲームを始める。
+/// 待っている間はゲームの時間を止め(Time.timeScale = 0)、始まる瞬間に再開するだけ。
+/// 見た目は CountdownView、アイコンの待ち受けは StartIconGate が担当する。
 /// 注意: この部品は、CountdownView を置いた画面を覆う物とは別のオブジェクトに付けること(見た目を消しても動き続けるため)。
 /// </summary>
 [DefaultExecutionOrder(-200)]
 public class GameCountdown : MonoBehaviour
 {
     [SerializeField] CountdownView view;
+    [SerializeField] StartIconGate startGate;    // 任意。つなぐと、アイコンをタップするまでカウントダウンを始めない
     [SerializeField] int startFrom = 3;          // 何から数えるか
     [SerializeField] float stepSeconds = 1f;     // 1つ数える時間(秒)
     [SerializeField] string goText = "START!";   // 数え終わりに出す文字
@@ -55,6 +57,13 @@ public class GameCountdown : MonoBehaviour
 
     IEnumerator Run()
     {
+        // アイコンのタップ待ち(つないでいなければ飛ばす)
+        if (startGate != null)
+        {
+            view.ShowText("");
+            yield return startGate.WaitForTap();
+        }
+
         for (int n = startFrom; n >= 1; n--)
         {
             view.ShowText(n.ToString());
