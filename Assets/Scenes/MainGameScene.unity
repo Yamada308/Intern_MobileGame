@@ -272,6 +272,7 @@ GameObject:
   - component: {fileID: 52604640}
   - component: {fileID: 52604641}
   - component: {fileID: 52604642}
+  - component: {fileID: 52604643}
   m_Layer: 0
   m_Name: ChatManager
   m_TagString: Untagged
@@ -435,12 +436,28 @@ MonoBehaviour:
   judge: {fileID: 52604640}
   styler: {fileID: 0}
   difficulty: {fileID: 119871338}
+  greeting: {fileID: 52604643}
   autoComments: 1
   autoSuperChatRate: 0.06
   commentsPerViewerPerSec: 0.0009
   intervalClamp: {x: 0.15, y: 4}
   trollTag: troll
   trollRate: 0.25
+--- !u!114 &52604643
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 52604632}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0161b53105abf2b428ecc9c7d642e73e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GreetingPhase
+  seconds: 10
+  tag: greeting
+  interval: 0.7
 --- !u!1 &59570532
 GameObject:
   m_ObjectHideFlags: 0
@@ -882,6 +899,7 @@ GameObject:
   - component: {fileID: 185163754}
   - component: {fileID: 185163753}
   - component: {fileID: 185163752}
+  - component: {fileID: 185163755}
   m_Layer: 5
   m_Name: ScoreText
   m_TagString: Untagged
@@ -943,7 +961,7 @@ MonoBehaviour:
   m_fontSizeMin: 18
   m_fontSizeMax: 72
   m_fontStyle: 0
-  m_HorizontalAlignment: 1
+  m_HorizontalAlignment: 4
   m_VerticalAlignment: 256
   m_textAlignment: 65535
   m_characterSpacing: 0
@@ -1008,6 +1026,22 @@ RectTransform:
   m_AnchoredPosition: {x: 655, y: 400}
   m_SizeDelta: {x: -362.8499, y: 50}
   m_Pivot: {x: 0.5, y: 0}
+--- !u!114 &185163755
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 185163751}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9477c94a046804f4a809a5e484e57abf, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CountUpNumber
+  text: {fileID: 185163752}
+  format: "\u53CE\u76CA:{0}\u5186"
+  duration: 0.4
+  startDelay: 0
 --- !u!1 &260352442
 GameObject:
   m_ObjectHideFlags: 0
@@ -1664,6 +1698,7 @@ MonoBehaviour:
   judge: {fileID: 52604640}
   scoreText: {fileID: 185163752}
   scoreFormat: "\u53CE\u76CA \uFF1A{0}"
+  scoreCountUp: {fileID: 185163755}
   correctIcon: {fileID: 59570534}
   correctCountText: {fileID: 1438529192}
   correctFormat: '{0}'
