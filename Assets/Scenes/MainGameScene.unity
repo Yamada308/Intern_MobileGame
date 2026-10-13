@@ -433,6 +433,7 @@ MonoBehaviour:
   viewers: {fileID: 52604636}
   superChats: {fileID: 52604635}
   judge: {fileID: 52604640}
+  styler: {fileID: 0}
   difficulty: {fileID: 119871338}
   autoComments: 1
   autoSuperChatRate: 0.06
@@ -1905,11 +1906,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 979061508}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d210df00a38a1034ca4ea4d9aaa298aa, type: 3}
+  m_Script: {fileID: 11500000, guid: 7d9268e8484cc7d4ca0ba271067ae7ea, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::MainGameSceneChanger
+  m_EditorClassIdentifier: Assembly-CSharp::SceneChanger
   timeLimit: {fileID: 1640967074}
-  nextScene: 3
+  nextSceneName: MainResultScene
   delaySeconds: 0.5
 --- !u!1 &1012230446
 GameObject:
