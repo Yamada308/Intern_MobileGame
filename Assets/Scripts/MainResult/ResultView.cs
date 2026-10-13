@@ -6,6 +6,7 @@ using UnityEngine;
 /// リザルト画面の表示担当(リザルトのシーンに置く)。
 /// GameResult の中身を、文字にして見せるだけ。文字の書き方は Inspector の Format で変えられる({0} が数字に入れ替わる)。
 /// 使わない項目は、Text 欄を空にしておけば表示されない。
+/// 獲得金額・所持金は、CountUpNumber をつなぐとカウントアップで見せる(つなぐ場合、その項目の Text / Format は使わない)。
 /// </summary>
 public class ResultView : MonoBehaviour
 {
@@ -16,8 +17,10 @@ public class ResultView : MonoBehaviour
     [Header("お金")]
     [SerializeField] TMP_Text coinsEarnedText;
     [SerializeField] string coinsEarnedFormat = "+{0}";
+    [SerializeField] CountUpNumber coinsEarnedCountUp;   // 任意。獲得金額を 0 からカウントアップ
     [SerializeField] TMP_Text totalCoinsText;        // 獲得分を足したあとの所持金
     [SerializeField] string totalCoinsFormat = "{0}";
+    [SerializeField] CountUpNumber totalCoinsCountUp;    // 任意。獲得前の所持金から、獲得後の所持金までカウントアップ
 
     [Header("スコア(使わないなら空のまま)")]
     [SerializeField] TMP_Text scoreText;
@@ -38,13 +41,26 @@ public class ResultView : MonoBehaviour
     void Start()
     {
         Show(peakViewersText, peakViewersFormat, GameResult.PeakViewers);
-        Show(coinsEarnedText, coinsEarnedFormat, GameResult.CoinsEarned);
-        Show(totalCoinsText, totalCoinsFormat, CurrentMoney());
+        ShowMoney();
         Show(scoreText, scoreFormat, GameResult.Score);
         Show(correctText, correctFormat, GameResult.CorrectCount);
         Show(wrongText, wrongFormat, GameResult.WrongCount);
         Show(accuracyText, accuracyFormat, GameResult.AccuracyPercent);
         Show(bestComboText, bestComboFormat, GameResult.BestCombo);
+    }
+
+    // 獲得金額と所持金(CountUpNumber があればカウントアップ、なければそのまま表示)
+    void ShowMoney()
+    {
+        int earned = GameResult.CoinsEarned;
+        int total = CurrentMoney();
+        int before = Mathf.Max(0, total - earned);   // 獲得前の所持金(獲得分はすでに MoneyManager に足されている)
+
+        if (coinsEarnedCountUp != null) coinsEarnedCountUp.Play(0, earned);
+        else Show(coinsEarnedText, coinsEarnedFormat, earned);
+
+        if (totalCoinsCountUp != null) totalCoinsCountUp.Play(before, total);
+        else Show(totalCoinsText, totalCoinsFormat, total);
     }
 
     // 今の所持金(MoneyManager がなければ 0)

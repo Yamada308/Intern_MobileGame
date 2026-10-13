@@ -6,6 +6,7 @@ using UnityEngine.UI;
 /// <summary>
 /// スコアと、正解(○)・不正解(×)の数の表示担当。
 /// ・スコアの文字の書き方は、Score Format で変えられる
+/// ・スコアをカウントアップで見せたいときは、Score Count Up に CountUpNumber をつなぐ(書き方は CountUpNumber の Format 側で決める)
 /// ・○と×は、文字ではなく、ヒエラルキーに置いた Image(アイコン画像)で見せる。画像は Image の Source Image に入れ替えるだけ
 /// </summary>
 public class ScoreView : MonoBehaviour
@@ -16,6 +17,7 @@ public class ScoreView : MonoBehaviour
     [Header("スコア")]
     [SerializeField] TMP_Text scoreText;
     [SerializeField] string scoreFormat = "スコア {0}";   // {0} がスコアの数字に入れ替わる
+    [SerializeField] CountUpNumber scoreCountUp;         // 任意。つなぐと、スコアがカウントアップする(その場合 Score Text / Format は使わない)
 
     [Header("正解(○)")]
     [SerializeField] Image correctIcon;              // 画像は Image 側の Source Image で差し替える
@@ -39,12 +41,20 @@ public class ScoreView : MonoBehaviour
 
     void Start()
     {
+        if (scoreCountUp != null) scoreCountUp.SetImmediate(judge.Score);
         Refresh(judge.Score, judge.CorrectCount, judge.WrongCount);
     }
 
     void Refresh(int score, int correct, int wrong)
     {
-        if (scoreText) scoreText.text = Apply(scoreFormat, score);
+        if (scoreCountUp != null)
+        {
+            scoreCountUp.CountTo(score);
+        }
+        else if (scoreText)
+        {
+            scoreText.text = Apply(scoreFormat, score);
+        }
         if (correctCountText) correctCountText.text = Apply(correctFormat, correct);
         if (wrongCountText) wrongCountText.text = Apply(wrongFormat, wrong);
     }
