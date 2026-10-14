@@ -85,7 +85,5 @@ public class SwipeController : MonoBehaviour, IBeginDragHandler, IDragHandler, I
         {
             pageCountManager.UpdatePageIndicator(currentPage, totalPages);
         }
-
-        Debug.Log($"ページ変更: {currentPage} / {totalPages}");
     }
 }

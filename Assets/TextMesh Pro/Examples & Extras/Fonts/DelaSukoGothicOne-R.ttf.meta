@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: 0cf0cccf829e68e4b9bfe279dd81bd62
+guid: 49ae8751e1562214a85b8c2a28943057
 TrueTypeFontImporter:
   externalObjects: {}
   serializedVersion: 4
@@ -9,7 +9,7 @@ TrueTypeFontImporter:
   characterPadding: 1
   includeFontData: 1
   fontNames:
-  - Noto Sans JP
+  - DelaSuko Gothic One
   fallbackFontReferences: []
   customCharacters: 
   fontRenderingMode: 0

@@ -8,7 +8,7 @@ public class BuyItemCount : MonoBehaviour
     // インスペクターからアイテムの購入数を表示したいTextMeshProを割り当てる枠
     [SerializeField][Header("アイテムの購入数を表示するテキスト")] private TextMeshProUGUI buyItemTextMesh;
 
-    private int buyItemCount = 0;
+    private int buyItemCount = 1;
 
     void Start()
     {
