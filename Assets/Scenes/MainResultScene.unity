@@ -153,7 +153,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 502, y: 1025}
+  m_AnchoredPosition: {x: 335, y: 985}
   m_SizeDelta: {x: -780, y: -2060}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &178216815
@@ -559,7 +559,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -192, y: 895}
+  m_AnchoredPosition: {x: -288, y: 895}
   m_SizeDelta: {x: -780, y: -2060}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &824147509
@@ -648,7 +648,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_margin: {x: 0, y: 0, z: -109.893845, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -696,7 +696,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -22, y: 748}
+  m_AnchoredPosition: {x: 232, y: 748}
   m_SizeDelta: {x: -780, y: -2060}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &898057084
@@ -793,7 +793,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_margin: {x: -475.63437, y: 0, z: 0, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -1132,9 +1132,28 @@ MonoBehaviour:
   m_GameObject: {fileID: 1292029001}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 61e1d10f390b993418026e7f51ef0771, type: 3}
+  m_Script: {fileID: 11500000, guid: 8b30797b0c9d13143ba340fda9d937b6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ResultView
+  peakViewersText: {fileID: 178216816}
+  peakViewersFormat: "{0}\u4EBA"
+  coinsEarnedText: {fileID: 898057085}
+  coinsEarnedFormat: +{0}
+  coinsEarnedCountUp: {fileID: 0}
+  totalCoinsText: {fileID: 1461713049}
+  totalCoinsFormat: '{0}'
+  totalCoinsCountUp: {fileID: 0}
+  totalCoinsDelta: {fileID: 0}
+  scoreText: {fileID: 0}
+  scoreFormat: '{0}'
+  correctText: {fileID: 0}
+  correctFormat: '{0}'
+  wrongText: {fileID: 0}
+  wrongFormat: '{0}'
+  accuracyText: {fileID: 0}
+  accuracyFormat: "\u6B63\u89E3\u7387 {0}%"
+  bestComboText: {fileID: 0}
+  bestComboFormat: "\u6700\u5927 {0} \u9023\u7D9A"
 --- !u!114 &1292029005
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1150,7 +1169,7 @@ MonoBehaviour:
   pointText: {fileID: 1316608695}
   rankText: {fileID: 741064611}
   commentText: {fileID: 1621346101}
-  themeView: {fileID: 0}
+  themeView: {fileID: 1292029006}
   pointFormat: "\u8A55\u4FA1\u70B9 {0}"
   rankFormat: '{0}'
 --- !u!114 &1292029006
@@ -1201,7 +1220,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 182, y: 465}
+  m_AnchoredPosition: {x: 182, y: 427}
   m_SizeDelta: {x: -780, y: -2060}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &1316608694
@@ -1298,7 +1317,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_margin: {x: -96.15712, y: 0, z: -133.93318, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -1338,7 +1357,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 385, y: -1008}
+  m_AnchoredPosition: {x: 342, y: -974}
   m_SizeDelta: {x: -780, y: -2060}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1461713049
