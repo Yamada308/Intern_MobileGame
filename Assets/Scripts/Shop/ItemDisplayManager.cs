@@ -24,16 +24,25 @@ public class ItemDisplayManager : MonoBehaviour
 
     void Start()
     {
-        // オブジェクトで初期シーンのデータを取得
+        UpdateDetailAll();
+
+
+    }
+
+    /// <summary>
+    /// 詳細欄の名前、画像、説明の表示を更新する
+    /// </summary>
+    public void UpdateDetailAll()
+    {
+        // オブジェクトで詳細欄に表示させるアイテムのデータを取得
         itemData = ItemDatabaseCSV.Instance.GetItem(itemeID);
 
         // 最初のアイテム名表示を更新
         UpdateItemeNameText();
-        // 最初のアイテム説明表示を更新
-        UpdateItemeExplanationText();
         // 最初のアイテム画像表示を更新
         UpdateItemImage();
-
+        // 最初のアイテム説明表示を更新
+        UpdateItemeExplanationText();
     }
 
     // アイテム名テキストの表示内容を更新するメソッド
@@ -77,8 +86,19 @@ public class ItemDisplayManager : MonoBehaviour
         }
     }
 
+    /// <summary>
+    /// 詳細欄に表示させるアイテムのIDを更新する
+    /// </summary>
     public void UpdateItemID(int ID)
     {
         itemeID = ID;
+    }
+
+    /// <summary>
+    /// 詳細欄に表示さているアイテムのIDを渡す
+    /// </summary>
+    public int GetItemID()
+    {
+        return itemeID;
     }
 }

@@ -62,10 +62,14 @@ public class ItemDataSaveManager : MonoBehaviour
             // シーン切り替え時にもこのオブジェクトが破壊されないように保護
             DontDestroyOnLoad(gameObject);
 
-            // OSごとの安全な書き込み領域のパスを取得
-            folderPath = Path.Combine(Application.persistentDataPath, "SaveData");
+            //// OSごとの安全な書き込み領域のパスを取得
+            //folderPath = Path.Combine(Application.persistentDataPath, "SaveData");
 
-            // フォルダパスとファイル名を結合してフルパスを作成
+            //// フォルダパスとファイル名を結合してフルパスを作成
+            //filePath = Path.Combine(folderPath, "AcquiredItemeData.json");
+
+            // プロジェクト内の Assets/Resources/Data に保存するパスを指定
+            folderPath = Path.Combine(Application.dataPath, "Resources/Data");
             filePath = Path.Combine(folderPath, "AcquiredItemeData.json");
 
             // 起動時に保存済みのデータがあれば読み込みを行う
