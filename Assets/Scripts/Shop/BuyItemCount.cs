@@ -77,7 +77,7 @@ public class BuyItemCount : MonoBehaviour
     public void ResetBuyItemCount()
     {
         // 購入数をリセット
-        buyItemCount = 0;
+        buyItemCount = 1;
 
         // 0が表示されるように表示内容を更新
         UpdateBuyItemText();

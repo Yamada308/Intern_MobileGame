@@ -13,7 +13,8 @@ public enum MembershipRankType
 
 public class MembershipRank : MonoBehaviour
 {
-    
+    //外部からアクセスできるようにするためのシングルトンインスタンス
+    public static MembershipRank Instance { get; private set; }
 
     // インスペクターからランクカラーイメージを表示したいImageを割り当てる枠
     [SerializeField][Header("メンバーシップランクの画像を表示するイメージ")] private Image rankImageUI;
@@ -25,6 +26,21 @@ public class MembershipRank : MonoBehaviour
     [SerializeField][Header("高ランクのイメージカラー")] private Color highRankColor = new Color(86f / 255f, 255f / 255f, 218f / 255f, 1f);
 
     private MembershipRankType currentRankType = MembershipRankType.NotRank;
+
+    private void Awake()
+    {
+        if (Instance != null)
+        {
+            Destroy(gameObject);
+            return;
+        }
+
+        //シングルトンインスタンスを設定
+        Instance = this;
+
+        // 破棄されないようにする
+        DontDestroyOnLoad(gameObject);
+    }
 
     void Start()
     {
