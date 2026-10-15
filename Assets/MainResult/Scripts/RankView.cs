@@ -1,0 +1,41 @@
+using TMPro;
+using UnityEngine;
+
+// 表示だけ担当: 詳細画面の評価点・ランク・ランク別コメント・ランク別の色を出す
+// (ランクを回して発表する演出は RankReveal の担当。ここは、発表のあとに見える詳細画面側)
+public class RankView : MonoBehaviour
+{
+    [SerializeField] TMP_Text pointText;
+    [SerializeField] TMP_Text rankText;          // 任意。ランクを文字で見せるなら
+    [SerializeField] RankFace rankFace;          // 任意。ランクを画像で見せるなら(回さず、そのまま表示)
+    [SerializeField] TMP_Text commentText;
+    [SerializeField] RankThemeView themeView;
+    [SerializeField] string pointFormat = "評価点 {0}";
+    [SerializeField] string rankFormat = "{0}";
+
+    void Start()
+    {
+        RankOutcome outcome = RankOutcome.Create();
+
+        if (pointText != null)
+        {
+            pointText.text = pointFormat.Replace("{0}", outcome.Point.ToString());
+        }
+        if (rankText != null)
+        {
+            rankText.text = rankFormat.Replace("{0}", outcome.Rank);
+        }
+        if (rankFace != null)
+        {
+            rankFace.Show(outcome.Rank);
+        }
+        if (commentText != null)
+        {
+            commentText.text = RankCommentPicker.Pick(outcome.Rank, outcome.Settings);
+        }
+        if (themeView != null)
+        {
+            themeView.Apply(outcome.Rank, outcome.Settings);
+        }
+    }
+}

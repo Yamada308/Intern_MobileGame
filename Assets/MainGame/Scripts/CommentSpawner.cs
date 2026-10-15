@@ -16,7 +16,7 @@ public class CommentSpawner : MonoBehaviour
     [SerializeField] ViewerCounter viewers;        // 視聴者数
     [SerializeField] SuperChatManager superChats;  // スパチャ
     [SerializeField] SwipeJudge judge;             // スワイプの判定(任意)
-    [SerializeField] ChatRowStyler styler;         // タグごとの行の見た目(任意。troll の枠を変えるなど)
+    [SerializeField] ChatRowStyler styler;         // 行の見た目(任意。今のテーマに合わせて、通常・troll の見た目にする)
     [SerializeField] DifficultyScaler difficulty;  // 難易度(任意。あれば troll の割合とコメントの速さを難易度で決める)
     [SerializeField] GreetingPhase greeting;       // 挨拶フェーズ(任意。あれば挨拶中は自動コメントを流さない)
 
@@ -47,7 +47,7 @@ public class CommentSpawner : MonoBehaviour
         }
 
         ChatRow row = view.AddMessage(database.RandomUser(), text);
-        if (styler != null) styler.Apply(row, tag);   // タグに合う見た目にする
+        ApplyStyle(row, tag);   // 今のテーマの見た目にする
         MakeSwipeable(row, tag);
         return true;
     }
@@ -59,6 +59,16 @@ public class CommentSpawner : MonoBehaviour
         if (!database.TryPickSuperChat(out s)) return false;
         superChats.Post(database.RandomUser(), s.yen, s.text);
         return true;
+    }
+
+    // タグから行の種類(通常 / troll)を決めて、見た目を当てる
+    void ApplyStyle(ChatRow row, string tag)
+    {
+        if (styler == null) return;
+
+        ChatRowKind kind = ChatRowKind.Normal;
+        if (tag == trollTag) kind = ChatRowKind.Troll;
+        styler.Apply(row, kind);
     }
 
     // 行をスワイプできるようにして、判定担当につなぐ

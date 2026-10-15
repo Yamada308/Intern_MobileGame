@@ -13,6 +13,7 @@ using UnityEngine;
 public class CountUpNumber : MonoBehaviour
 {
     [SerializeField] TMP_Text text;
+    [SerializeField] SpriteNumber spriteNumber;  // 任意。つなぐと、文字ではなく数字の画像で見せる(その場合 Text / Format は使わない)
     [SerializeField] string format = "{0}";      // {0} が数字に入れ替わる。例: "収益 : {0}" "+{0}"
     [SerializeField] float duration = 0.4f;      // 動く時間(秒)。ゲーム中は短め、リザルトは長め
     [SerializeField] float startDelay = 0f;      // 動き始めるまでの待ち(秒)。リザルトで順番に見せたいとき用
@@ -90,6 +91,12 @@ public class CountUpNumber : MonoBehaviour
 
     void Draw(int value)
     {
+        if (spriteNumber != null)
+        {
+            spriteNumber.Set(value);
+            return;
+        }
+
         if (text == null)
         {
             return;

@@ -18,6 +18,7 @@ public class SuperChatManager : MonoBehaviour
 
     [Header("つなぐもの")]
     [SerializeField] ChatView view;          // チャット欄の表示
+    [SerializeField] ChatRowStyler styler;   // 行の見た目(任意。今のテーマのスパチャ用の見た目にする。色は金額のまま)
 
     [Header("表示(任意)")]
     [SerializeField] TMP_Text scTotalText;   // SC合計
@@ -55,7 +56,8 @@ public class SuperChatManager : MonoBehaviour
     public void Post(string user, int yen, string msg)
     {
         Tier tier = GetTier(yen);
-        view.AddSuperChat(user, yen, msg, tier.background, tier.text);
+        ChatRow row = view.AddSuperChat(user, yen, msg, tier.background, tier.text);
+        if (styler != null) styler.Apply(row, ChatRowKind.Super);   // 今のテーマの見た目にする
 
         total += yen;
         Refresh();
