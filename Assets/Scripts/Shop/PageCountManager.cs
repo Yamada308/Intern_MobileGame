@@ -29,7 +29,7 @@ public class PageCountManager : MonoBehaviour
     /// <param name="totalPages">総ページ数</param>
     public void UpdatePageIndicator(int currentPage, int totalPages)
     {
-        // 1. 各ドットの色を更新
+        // 各ドットの色を更新
         for (int i = 0; i < itemImageUI.Count; i++)
         {
             // 総ページ数を超えるドットは非表示にする

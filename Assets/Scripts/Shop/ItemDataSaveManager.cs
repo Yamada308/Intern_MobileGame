@@ -11,8 +11,7 @@ using UnityEngine;
 /// 所持アイテム1つ分のデータ（IDと個数）
 /// [Serializable] を付けることで JsonUtility での保存やインスペクター表示が可能になる
 /// </summary>
-[Serializable]
-public class InventoryItem
+[Serializable]public class InventoryItem
 {
     public int itemID; // アイテムのID（マスターデータ「ItemDatabaseCSV」のIDと対応）
     public int count;  // そのアイテムの所持個数
@@ -29,8 +28,7 @@ public class InventoryItem
 /// JSONファイル全体を包むデータ構造
 /// JsonUtility は List<T> 単体を直接JSON化できないため、このクラスを外箱として使用する
 /// </summary>
-[Serializable]
-public class SaveData
+[Serializable]public class SaveData
 {
     // 所持アイテムのリスト
     public List<InventoryItem> inventory = new List<InventoryItem>();
@@ -62,15 +60,18 @@ public class ItemDataSaveManager : MonoBehaviour
             // シーン切り替え時にもこのオブジェクトが破壊されないように保護
             DontDestroyOnLoad(gameObject);
 
-            //// OSごとの安全な書き込み領域のパスを取得
-            //folderPath = Path.Combine(Application.persistentDataPath, "SaveData");
 
-            //// フォルダパスとファイル名を結合してフルパスを作成
-            //filePath = Path.Combine(folderPath, "AcquiredItemeData.json");
-
-            // プロジェクト内の Assets/Resources/Data に保存するパスを指定
-            folderPath = Path.Combine(Application.dataPath, "Resources/Data");
+#if UNITY_EDITOR
+            // プロジェクト内に保存するパスを指定
+            folderPath = Path.Combine(Application.dataPath, "Resources/Data/Debug");
             filePath = Path.Combine(folderPath, "AcquiredItemeData.json");
+#else
+            // OSごとの安全な書き込み領域のパスを取得
+            folderPath = Path.Combine(Application.persistentDataPath, "SaveData");
+
+            // フォルダパスとファイル名を結合してフルパスを作成
+            filePath = Path.Combine(folderPath, "AcquiredItemeData.json");
+#endif
 
             // 起動時に保存済みのデータがあれば読み込みを行う
             LoadGameData();
@@ -149,5 +150,27 @@ public class ItemDataSaveManager : MonoBehaviour
             Debug.Log("[SaveManager] 新しいセーブデータを作成します。");
             saveData = new SaveData();
         }
+    }
+
+    /// <summary>
+    /// Jsonの中身を空にする
+    /// </summary>
+    public void Clear()
+    {
+        // メモリ上の所持アイテムリストを空っぽに初期化する
+        saveData = new SaveData();
+
+        // 実際に保存されているJSONファイルが存在すれば削除する
+        if (File.Exists(filePath))
+        {
+            File.Delete(filePath);
+            Debug.Log($"[SaveManager] インベントリのセーブファイルを削除しました: {filePath}");
+        }
+
+        // 空になった状態をファイルとして再保存する
+        SaveGameData();
+
+
+        Debug.Log("[SaveManager] データをリセット（クリア）しました。");
     }
 }
