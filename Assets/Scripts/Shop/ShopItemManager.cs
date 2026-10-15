@@ -12,7 +12,7 @@ public class ShopItemManager : MonoBehaviour
     private List<int> currentCategoryItemID = new List<int>();  // 現在選択中のカテゴリに含まれる全アイテムのIDリスト
     private int currentPage = 1;                                // 現在表示しているページ番号
     private const int ItemMaxSlot = 9;                          // 1ページあたりに表示する最大アイテム数
-    private const int NO_DATA_ITEM_ID = 1;                      // 余り枠や空きスロットに表示するダミーデータ
+    private const int NO_DATA_ITEM_ID = 0;                      // 余り枠や空きスロットに表示するダミーデータ
 
     void Awake()
     {

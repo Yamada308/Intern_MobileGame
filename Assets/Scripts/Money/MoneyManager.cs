@@ -20,16 +20,18 @@ public class MoneyManager : MonoBehaviour
         get
         {
 #if UNITY_EDITOR 
-            string dir = Path.Combine(Application.dataPath, "Data");
+            string dir = Path.Combine(Application.dataPath, "Resources/Data/Debug");
             Directory.CreateDirectory(dir);
             return Path.Combine(dir, "money.json");
 #else
-            return Path.Combine(Application.persistentDataPath, "money.json");
+            return Path.Combine(Application.persistentDataPath, "SaveData", "money.json");
 #endif
         }
     }
 
-    //外部からの現在の所持金を取得するためのプロパティ
+    /// <summary>
+    /// 外部からの現在の所持金を取得するためのプロパティ
+    /// </summary>
     public int Money => data.money;
 
     private void Awake()
@@ -48,7 +50,10 @@ public class MoneyManager : MonoBehaviour
         Load();
     }
 
-    //所持金を増やす
+    /// <summary>
+    /// 所持金を増やす
+    /// </summary>
+    /// <param name="amount">負の数は無効</param>
     public void Add(int amount)
     {
         //負の値は無視する
@@ -59,25 +64,45 @@ public class MoneyManager : MonoBehaviour
 
         //所持金を増やす
         data.money += amount;
+
+        // 所持金が上限(999,999,999)より上なら上限にする
+        if (data.money >= 999999999)
+        {
+            data.money = 999999999;
+        }
+
         Changed();
     }
 
-    //所持金を減らす
-    public bool TrySpend(int amount)
+    /// <summary>
+    /// 所持金を減らす
+    /// </summary>
+    /// <param name="amount">負の数は無効</param>
+    public void Spend(int amount)
     {
-        //負の値や所持金が足りない場合は失敗
-        if (amount <= 0 || data.money < amount)
+        //負の値は何もしない
+        if (amount <= 0)
         {
-            return false;
+            return;
         }
 
         //所持金を減らす
         data.money -= amount;
+
+        // 所持金が0以下だったら0にする
+        if (data.money <= 0)
+        {
+            data.money = 0;
+        }
+
+        
         Changed();
-        return true;
+        
     }
 
-    //所持金が変更されたときに呼ばれるメソッド
+    /// <summary>
+    /// 所持金が変更されたときに呼ばれるメソッド
+    /// </summary>
     void Changed()
     {
         //イベントに登録しているリスナーへ新しい所持金を通知する
@@ -87,13 +112,15 @@ public class MoneyManager : MonoBehaviour
         Save();
     }
 
-    //データを保存する
+    /// <summary>
+    /// データを保存する
+    /// </summary>
     public void Save()
     {
         try
         {
             //データをJSON形式に変換して保存する
-            string json = JsonUtility.ToJson(data,true);
+            string json = JsonUtility.ToJson(data, true);
 
             //クラッシュ対策用の一時ファイルパスを作成
             string tmp = SavePath+ ".tmp";
@@ -116,8 +143,10 @@ public class MoneyManager : MonoBehaviour
         }
     }
 
-    //データをロードする
-    void Load()
+    /// <summary>
+    /// データをロードする
+    /// </summary>
+    public void Load()
     {
         try
         {
@@ -134,6 +163,33 @@ public class MoneyManager : MonoBehaviour
         }
         //データが存在しない場合は新しいデータを作成する
         data ??= new PlayerSaveData();
+    }
+
+    /// <summary>
+    /// データをきれいにする
+    /// </summary>
+    public void Clear()
+    {
+        // メモリ上のデータを新品の状態に新しく作り直す
+        data = new PlayerSaveData();
+
+        // 実際に保存されているJSONファイルが存在すれば削除する
+        if (File.Exists(SavePath))
+        {
+            File.Delete(SavePath);
+            Debug.Log($"[MoneyManager] セーブファイルを削除しました: {SavePath}");
+        }
+
+        // 初期化した状態を即座にファイルとして再保存する
+        Save();
+
+        // エディタ上の表示をすぐに更新させる（エディタ実行時のみ）
+#if UNITY_EDITOR
+        UnityEditor.AssetDatabase.Refresh();
+#endif
+
+        // 画面側のUIにも初期化された所持金を通知して反映させる
+        Changed();
     }
 
     //アプリケーションが一時停止したときに呼ばれるメソッド
