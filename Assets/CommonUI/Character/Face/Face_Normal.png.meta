@@ -55,7 +55,7 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 2
+  spriteMode: 1
   spriteExtrude: 1
   spriteMeshType: 1
   alignment: 0
@@ -120,95 +120,7 @@ TextureImporter:
     forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
-    sprites:
-    - serializedVersion: 2
-      name: Face_Normal_0
-      rect:
-        serializedVersion: 2
-        x: 1043
-        y: 3553
-        width: 123
-        height: 55
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 2021f63d548b81210800000000000000
-      internalID: 1303994702163284482
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Face_Normal_1
-      rect:
-        serializedVersion: 2
-        x: 1049
-        y: 3481
-        width: 127
-        height: 79
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 77fb0b25b287dc4a0800000000000000
-      internalID: -6571464153797443721
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Face_Normal_2
-      rect:
-        serializedVersion: 2
-        x: 1001
-        y: 3456
-        width: 8
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 83320831ec111c670800000000000000
-      internalID: 8557140343768752952
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Face_Normal_3
-      rect:
-        serializedVersion: 2
-        x: 961
-        y: 3392
-        width: 89
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: a8670238091595850800000000000000
-      internalID: 6366209229381990026
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
+    sprites: []
     outline: []
     customData: 
     physicsShape: []
@@ -227,6 +139,8 @@ TextureImporter:
       Face_Normal_1: -6571464153797443721
       Face_Normal_2: 8557140343768752952
       Face_Normal_3: 6366209229381990026
+      Face_Normal_4: -82211178
+      Face_Normal_5: 483908375
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
