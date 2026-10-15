@@ -55,7 +55,7 @@ public class ChatRow : MonoBehaviour
         gameObject.SetActive(true);                      // 行を表示
     }
 
-    /// 背景の形・色とフレームの模様を変える(SetNormal / SetSuper のあとに呼ぶ)
+    /// テーマの見た目を反映する(SetNormal / SetSuper のあとに呼ぶ)。空や OFF の項目は、今の見た目のまま
     public void ApplyStyle(RowStyle style)
     {
         if (style == null) return;
@@ -66,15 +66,56 @@ public class ChatRow : MonoBehaviour
             background.sprite = style.backgroundSprite;
             background.type = Image.Type.Sliced;   // 枠として、角を保ったまま伸び縮みさせる
         }
-        background.color = style.backgroundColor;
+        if (style.overrideBackgroundColor)
+        {
+            background.color = style.backgroundColor;
+        }
 
-        // フレームの模様(画像がなければ隠す)
+        // 名前と本文の色
+        if (style.overrideTextColors)
+        {
+            header.color = style.headerColor;
+            text.color = style.textColor;
+        }
+
+        // コメント1つぶんの高さ(0 なら Prefab のまま)
+        LayoutElement layout = GetComponent<LayoutElement>();
+        if (layout != null && style.minHeight > 0f)
+        {
+            layout.minHeight = style.minHeight;
+        }
+
+        // アイコン(出さない設定なら隠す。場所を残すかは keepAvatarSpace で決める)
+        if (avatar != null)
+        {
+            if (style.showAvatar)
+            {
+                avatar.gameObject.SetActive(true);
+                avatar.enabled = true;
+                if (style.avatarSprite != null)
+                {
+                    avatar.sprite = style.avatarSprite;   // 形だけ変わる。人ごとの色は、そのまま残る
+                }
+            }
+            else if (style.keepAvatarSpace)
+            {
+                avatar.gameObject.SetActive(true);
+                avatar.enabled = false;                   // 絵は見えないが、場所と Spacing は残る
+            }
+            else
+            {
+                avatar.gameObject.SetActive(false);       // 場所ごと消える(文字が左に詰まる)
+            }
+        }
+
+        // フレームの模様(登録の中からランダムに1つ。なければ隠す)
         if (frame == null) return;
-        bool hasFrame = style.frameSprite != null;
+        Sprite frameSprite = style.PickFrameSprite();
+        bool hasFrame = frameSprite != null;
         frame.gameObject.SetActive(hasFrame);
         if (!hasFrame) return;
 
-        frame.sprite = style.frameSprite;
+        frame.sprite = frameSprite;
         frame.type = Image.Type.Sliced;
         frame.color = style.frameColor;
     }

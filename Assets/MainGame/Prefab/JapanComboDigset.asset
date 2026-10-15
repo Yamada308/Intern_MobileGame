@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1a6aa15bc5170434283be64239ce843e, type: 3}
+  m_Name: JapanComboDigset
+  m_EditorClassIdentifier: Assembly-CSharp::DigitSet
+  digits:
+  - {fileID: 7705153394730929338, guid: 6b0a92e1010003e48b192a9e2a614d5f, type: 3}
+  - {fileID: 1733962038328557370, guid: 67131faca9609aa48b9bfdd19f26efe5, type: 3}
+  - {fileID: 4350697978776657038, guid: ec53c2cf02e723c499890d61743ac7a3, type: 3}
+  - {fileID: 8060580921724593689, guid: 8fd19e507e0b8c146968df79192e8757, type: 3}
+  - {fileID: -5434254870613222150, guid: b180953db590fe24d988db3d343d056e, type: 3}
+  - {fileID: 3802477883088758644, guid: a86aa88c7243e534ba3a7fc2676f7a1e, type: 3}
+  - {fileID: -8036972506620518259, guid: d36895057c4b9474ba8b12dfa6ea7262, type: 3}
+  - {fileID: -1482499956153686288, guid: 3df7d7dada54d9e4fb9a23b36b419b91, type: 3}
+  - {fileID: -5674204354004092552, guid: af21f9219d2c15049a9db7da351a208d, type: 3}
+  - {fileID: 2929954880568310600, guid: ee7d7549cbbf3e94599689b58641855b, type: 3}
+  comma: {fileID: 0}
