@@ -18,8 +18,15 @@ public class CollectionSlot : MonoBehaviour
     //CSVのデータと所持個数を受け取って、表示内容を設定
     public void Setup(ItemData data, int count)
     {
-        nameText.text = data.name;
-        countText.text = $"x{count}";
+       if(nameText != null )
+       {
+           nameText.text = data.name;
+       }
+
+       if(countText != null)
+       {
+           countText.text = $"x{count}";
+       }
 
         //CSVのassetsPassをResourcesからの相対パスとして読む。
         // Resources.Loadは拡張子を付けると見つからないので外す

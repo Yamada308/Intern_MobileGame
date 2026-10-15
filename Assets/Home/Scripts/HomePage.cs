@@ -3,6 +3,7 @@ using System.Collections;
 using System.Xml.Serialization;
 using UnityEngine;
 using UnityEngine.EventSystems;
+using UnityEngine.Rendering;
 
 public class HomePage : MonoBehaviour,IBeginDragHandler,IDragHandler,IEndDragHandler
 {
@@ -38,6 +39,18 @@ public class HomePage : MonoBehaviour,IBeginDragHandler,IDragHandler,IEndDragHan
     private float pageWidth;
     private float dragStartX;
     private Coroutine snapRoutine;
+    private bool[] hasPageContent;  //ページごとに中身があるかを記録
+
+    private void Awake()
+    {
+        //初めは前頁進めれる
+        hasPageContent = new bool[pageCount];
+
+        for(int i = 0; i < pageCount;i++)
+        {
+            hasPageContent[i] = true;
+        }
+    }
 
     private void Start()
     {
@@ -67,7 +80,7 @@ public class HomePage : MonoBehaviour,IBeginDragHandler,IDragHandler,IEndDragHan
         float x = dragStartX + dragDistance;
 
         //動かせる周囲を制限
-        float min = -(pageCount - 1) * pageWidth - pageWidth * overScroll;
+        float min = -MaxPageIndex * pageWidth - pageWidth * overScroll;
         float max = pageWidth * overScroll;
 
         pagesRoot.anchoredPosition = new Vector2(Mathf.Clamp(x, min, max), 0);
@@ -95,7 +108,7 @@ public class HomePage : MonoBehaviour,IBeginDragHandler,IDragHandler,IEndDragHan
     public void GoToPage(int index)
     {
         //範囲外の番号が来ても壊れないように書生
-        index = Mathf.Clamp(index, 0, pageCount - 1);
+        index = Mathf.Clamp(index, 0, MaxPageIndex);
 
         bool changed = index != currentPage;
 
@@ -151,5 +164,39 @@ public class HomePage : MonoBehaviour,IBeginDragHandler,IDragHandler,IEndDragHan
 
         //誤差が残らないように最終位置に合わせる
         pagesRoot.anchoredPosition = new Vector2(targetX, 0);
+    }
+
+    private int MaxPageIndex
+    {
+        get
+        {
+            for(int i = pageCount - 1; i > 0;i--)
+            {
+                if (hasPageContent[i])
+                {
+                    return i;
+                }
+            }
+            return 0;
+        }
+    }
+
+    public void SetHasPageContent(int index,bool hasContent)
+    {
+        if (index <= 0 || index >= pageCount) return;
+
+        hasPageContent[index] = hasContent;
+
+        //ページ点も進める数の分だけ表示
+        if(dots != null)
+        {
+            dots.SetCount(MaxPageIndex + 1);
+        }
+
+        //今いるおえーじが進めない範囲になったら戻す
+        if(currentPage > MaxPageIndex)
+        {
+            GoToPage(MaxPageIndex);
+        }
     }
 }

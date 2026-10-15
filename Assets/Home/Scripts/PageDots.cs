@@ -29,4 +29,13 @@ public class PageDots : MonoBehaviour
             dots[i].rectTransform.localScale = new Vector3(scale, scale, 1f);
         }
     }
+
+    /// <summary>進めるページの数だけ点をひょじ</summary>
+    public void SetCount(int count)
+    {
+        for(int i = 0;i < dots.Length;i++)
+        {
+            dots[i].gameObject.SetActive(i < count);
+        }
+    }
 }

@@ -6,7 +6,7 @@
         },
         {
             "itemID": 2,
-            "count": 4
+            "count": 5
         },
         {
             "itemID": 1,
@@ -19,6 +19,22 @@
         {
             "itemID": 14,
             "count": 1
+        },
+        {
+            "itemID": 11,
+            "count": 1
+        },
+        {
+            "itemID": 5,
+            "count": 5
+        },
+        {
+            "itemID": 4,
+            "count": 2
+        },
+        {
+            "itemID": 3,
+            "count": 0
         }
     ]
 }
