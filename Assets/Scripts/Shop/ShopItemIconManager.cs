@@ -1,5 +1,4 @@
 using TMPro;
-using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -94,7 +93,7 @@ public class ShopItemIconManager : MonoBehaviour
         if (itemPriceTextMesh != null)
         {
             // テキストをセット
-            itemPriceTextMesh.text = $"{itemData.price:#,##0}円";
+            itemPriceTextMesh.text = $"{itemData.price:#,##0}";
         }
     }
 

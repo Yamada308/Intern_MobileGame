@@ -8,6 +8,7 @@ public class ShopItemManager : MonoBehaviour
 
     [SerializeField][Header("アイテムを表示するスロット")] private List<ShopItemIconManager> itemSlots;
     [SerializeField][Header("ページ番号を管理するscript(PageCountManager)")] private PageCountManager pageCountManager;
+    [SerializeField][Header("最初に開いたときに表示させるタブを取得(一番左のタブ)")] private TabButtonEvent tabButtonEvent;
 
     private List<int> currentCategoryItemID = new List<int>();  // 現在選択中のカテゴリに含まれる全アイテムのIDリスト
     private int currentPage = 1;                                // 現在表示しているページ番号
@@ -36,12 +37,8 @@ public class ShopItemManager : MonoBehaviour
 
     void Start()
     {
-        List<int> startCategoryItemID = new List<int>();
-        // ゲーム起動時の初期表示として指定したカテゴリを読み込んで表示する
-        startCategoryItemID.AddRange(ItemDatabaseCSV.Instance.GetItemsByCategory(ItemCategory.Headpiece));
-        startCategoryItemID.AddRange(ItemDatabaseCSV.Instance.GetItemsByCategory(ItemCategory.Clothes));
-        startCategoryItemID.AddRange(ItemDatabaseCSV.Instance.GetItemsByCategory(ItemCategory.Pants));
-        SelectTab(startCategoryItemID);
+        // タブボタン表記更新
+        tabButtonEvent.UpdateButtonEvent();
         
     }
 

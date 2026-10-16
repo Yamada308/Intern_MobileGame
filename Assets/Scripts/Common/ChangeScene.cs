@@ -7,8 +7,18 @@ public class ChangeScene : MonoBehaviour
     // シーンの遷移
     public void SceneChange(string sceneName)
     {
-        StartCoroutine(FadeAndSwitchScene(sceneName));
+        // 遷移先がインゲームならフェード使用しない
+        if (sceneName == "MainGameScene")
+        {
+            // シーンを切り替える
+            SceneTransition.Go(sceneName);
+        }
 
+        // それ以外の遷移先ならフェードあり遷移
+        else
+        {
+            StartCoroutine(FadeAndSwitchScene(sceneName));
+        }
     }
 
     private IEnumerator FadeAndSwitchScene(string sceneName)

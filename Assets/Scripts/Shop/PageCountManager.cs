@@ -7,12 +7,11 @@ public class PageCountManager : MonoBehaviour
 {
     // インスペクターからページ数を表示したいTextMeshProを割り当てる枠
     [SerializeField][Header("ページ数を表示するテキスト")] private TextMeshProUGUI itemNameTextMesh;
+    // ページ数に応じた画像を表示するためのImageコンポーネント
+    [SerializeField][Header("ページ画像を表示するイメージ")] private Image pageImage;
     // インスペクターからページイメージを表示したいImageを割り当てる枠
-    [SerializeField][Header("ページ数カウントの画像を表示するイメージ")] private List<Image> itemImageUI;
+    [SerializeField][Header("ページ数カウントの画像を表示するスプライト(要素0が1ページ以降昇順)")] private List<Sprite> itemImageSprite;
 
-    [Header("色の設定")]
-    [SerializeField][Header("選択中ページのイメージカラー")] private Color selectedColor = new Color(53f / 255f, 53f / 255f, 53f / 255f, 1f);
-    [SerializeField][Header("非選択ページのイメージカラー")] private Color notSelectedColor = new Color(134f / 255f, 134f / 255f, 134f / 255f, 1f);
 
     private int currentPage = 1; // 現在のページ数
 
@@ -29,26 +28,14 @@ public class PageCountManager : MonoBehaviour
     /// <param name="totalPages">総ページ数</param>
     public void UpdatePageIndicator(int currentPage, int totalPages)
     {
-        // 各ドットの色を更新
-        for (int i = 0; i < itemImageUI.Count; i++)
+        int spriteIndex = currentPage - 1;
+
+        if (pageImage != null && itemImageSprite != null && itemImageSprite.Count > spriteIndex)
         {
-            // 総ページ数を超えるドットは非表示にする
-            if (i >= totalPages)
+            if (spriteIndex >= 0 && itemImageSprite[spriteIndex] != null)
             {
-                itemImageUI[i].gameObject.SetActive(false);
-                continue;
-            }
-
-            itemImageUI[i].gameObject.SetActive(true);
-
-            // インデックスと現在のページを比較して色を切り替え
-            if (i == currentPage - 1)
-            {
-                itemImageUI[i].color = selectedColor;
-            }
-            else
-            {
-                itemImageUI[i].color = notSelectedColor;
+                pageImage.sprite = itemImageSprite[spriteIndex];
+                pageImage.gameObject.SetActive(true); // 画像を表示状態にする
             }
         }
 
