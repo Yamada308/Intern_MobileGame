@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: bba37e2cdb3d32048bbbdd61c96fc641
+guid: 7d03e552268bc4a4a8166f51ea3f23d3
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 4651442983300480380
-    second: Sample_wagasa_Blue_0
+      213: 4239933877794409328
+    second: UI_Transition_Parasol_Pink_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -113,13 +113,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Sample_wagasa_Blue_0
+      name: UI_Transition_Parasol_Pink_0
       rect:
         serializedVersion: 2
-        x: 87
-        y: 53
-        width: 1367
-        height: 1372
+        x: 0
+        y: 0
+        width: 597
+        height: 597
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -128,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: c7dbb98bfbe3d8040800000000000000
-      internalID: 4651442983300480380
+      spriteID: 07b8411d56547da30800000000000000
+      internalID: 4239933877794409328
       vertices: []
       indices: 
       edges: []
@@ -148,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Sample_wagasa_Blue_0: 4651442983300480380
+      UI_Transition_Parasol_Pink_0: 4239933877794409328
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
