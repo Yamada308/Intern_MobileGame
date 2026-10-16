@@ -7,6 +7,7 @@ using UnityEngine;
 /// (任意)中央のアイコンをタップ → 3, 2, 1, START! の順に進めて、ゲームを始める。
 /// 待っている間はゲームの時間を止め(Time.timeScale = 0)、始まる瞬間に再開するだけ。
 /// 見た目は CountdownView、アイコンの待ち受けは StartIconGate が担当する。
+/// 傘の遷移(SceneTransition)の最中は、数え始めずに待つ。
 /// 注意: この部品は、CountdownView を置いた画面を覆う物とは別のオブジェクトに付けること(見た目を消しても動き続けるため)。
 /// </summary>
 [DefaultExecutionOrder(-200)]
@@ -57,6 +58,9 @@ public class GameCountdown : MonoBehaviour
 
     IEnumerator Run()
     {
+        // 傘の遷移が終わるまで待つ(傘の下で、数え始めないように)
+        while (SceneTransition.IsBusy) yield return null;
+
         // アイコンのタップ待ち(つないでいなければ飛ばす)
         if (startGate != null)
         {

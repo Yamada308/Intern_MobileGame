@@ -11,7 +11,7 @@ public class ChangeScene : MonoBehaviour
         if (sceneName == "MainGameScene")
         {
             // シーンを切り替える
-            SceneManager.LoadScene(sceneName);
+            SceneTransition.Go(sceneName);
         }
 
         // それ以外の遷移先ならフェードあり遷移
