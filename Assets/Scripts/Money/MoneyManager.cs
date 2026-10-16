@@ -1,5 +1,4 @@
 using System;
-using System.IO;
 using UnityEngine;
 
 public class MoneyManager : MonoBehaviour
@@ -14,25 +13,11 @@ public class MoneyManager : MonoBehaviour
     //実際のデータを保持する構造体/クラス
     PlayerSaveData data;
 
-    //データを保存するパス
-    string SavePath
-    {
-        get
-        {
-#if UNITY_EDITOR 
-            string dir = Path.Combine(Application.dataPath, "Resources/Data/Debug");
-            Directory.CreateDirectory(dir);
-            return Path.Combine(dir, "money.json");
-#else
-            return Path.Combine(Application.persistentDataPath, "SaveData", "money.json");
-#endif
-        }
-    }
-
+    
     /// <summary>
     /// 外部からの現在の所持金を取得するためのプロパティ
     /// </summary>
-    public int Money => data.money;
+    public int Money => PlayerSaveDataManager.Instance.Data.money;
 
     private void Awake()
     {
@@ -47,7 +32,14 @@ public class MoneyManager : MonoBehaviour
         DontDestroyOnLoad(gameObject);
 
         //データをロードする
-        Load();
+        PlayerSaveDataManager.Instance.Load();
+
+        data = PlayerSaveDataManager.Instance.Data;
+    }
+
+    private void Start()
+    {
+        
     }
 
     /// <summary>
@@ -109,98 +101,8 @@ public class MoneyManager : MonoBehaviour
         OnMoneyChanged?.Invoke(data.money);
 
         //データを保存する
-        Save();
+        PlayerSaveDataManager.Instance.Save();
     }
 
-    /// <summary>
-    /// データを保存する
-    /// </summary>
-    public void Save()
-    {
-        try
-        {
-            //データをJSON形式に変換して保存する
-            string json = JsonUtility.ToJson(data, true);
-
-            //クラッシュ対策用の一時ファイルパスを作成
-            string tmp = SavePath+ ".tmp";
-
-            //一時ファイルに書き込む
-            File.WriteAllText(tmp,json);
-
-            //既存のファイルがあれば削除する
-            if (File.Exists(SavePath))
-            {
-                File.Delete(SavePath);
-            }
-
-            File.Move(tmp,SavePath);
-        }
-        catch(Exception e)
-        {
-            //エラーが発生した場合はログに出力する
-            Debug.LogError($"Failed to save money data: {e}");
-        }
-    }
-
-    /// <summary>
-    /// データをロードする
-    /// </summary>
-    public void Load()
-    {
-        try
-        {
-            //データが存在する場合は読み込む
-            if (File.Exists(SavePath))
-            {
-                data = JsonUtility.FromJson<PlayerSaveData>(File.ReadAllText(SavePath));
-            }
-        }
-        catch(Exception e)
-        {
-            //エラーが発生した場合はログに出力する
-            Debug.LogError($"Failed to load money data: {e}");
-        }
-        //データが存在しない場合は新しいデータを作成する
-        data ??= new PlayerSaveData();
-    }
-
-    /// <summary>
-    /// データをきれいにする
-    /// </summary>
-    public void Clear()
-    {
-        // メモリ上のデータを新品の状態に新しく作り直す
-        data = new PlayerSaveData();
-
-        // 実際に保存されているJSONファイルが存在すれば削除する
-        if (File.Exists(SavePath))
-        {
-            File.Delete(SavePath);
-            Debug.Log($"[MoneyManager] セーブファイルを削除しました: {SavePath}");
-        }
-
-        // 初期化した状態を即座にファイルとして再保存する
-        Save();
-
-        // エディタ上の表示をすぐに更新させる（エディタ実行時のみ）
-#if UNITY_EDITOR
-        UnityEditor.AssetDatabase.Refresh();
-#endif
-
-        // 画面側のUIにも初期化された所持金を通知して反映させる
-        Changed();
-    }
-
-    //アプリケーションが一時停止したときに呼ばれるメソッド
-    void OnApplicationPause(bool pause)
-    {
-        if(pause)
-        {
-            Save();
-        }
-    }
-
-    //アプリケーションが終了したときに呼ばれるメソッド
-    void OnApplicationQuit() => Save();
+    
 }
