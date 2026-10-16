@@ -4,6 +4,8 @@ public class MembershipByButton : MonoBehaviour
 {
     // ポップアップを閉じるscript
     [SerializeField][Header("メンバーシップ購入ポップアップを非表示にするscript")] private PopupManager popupManager;
+    [SerializeField][Header("メンバーシップランクタイプを表示するscript")] private MembershipRankDisplay membershipRankDisplay;
+    [SerializeField][Header("メンバーシップボタンを管理するscript")] private MembershipButtonFunction membershipButton;
 
     MembershipRankType membershipRankType;
 
@@ -27,10 +29,14 @@ public class MembershipByButton : MonoBehaviour
     public void OnBuyButton()
     {
         // メンバーシップランクを更新
-        MembershipRank.Instance.SetRankType(membershipRankType);
+        MembershipRankManager.Instance.SetRankType(membershipRankType);
 
         // 画面上部のメンバーシップ表示を更新
-        MembershipRank.Instance.UpdateMembershipRank();
+        membershipRankDisplay.UpdateMembershipRank();
+
+        // メンバーシップボタンを更新
+        membershipButton.UpdateMembershipButton();
+
 
         // ポップアップを閉じる
         popupManager.ClosePopup();

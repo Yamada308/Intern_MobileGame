@@ -3,6 +3,8 @@ using UnityEngine.InputSystem;
 
 public class DebugKeyboard : MonoBehaviour
 {
+    [SerializeField]private MembershipRankDisplay membershipRankDisplay = null;
+    [SerializeField]private MembershipButtonFunction membershipButton = null;
 
     void Update()
     {
@@ -26,12 +28,20 @@ public class DebugKeyboard : MonoBehaviour
 
         if (Keyboard.current.pKey.wasPressedThisFrame)
         {
-            MoneyManager.Instance.Clear();
+            PlayerSaveDataManager.Instance.Clear();
             ItemDataSaveManager.Instance.Clear();
 
             MoneyText.Instance.UpdateMoneyText();
 
+            if (membershipRankDisplay != null)
+            {
+                membershipRankDisplay.UpdateMembershipRank();
+            }
 
+            if (membershipButton != null)
+            {
+                membershipButton.UpdateMembershipButton();
+            }
         }
 
     }
