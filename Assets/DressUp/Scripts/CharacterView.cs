@@ -1,39 +1,44 @@
-using NUnit.Framework.Internal.Commands;
 using UnityEngine;
-using UnityEngine.UI;
+using UnityEngine.UI; 
 
+//キャラクター表示
 public class CharacterView : MonoBehaviour
 {
-    [SerializeField] Image headPieceImage;
+    [SerializeField] Image headpieceImage;
     [SerializeField] Image clothesImage;
     [SerializeField] Image pantsImage;
 
-    //装備状態に合わせて、キャラの見た目を更新
     public void Refresh(EquipState state)
     {
-        //カテゴリごとに装備しているものを調べ、対応するimageに反映
-        Apply(headPieceImage, state.Get(ItemCategory.Headpiece));
+        Apply(headpieceImage, state.Get(ItemCategory.Headpiece));
         Apply(clothesImage, state.Get(ItemCategory.Clothes));
         Apply(pantsImage, state.Get(ItemCategory.Pants));
     }
 
-    //1つのimageに衣装を反映
-    void Apply(Image img,ItemData item)
+    void Apply(Image img, ItemData item)
     {
-        //なにも装備していないカテゴリは、Imageを非表示にして終わり
-        if(item == null)
+        // 何も着ていないカテゴリは非表示
+        if (item == null)
         {
             img.enabled = false;
             return;
         }
 
-        img.type = Image.Type.Simple;
-        img.preserveAspect = true;
-
-        //衣装の画像を読み込んでセット
+        // 衣装の画像をセット
         img.sprite = ItemSpriteLoader.Load(item);
-
-        //画像が読み込めた時だけ表示する
         img.enabled = img.sprite != null;
+
+        // 衣装ごとの合わせ位置を反映する
+        var fit = ClothFitStore.Get(item.id);
+        var rt = img.rectTransform;
+
+        // 位置のずれ
+        rt.anchorMin = new Vector2(fit.offsetX, fit.offsetY);
+        rt.anchorMax = new Vector2(1f + fit.offsetX, 1f + fit.offsetY);
+        rt.offsetMin = Vector2.zero;
+        rt.offsetMax = Vector2.zero;
+
+        // 大きさは倍率(画像の中心を基準に拡大縮小)
+        rt.localScale = Vector3.one * fit.scale;
     }
 }

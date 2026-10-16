@@ -1,0 +1,7 @@
+{
+  "fits": [
+    { "itemID": 5,  "offsetX": 0.0,  "offsetY": 0.0,   "scale": 1.0 },
+    { "itemID": 9,  "offsetX": 0.01, "offsetY": -0.02, "scale": 1.05 },
+    { "itemID": 12, "offsetX": 0.02, "offsetY": 0.01,  "scale": 1.1 }
+  ]
+}
