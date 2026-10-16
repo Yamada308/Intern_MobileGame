@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: UmbrellaTransitionSettings
   m_EditorClassIdentifier: Assembly-CSharp::UmbrellaTransitionSettings
   umbrellas:
-  - {fileID: 3118332059127633066, guid: 07f3e3e219955664ea5009d009717a31, type: 3}
-  - {fileID: 4651442983300480380, guid: bba37e2cdb3d32048bbbdd61c96fc641, type: 3}
-  - {fileID: 821065658521322442, guid: bb66f78d8bc0f9d469d9d0b572df098d, type: 3}
+  - {fileID: 7661955469365309825, guid: f0e7c0bf77d9424409916437b60abf26, type: 3}
+  - {fileID: 7103636003490719658, guid: 4ce21ddb053b97b4abedfb06a9011a9e, type: 3}
+  - {fileID: 4239933877794409328, guid: 7d03e552268bc4a4a8166f51ea3f23d3, type: 3}
