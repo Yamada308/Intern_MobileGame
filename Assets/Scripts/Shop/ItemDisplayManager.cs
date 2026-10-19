@@ -10,6 +10,7 @@ public class ItemDisplayManager : MonoBehaviour
     [SerializeField][Header("アイテムの画像を表示するイメージ")] private Image itemImageUI;
     // インスペクターからアイテム説明を表示したいTextMeshProを割り当てる枠
     [SerializeField][Header("アイテムの説明を表示するテキスト")] private TextMeshProUGUI itemExplanationTextMesh;
+    [SerializeField][Header("アイテムが購入可能か判定するscript")] private ItemBuyButton itemBuyButton;
 
     // インスペクターから表示したいアイテムのIDを設定(デバッグ機能)
     [SerializeField][Header("表示するアイテムID")] private int itemeID = 1;
@@ -24,7 +25,7 @@ public class ItemDisplayManager : MonoBehaviour
 
     void Start()
     {
-        UpdateDetailAll();
+        UpdateAll();
 
 
     }
@@ -32,7 +33,7 @@ public class ItemDisplayManager : MonoBehaviour
     /// <summary>
     /// 詳細欄の名前、画像、説明の表示を更新する
     /// </summary>
-    public void UpdateDetailAll()
+    public void UpdateAll()
     {
         // オブジェクトで詳細欄に表示させるアイテムのデータを取得
         itemData = ItemDatabaseCSV.Instance.GetItem(itemeID);
@@ -43,6 +44,9 @@ public class ItemDisplayManager : MonoBehaviour
         UpdateItemImage();
         // 最初のアイテム説明表示を更新
         UpdateItemeExplanationText();
+
+        // アイテムが購入可能か判定
+        itemBuyButton.PossibleBuyItem();
     }
 
     // アイテム名テキストの表示内容を更新するメソッド

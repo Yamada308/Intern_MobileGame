@@ -12,9 +12,11 @@ public class ShopItemIconManager : MonoBehaviour
     [SerializeField][Header("アイテムの詳細欄を表示するディスプレイ")] private ItemDisplayManager itemDisplayManager;
     // ポップアップさせるscript
     [SerializeField][Header("アイテムの詳細ポップアップを表示するscript")] private PopupManager popupManager;
+    [SerializeField][Header("自分自身を入れる")] private GameObject ItemIcon;
+    [SerializeField][Header("売り切れの場合表示させるポップアップ")] private GameObject urikireImage;
 
     // インスペクターから表示したいアイテムのIDを設定(デバッグ機能)
-    [SerializeField][Header("表示するアイテムID")] private int itemeID = 1;
+    [SerializeField][Header("表示するアイテムID")] private int itemID = 1;
 
     // アイテムデータを格納する変数
     public ItemData itemData;
@@ -34,14 +36,8 @@ public class ShopItemIconManager : MonoBehaviour
 
     void Start()
     {
-        // オブジェクトで初期シーンのデータを取得
-        itemData = ItemDatabaseCSV.Instance.GetItem(itemeID);
+        UpdateItemIcon();
 
-        
-        // 最初のアイテム画像表示を更新
-        UpdateItemImage();
-        // 最初のアイテム金額表示を更新
-        UpdateItemePriceText();
 
     }
 
@@ -50,7 +46,7 @@ public class ShopItemIconManager : MonoBehaviour
     /// </summary>
     public void SetItemID(int ID)
     {
-        itemeID = ID;
+        itemID = ID;
 
     }
 
@@ -60,10 +56,14 @@ public class ShopItemIconManager : MonoBehaviour
     public void UpdateItemIcon()
     {
         // オブジェクトで今持っているIDのデータを取得
-        itemData = ItemDatabaseCSV.Instance.GetItem(itemeID);
+        itemData = ItemDatabaseCSV.Instance.GetItem(itemID);
 
+        // 最初のアイテム画像表示を更新
         UpdateItemImage();
+        // 最初のアイテム金額表示を更新
         UpdateItemePriceText();
+        // アイテム購入可能かの判定
+        PossibleBuyItem();
     }
 
     // アイテム画像の表示内容を更新するメソッド
@@ -97,13 +97,44 @@ public class ShopItemIconManager : MonoBehaviour
         }
     }
 
+    /// <summary>
+    /// アイテムを購入できるか確認
+    /// </summary>
+    public void PossibleBuyItem()
+    {
+        // オブジェクトでデータを取得
+        itemData = ItemDatabaseCSV.Instance.GetItem(itemID);
+
+        // アイテムの購入可能数-所持個数が0以下の時に詳細欄を無効化する
+        if ((itemData.itemBuyCountMax - ItemDataSaveManager.Instance.GetItemCount(itemID)) <= 0)
+        {
+            Button btn = ItemIcon.GetComponent<Button>();
+            if (btn != null)
+            {
+                btn.interactable = false;
+            }
+
+            urikireImage.SetActive(true);
+        }
+        else
+        {
+            Button btn = ItemIcon.GetComponent<Button>();
+            if (btn != null)
+            {
+                btn.interactable = true;
+            }
+
+            urikireImage.SetActive(false);
+        }
+    }
+
     public void OnClickd()
     {
         // アイテム詳細欄に自分のIDを送る
-        itemDisplayManager.UpdateItemID(itemeID);
+        itemDisplayManager.UpdateItemID(itemID);
 
         // アイテム詳細欄を更新する
-        itemDisplayManager.UpdateDetailAll();
+        itemDisplayManager.UpdateAll();
 
         // ポップアップを立ち上げる
         popupManager.OpenPopup();

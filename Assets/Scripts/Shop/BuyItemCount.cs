@@ -7,6 +7,8 @@ public class BuyItemCount : MonoBehaviour
 
     // インスペクターからアイテムの購入数を表示したいTextMeshProを割り当てる枠
     [SerializeField][Header("アイテムの購入数を表示するテキスト")] private TextMeshProUGUI buyItemTextMesh;
+    [SerializeField][Header("購入するアイテムのIDを持っているscript")] private ItemDisplayManager itemDisplayManager;
+    [SerializeField][Header("購入ボタンが押せるかのscript")] private ItemBuyButton itemBuyButton;
 
     private int buyItemCount = 1;
 
@@ -17,18 +19,34 @@ public class BuyItemCount : MonoBehaviour
     }
 
     /// <summary>
-    /// アイテム購入数を増やす(上限99)
+    /// アイテム購入数を増やす
     /// </summary>
     public void AddBuyItemCount()
     {
+        // 購入するアイテムのIDを取得
+        int buyItemID = itemDisplayManager.GetItemID();
+
+        // 購入するアイテムのデータを取得
+        ItemData itemData = ItemDatabaseCSV.Instance.GetItem(buyItemID);
+
+        int buymax = itemData.itemBuyCountMax - ItemDataSaveManager.Instance.GetItemCount(buyItemID);
+
         // 購入数を増やす
         ++buyItemCount;
 
         // 購入数が99以上なら99にする
-        if (buyItemCount >= 99)
+        if (buyItemCount >= buymax)
         {
-            buyItemCount = 99;
+            buyItemCount = buymax;
         }
+        // 購入数が1以下なら1にする
+        if (buyItemCount <= 1)
+        {
+            buyItemCount = 1;
+        }
+
+        // 購入ボタンが押せるかの判定
+        itemBuyButton.PossibleBuyItem();
 
         // テキストを更新する
         UpdateBuyItemText();
@@ -39,14 +57,30 @@ public class BuyItemCount : MonoBehaviour
     /// </summary>
     public void MinusBuyItemCount()
     {
+        // 購入するアイテムのIDを取得
+        int buyItemID = itemDisplayManager.GetItemID();
+
+        // 購入するアイテムのデータを取得
+        ItemData itemData = ItemDatabaseCSV.Instance.GetItem(buyItemID);
+
+        int buymax = itemData.itemBuyCountMax - ItemDataSaveManager.Instance.GetItemCount(buyItemID);
+
         // 購入数を減らす
         --buyItemCount;
 
-        // 購入数が0以下なら0にする
-        if (buyItemCount <= 0)
+        // 購入数が99以上なら99にする
+        if (buyItemCount >= buymax)
         {
-            buyItemCount = 0;
+            buyItemCount = buymax;
         }
+        // 購入数が1以下なら1にする
+        if (buyItemCount <= 1)
+        {
+            buyItemCount = 1;
+        }
+
+        // 購入ボタンが押せるかの判定
+        itemBuyButton.PossibleBuyItem();
 
         // テキストを更新する
         UpdateBuyItemText();

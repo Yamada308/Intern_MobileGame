@@ -1,6 +1,7 @@
 using UnityEngine;
+using UnityEngine.UI;
 
-public class itemBuyButton : MonoBehaviour
+public class ItemBuyButton : MonoBehaviour
 {
     // ポップアップを閉じるscript
     [SerializeField][Header("アイテムの詳細ポップアップを非表示にするscript")] private PopupManager popupManager;
@@ -8,6 +9,8 @@ public class itemBuyButton : MonoBehaviour
     [SerializeField][Header("購入するアイテム数を管理するscript")] private BuyItemCount buyItemCount;
     // 購入するアイテムのIDを持っているscript
     [SerializeField][Header("購入するアイテムのIDを持っているscript")] private ItemDisplayManager itemDisplayManager;
+    [SerializeField][Header("購入するボタン")] private GameObject buyButton;
+    [SerializeField][Header("アイコン表記を管理するscript")] private ShopItemManager shopItemManager;
 
     // アイテムデータを格納する変数
     public ItemData itemData;
@@ -64,7 +67,9 @@ public class itemBuyButton : MonoBehaviour
             }
         }
 
-        // 購入数を0に戻す
+        shopItemManager.RefreshPageDisplay();
+
+        // 購入数を1に戻す
         buyItemCount.ResetBuyItemCount();
 
         // ポップアップを閉じる
@@ -82,5 +87,40 @@ public class itemBuyButton : MonoBehaviour
 
         // ポップアップを閉じる
         popupManager.ClosePopup();
+    }
+
+    /// <summary>
+    /// アイテムが購入可能か判定して購入ボタンを無効化
+    /// </summary>
+    public void PossibleBuyItem()
+    {
+        // 購入するアイテムのIDを取得
+        int buyItemID = itemDisplayManager.GetItemID();
+
+        // 購入するアイテムのデータを取得
+        ItemData itemData = ItemDatabaseCSV.Instance.GetItem(buyItemID);
+
+        // 購入するアイテムの個数を取得
+        int buyCount = buyItemCount.GetBuyItemCount();
+
+        // 購入したいアイテムの値段×アイテムの購入数が所持金よりも高ければ購入ボタンを無効化
+        if ((itemData.price * buyCount) > MoneyManager.Instance.Money)
+        {
+            Button btn = buyButton.GetComponent<Button>();
+            if (btn != null)
+            {
+                btn.interactable = false;
+            }
+        }
+        // そうじゃないなら購入ボタンを有効化
+        else
+        {
+            Button btn = buyButton.GetComponent<Button>();
+            if (btn != null)
+            {
+                btn.interactable = true;
+            }
+        }
+
     }
 }

@@ -142,7 +142,7 @@ public class ItemDataSaveManager : MonoBehaviour
             // JSON 文字列からC#のSaveDataクラスに変換して復元する
             saveData = JsonUtility.FromJson<SaveData>(json);
 
-            Debug.Log("[SaveManager] AcquiredItemeData.json から読み込みました。");
+            //Debug.Log("[SaveManager] AcquiredItemeData.json から読み込みました。");
         }
         else
         {
@@ -180,6 +180,9 @@ public class ItemDataSaveManager : MonoBehaviour
     /// </summary>
     public int GetItemCount(int itemID)
     {
+        // 念の為最新の状態をロードしてから探してもらう
+        LoadGameData();
+
         // インベントリの中から一致するIDを探す
         InventoryItem item = saveData.inventory.Find(x => x.itemID == itemID);
 
