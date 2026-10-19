@@ -8,6 +8,10 @@
                 {
                     "category": "ScreenCustomization",
                     "itemID": 14
+                },
+                {
+                    "category": "Headpiece",
+                    "itemID": 18
                 }
             ]
         }
