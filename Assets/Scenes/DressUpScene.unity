@@ -607,6 +607,22 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7215712938801318712, guid: 1201d0763875c2e48bd265941acad1c9, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 1500
+      objectReference: {fileID: 0}
+    - target: {fileID: 7215712938801318712, guid: 1201d0763875c2e48bd265941acad1c9, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 3750
+      objectReference: {fileID: 0}
+    - target: {fileID: 7215712938801318712, guid: 1201d0763875c2e48bd265941acad1c9, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -0.00075531
+      objectReference: {fileID: 0}
+    - target: {fileID: 7215712938801318712, guid: 1201d0763875c2e48bd265941acad1c9, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0.0023232
+      objectReference: {fileID: 0}
     - target: {fileID: 7432040023214886582, guid: 1201d0763875c2e48bd265941acad1c9, type: 3}
       propertyPath: loadSaveOutfit
       value: 1
