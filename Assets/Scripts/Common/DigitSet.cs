@@ -14,6 +14,7 @@ public class DigitSet : ScriptableObject
 
     [Header("任意")]
     [SerializeField] Sprite comma;   // 3桁区切りの「,」。空なら区切りは出さない
+    [SerializeField] Sprite suffix;  // 数字の右につく単位の画像(例: 「円」)。空なら何もつけない
 
     /// 数字(0〜9)の画像。なければ null
     public Sprite GetDigit(int d)
@@ -25,6 +26,11 @@ public class DigitSet : ScriptableObject
     public Sprite Comma
     {
         get { return comma; }
+    }
+
+    public Sprite Suffix
+    {
+        get { return suffix; }
     }
 
     /// 全ての数字の中で、いちばん幅が広い画像の「縦に対する横の比率」(桁の幅をそろえたいとき用)
