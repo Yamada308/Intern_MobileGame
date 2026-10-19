@@ -70,28 +70,20 @@ MonoBehaviour:
     sprite: {fileID: -4182647071690659875, guid: 53334c894a43e0340a65e5904de5d185, type: 3}
     overrideColor: 0
     color: {r: 0, g: 0, b: 0, a: 0}
-  - slot: 5
-    sprite: {fileID: -5023349716095663303, guid: 07db1d9d61f4162499c80d26df5ee57e, type: 3}
-    overrideColor: 0
-    color: {r: 0, g: 0, b: 0, a: 0}
-  - slot: 6
-    sprite: {fileID: 701995934164948410, guid: 10fac3e7dc6fe4241be2371aed6f6091, type: 3}
-    overrideColor: 0
-    color: {r: 0, g: 0, b: 0, a: 0}
   scoreDigits: {fileID: 11400000, guid: 1d8c956f8d822f840ab0dd5c5565bd2f, type: 2}
   comboDigits: {fileID: 11400000, guid: df11d7a1195836c43be3eb2dcd16b2f4, type: 2}
   multiplierSprites:
   - multiplier: 1
-    sprite: {fileID: -8946139628832992100, guid: 07db1d9d61f4162499c80d26df5ee57e, type: 3}
+    sprite: {fileID: 21300000, guid: 07db1d9d61f4162499c80d26df5ee57e, type: 3}
   - multiplier: 1.5
-    sprite: {fileID: -371949014525126082, guid: 114789929e684ee4592050c01eb64e56, type: 3}
+    sprite: {fileID: 21300000, guid: 114789929e684ee4592050c01eb64e56, type: 3}
   - multiplier: 2
-    sprite: {fileID: -3490680959643539475, guid: ab83f41b74456e24c9fb7b5daff689f3, type: 3}
+    sprite: {fileID: 21300000, guid: ab83f41b74456e24c9fb7b5daff689f3, type: 3}
   - multiplier: 2.5
-    sprite: {fileID: -3766389047771462014, guid: ceda9522e59cbb540aeaaa9e76df68da, type: 3}
+    sprite: {fileID: 21300000, guid: ceda9522e59cbb540aeaaa9e76df68da, type: 3}
   - multiplier: 3
-    sprite: {fileID: 1656815601057888344, guid: 2b8826cd37dc7c842a7b90365e2b6b31, type: 3}
+    sprite: {fileID: 21300000, guid: 2b8826cd37dc7c842a7b90365e2b6b31, type: 3}
   - multiplier: 3.5
-    sprite: {fileID: -8416596937335159325, guid: 15627bdca745ecb40b022c4576f264a2, type: 3}
+    sprite: {fileID: 21300000, guid: 15627bdca745ecb40b022c4576f264a2, type: 3}
   - multiplier: 4
-    sprite: {fileID: -3136782919991021537, guid: 0c13c4beaa51f6b47b4122543a88c7e6, type: 3}
+    sprite: {fileID: 21300000, guid: 0c13c4beaa51f6b47b4122543a88c7e6, type: 3}

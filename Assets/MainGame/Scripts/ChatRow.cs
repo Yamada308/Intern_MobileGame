@@ -21,8 +21,13 @@ public class ChatRow : MonoBehaviour
     [SerializeField] Color normalTextColor = Color.white;
     [SerializeField] string nameColorHex = "B0B0B8"; // 名前の色
 
+    FontStyles baseHeaderStyle;   // Prefab のときの字体(太字などの元の状態)
+    FontStyles baseTextStyle;
+
     void Awake()
     {
+        if (header) baseHeaderStyle = header.fontStyle;
+        if (text) baseTextStyle = text.fontStyle;
         // フレームは、見た目を設定されるまで隠しておく
         if (frame) frame.gameObject.SetActive(false);
     }
@@ -77,6 +82,17 @@ public class ChatRow : MonoBehaviour
             header.color = style.headerColor;
             text.color = style.textColor;
         }
+
+        // 太字(ON のときだけ太くする。OFF は Prefab の字体のまま)
+        FontStyles headerStyle = baseHeaderStyle;
+        FontStyles textStyle = baseTextStyle;
+        if (style.boldText)
+        {
+            headerStyle = headerStyle | FontStyles.Bold;
+            textStyle = textStyle | FontStyles.Bold;
+        }
+        header.fontStyle = headerStyle;
+        text.fontStyle = textStyle;
 
         // コメント1つぶんの高さ(0 なら Prefab のまま)
         LayoutElement layout = GetComponent<LayoutElement>();

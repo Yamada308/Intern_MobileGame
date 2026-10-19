@@ -18,6 +18,7 @@ public class RowStyle
     public bool overrideTextColors;                          // ON のときだけ、下の色に変える(スパチャは金額の色を使うので OFF)
     public Color headerColor = Color.white;                  // 名前の色
     public Color textColor = Color.white;                    // 本文の色
+    public bool boldText;                                    // ON にすると、名前と本文を太字にする(OFF なら Prefab のまま)
 
     [Header("コメント1つぶんの高さ")]
     public float minHeight = 0f;                             // コメント1つの最低の高さ。0 なら Prefab のまま(広げたいときは Prefab の値より大きくする)

@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1a6aa15bc5170434283be64239ce843e, type: 3}
+  m_Name: TempComboDigset
+  m_EditorClassIdentifier: Assembly-CSharp::DigitSet
+  digits:
+  - {fileID: 7705153394730929338, guid: aec56b78df4f37f4395aa7a400180cc6, type: 3}
+  - {fileID: 1733962038328557370, guid: 54c6695dd445cc84b95279bba113f173, type: 3}
+  - {fileID: 4350697978776657038, guid: 9861ceb189a6fd14ea4633e1aa52cc22, type: 3}
+  - {fileID: 8060580921724593689, guid: 82dda99fb7a091f48887411312efa569, type: 3}
+  - {fileID: -5434254870613222150, guid: b0e59c0d218b76f48a447d7747226ec5, type: 3}
+  - {fileID: 3802477883088758644, guid: 340413f367ab8894193e5ea973da4c40, type: 3}
+  - {fileID: -8036972506620518259, guid: 9f0603386d845374a910833cf0227a0f, type: 3}
+  - {fileID: -1482499956153686288, guid: 4b1bc8085ecaf8c47bdf2c84a39c916d, type: 3}
+  - {fileID: -5674204354004092552, guid: dac8f9c510b56404a9186c3de559c82c, type: 3}
+  - {fileID: 2929954880568310600, guid: 11d65a7703ad06c44b68fd2080116a46, type: 3}
+  comma: {fileID: 2879441522594184957, guid: ad20cebcb143ecc4bae8a3ad1436d9ed, type: 3}
