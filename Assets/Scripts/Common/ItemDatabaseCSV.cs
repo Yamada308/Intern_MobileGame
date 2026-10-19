@@ -16,11 +16,12 @@ public enum ItemCategory
 public class ItemData
 {
     public int id;      // アイテムID
+    public ItemCategory category; // アイテムのカテゴリ
     public string name; // アイテムの名前
     public string explanation;  // アイテムの説明
     public int price;       // アイテムの値段
     public string assetsPass;   // アイテムの画像のパス
-    public ItemCategory category; // アイテムのカテゴリ
+    public string clothesDownassetsPass;    // 服の後ろレイヤーのパスこれが一番最後になるようにすること
 
 }
 
@@ -95,13 +96,15 @@ public class ItemDatabaseCSV : MonoBehaviour
             ItemData item = new ItemData
             {
                 id = int.Parse(values[0]),  // intでアイテムIDを取得
-                name = values[1],           // アイテム名を取得
-                explanation = values[2],    // アイテム説明を取得
-                price = int.Parse(values[3]),   // intでアイテムの値段を取得
-                assetsPass = values[4],     // アイテムの画像などのパスを取得
-                category = System.Enum.TryParse(values[5], true, out ItemCategory parsedCategory)   // アイテムカテゴリーを取得
+                category = System.Enum.TryParse(values[1], true, out ItemCategory parsedCategory)   // アイテムカテゴリーを取得
                            ? parsedCategory
-                           : ItemCategory.NonCategory  // 変換に失敗した場合はNonCategoryを設定
+                           : ItemCategory.NonCategory,  // 変換に失敗した場合はNonCategoryを設定
+                name = values[2],           // アイテム名を取得
+                explanation = values[3],    // アイテム説明を取得
+                price = int.Parse(values[4]),   // intでアイテムの値段を取得
+                assetsPass = values[5],     // アイテムの画像などのパスを取得                                            
+                clothesDownassetsPass = values.Length > 6 ? values[6] : string.Empty,    // 6番目が存在する場合のみ読み込むほかの項目を追加する場合一番最後に
+
             };
             
 
