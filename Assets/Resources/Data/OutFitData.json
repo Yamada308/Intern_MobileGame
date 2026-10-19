@@ -7,11 +7,7 @@
             "items": [
                 {
                     "category": "Clothes",
-                    "itemID": 17
-                },
-                {
-                    "category": "Pants",
-                    "itemID": 5
+                    "itemID": 16
                 }
             ]
         }
