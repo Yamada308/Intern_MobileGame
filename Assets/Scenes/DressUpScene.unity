@@ -1274,6 +1274,9 @@ MonoBehaviour:
   - {fileID: 1064404242}
   - {fileID: 64757390}
   selectedScale: 1.2
+  steamScreen: {fileID: 0}
+  characterPanel: {fileID: 0}
+  steamPanel: {fileID: 0}
 --- !u!4 &687505707
 Transform:
   m_ObjectHideFlags: 0
