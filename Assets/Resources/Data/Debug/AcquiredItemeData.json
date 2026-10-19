@@ -38,11 +38,19 @@
         },
         {
             "itemID": 12,
-            "count": 1
+            "count": 2
         },
         {
             "itemID": 13,
-            "count": 24
+            "count": 26
+        },
+        {
+            "itemID": 16,
+            "count": 99
+        },
+        {
+            "itemID": 15,
+            "count": 2
         }
     ]
 }

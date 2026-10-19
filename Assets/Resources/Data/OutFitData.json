@@ -4,12 +4,7 @@
     "outfits": [
         {
             "name": "コーデ1",
-            "items": [
-                {
-                    "category": "Headpiece",
-                    "itemID": 9
-                }
-            ]
+            "items": []
         }
     ]
 }

@@ -173,4 +173,21 @@ public class ItemDataSaveManager : MonoBehaviour
 
         Debug.Log("[SaveManager] データをリセット（クリア）しました。");
     }
+
+
+    /// <summary>
+    /// 指定したアイテムIDの所持数を取得する
+    /// </summary>
+    public int GetItemCount(int itemID)
+    {
+        // インベントリの中から一致するIDを探す
+        InventoryItem item = saveData.inventory.Find(x => x.itemID == itemID);
+
+        if (item != null)
+        {
+            return item.count; // 見つかったら所持数を返す
+        }
+
+        return 0; // 持っていなければ0を返す
+    }
 }
