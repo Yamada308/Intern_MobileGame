@@ -63,6 +63,10 @@ public class DressUpController : MonoBehaviour
 
     void Refresh()
     {
+        if (character == null) Debug.LogError("character ‚ª‹ó‚Å‚·");
+        if (ownedList == null) Debug.LogError("ownedList ‚ª‹ó‚Å‚·");
+        if (equippedList == null) Debug.LogError("equippedList ‚ª‹ó‚Å‚·");
+
         //¶‚ÌƒLƒƒƒ‰‚ÌŒ©‚½–Ú‚ğXV
         character.Refresh(state);
 
