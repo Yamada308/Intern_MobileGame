@@ -23,7 +23,11 @@ public class CharacterFullScreen : MonoBehaviour
         toggleButton.onClick.AddListener(Toggle);    
     }
 
-    public void Toggle() => SetFullScreen(!IsFullScreen);
+    public void Toggle()
+    {
+        Debug.Log("‘S‰æ–Êƒ{ƒ^ƒ“‚ª‰Ÿ‚³‚ê‚Ü‚µ‚½");
+        SetFullScreen(!IsFullScreen);
+    }
 
     void SetFullScreen(bool on)
     {

@@ -10,6 +10,7 @@ public class CsvClothDataSource : IClothDataSource
         ItemCategory.Headpiece,
         ItemCategory.Clothes,
         ItemCategory.Pants,
+        ItemCategory.ScreenCustomization,
     };
 
     // Š‚µ‚Ä‚¢‚éˆß‘•‚Ìˆê——‚ğì‚Á‚Ä•Ô‚·
