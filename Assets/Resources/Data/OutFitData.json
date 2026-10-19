@@ -4,12 +4,7 @@
     "outfits": [
         {
             "name": "コーデ1",
-            "items": [
-                {
-                    "category": "Clothes",
-                    "itemID": 16
-                }
-            ]
+            "items": []
         }
     ]
 }
