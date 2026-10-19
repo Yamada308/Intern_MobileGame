@@ -62,6 +62,8 @@ public class OutFitSaveStore
     //ï€ë∂
     public static void Save(OutFitSaveData data)
     {
+        Debug.Log($"ï€ë∂êÊ: {FilePath}");
+
         try
         {
             Directory.CreateDirectory(Path.GetDirectoryName(FilePath));

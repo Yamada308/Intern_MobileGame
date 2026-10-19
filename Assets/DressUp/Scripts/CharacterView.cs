@@ -25,7 +25,7 @@ public class CharacterView : MonoBehaviour
         }
 
         // 衣装の画像をセット
-        img.sprite = ItemSpriteLoader.Load(item);
+        img.sprite = ItemSpriteLoader.LoadWear(item);
         img.enabled = img.sprite != null;
 
         // 衣装ごとの合わせ位置を反映する

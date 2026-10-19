@@ -1,0 +1,19 @@
+{
+    "version": 2,
+    "currentIndex": 0,
+    "outfits": [
+        {
+            "name": "コーデ1",
+            "items": [
+                {
+                    "category": "Clothes",
+                    "itemID": 17
+                },
+                {
+                    "category": "Pants",
+                    "itemID": 5
+                }
+            ]
+        }
+    ]
+}

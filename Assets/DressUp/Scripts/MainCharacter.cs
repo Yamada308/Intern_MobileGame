@@ -38,8 +38,9 @@ public class MainCharacter : MonoBehaviour
             {
                 state.Equip(item);
             }
-
-            character.Refresh(state);
         }
+
+        character.Refresh(state);
+
     }
 }

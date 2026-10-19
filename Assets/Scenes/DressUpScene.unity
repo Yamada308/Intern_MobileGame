@@ -511,9 +511,21 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 630715437}
     m_Modifications:
+    - target: {fileID: 1826631122520747272, guid: 1201d0763875c2e48bd265941acad1c9, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2276666184383095443, guid: 1201d0763875c2e48bd265941acad1c9, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3149669988482911618, guid: 1201d0763875c2e48bd265941acad1c9, type: 3}
       propertyPath: m_Name
       value: CharacterRoot
+      objectReference: {fileID: 0}
+    - target: {fileID: 4948047478705914396, guid: 1201d0763875c2e48bd265941acad1c9, type: 3}
+      propertyPath: m_Enabled
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6848739500177559050, guid: 1201d0763875c2e48bd265941acad1c9, type: 3}
       propertyPath: m_Pivot.x
@@ -597,7 +609,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7432040023214886582, guid: 1201d0763875c2e48bd265941acad1c9, type: 3}
       propertyPath: loadSaveOutfit
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -2592,7 +2604,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 396, y: -657}
+  m_AnchoredPosition: {x: 428, y: -657}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &1682886482
