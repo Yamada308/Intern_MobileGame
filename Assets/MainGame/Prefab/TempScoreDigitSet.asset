@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1a6aa15bc5170434283be64239ce843e, type: 3}
+  m_Name: TempScoreDigitSet
+  m_EditorClassIdentifier: Assembly-CSharp::DigitSet
+  digits:
+  - {fileID: 8791552555313644043, guid: dac37c0f1b4785b42aa338b2b55b27d8, type: 3}
+  - {fileID: 9144570592089940925, guid: 70718b0d0aca7f249961cafca0e00cd9, type: 3}
+  - {fileID: -8384252683071549556, guid: 3a263a56c710aba44a9b926e6b660b3e, type: 3}
+  - {fileID: 2881742153694798358, guid: f633e2da48d964846bd7768b2203d99c, type: 3}
+  - {fileID: -4719100444056032307, guid: 51551ce86b913f74bab8fe93cc540df8, type: 3}
+  - {fileID: 5545784020854552907, guid: 41a54dc7915ea684a82328d3a3800a1b, type: 3}
+  - {fileID: -6882784413869286060, guid: c51e0a3c09176d54c980bd5388c85299, type: 3}
+  - {fileID: 9051939589658212359, guid: 49da2470e122faf4cb7dd35cd5d6ab40, type: 3}
+  - {fileID: -3358554164507836446, guid: 58f75bae24c4ba64689ccf1bafb8fa5f, type: 3}
+  - {fileID: 755042683979636877, guid: 328a08d6cbc50e54d98f24eda5297b02, type: 3}
+  comma: {fileID: 2879441522594184957, guid: ad20cebcb143ecc4bae8a3ad1436d9ed, type: 3}
