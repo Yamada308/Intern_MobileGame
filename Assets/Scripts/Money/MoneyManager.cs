@@ -1,4 +1,5 @@
 using System;
+using UnityEditor.U2D.Aseprite;
 using UnityEngine;
 
 public class MoneyManager : MonoBehaviour
@@ -10,14 +11,18 @@ public class MoneyManager : MonoBehaviour
     //引数は現在の所持金
     public event Action<int> OnMoneyChanged;
 
-    //実際のデータを保持する構造体/クラス
-    PlayerSaveData data;
-
-    
     /// <summary>
     /// 外部からの現在の所持金を取得するためのプロパティ
     /// </summary>
-    public int Money => PlayerSaveDataManager.Instance.Data.money;
+    public int Money
+    {
+        get
+        {
+            if (PlayerSaveDataManager.Instance == null || PlayerSaveDataManager.Instance.Data == null)
+                return 0;
+            return PlayerSaveDataManager.Instance.Data.money;
+        }
+    }
 
     private void Awake()
     {
@@ -31,15 +36,12 @@ public class MoneyManager : MonoBehaviour
         Instance = this;
         DontDestroyOnLoad(gameObject);
 
-        //データをロードする
-        PlayerSaveDataManager.Instance.Load();
-
-        data = PlayerSaveDataManager.Instance.Data;
     }
 
     private void Start()
     {
-        
+        // 起動時に現在の所持金をUI等に通知する
+        OnMoneyChanged?.Invoke(Money);
     }
 
     /// <summary>
@@ -55,6 +57,7 @@ public class MoneyManager : MonoBehaviour
         }
 
         //所持金を増やす
+        var data = PlayerSaveDataManager.Instance.Data;
         data.money += amount;
 
         // 所持金が上限(999,999,999)より上なら上限にする
@@ -79,6 +82,7 @@ public class MoneyManager : MonoBehaviour
         }
 
         //所持金を減らす
+        var data = PlayerSaveDataManager.Instance.Data;
         data.money -= amount;
 
         // 所持金が0以下だったら0にする
@@ -98,7 +102,7 @@ public class MoneyManager : MonoBehaviour
     void Changed()
     {
         //イベントに登録しているリスナーへ新しい所持金を通知する
-        OnMoneyChanged?.Invoke(data.money);
+        OnMoneyChanged?.Invoke(Money);
 
         //データを保存する
         PlayerSaveDataManager.Instance.Save();
