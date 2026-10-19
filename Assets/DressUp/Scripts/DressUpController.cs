@@ -10,6 +10,11 @@ public class DressUpController : MonoBehaviour
     [SerializeField] RectTransform[] tabButtons;
     [SerializeField] float selectedScale = 1.2f;
 
+    [SerializeField] SteamScreenView steamScreen;
+    [SerializeField] GameObject characterPanel;
+    [SerializeField] GameObject steamPanel;
+
+
     IClothDataSource source;
     List<ItemData> owned;
     readonly EquipState state = new();
