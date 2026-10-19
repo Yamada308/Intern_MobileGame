@@ -4,6 +4,7 @@ using UnityEngine;
 /// <summary>
 /// 指定した UI を、短く揺らすだけの担当。
 /// 揺らしたい UI(チャット欄・上のバーなど)を Targets に入れておき、Play() を呼ぶ。
+/// Play(強さ) で、揺れの強さを倍率で変えられる(1 = Inspector の Strength のまま、2 = 2倍)。
 /// いつ揺らすかは知らない(それは呼ぶ側の仕事)。ゲームの時間が止まっていても動く。
 /// </summary>
 public class ScreenShake : MonoBehaviour
@@ -14,14 +15,23 @@ public class ScreenShake : MonoBehaviour
 
     Vector2[] origins;
     Coroutine running;
+    float power = 1f;   // 今回の揺れの強さの倍率
 
     /// 揺らす(揺れている最中に呼ぶと、揺れ直す)
     public void Play()
+    {
+        Play(1f);
+    }
+
+    /// 強さの倍率を決めて揺らす(0.5 なら半分、2 なら2倍)
+    public void Play(float strengthScale)
     {
         if (targets == null || targets.Length == 0)
         {
             return;
         }
+
+        power = strengthScale;
 
         if (running == null)
         {
@@ -50,7 +60,7 @@ public class ScreenShake : MonoBehaviour
         {
             elapsed += Time.unscaledDeltaTime;
             float fade = 1f - Mathf.Clamp01(elapsed / duration);     // だんだん小さく
-            Vector2 offset = Random.insideUnitCircle * strength * fade;
+            Vector2 offset = Random.insideUnitCircle * strength * power * fade;
             Apply(offset);
             yield return null;
         }

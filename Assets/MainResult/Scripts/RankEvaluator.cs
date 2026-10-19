@@ -2,6 +2,7 @@ using UnityEngine;
 
 // 計算だけ担当
 // 評価点 = 正解率 x accuracyWeight + コンボ率 x comboWeight
+// ランクは S / A / B の3段階(A に届かなければ B)
 public static class RankEvaluator
 {
     public static int CalcPoint(int correct, int wrong, int bestCombo, RankSettings settings)
@@ -33,10 +34,6 @@ public static class RankEvaluator
         {
             return "A";
         }
-        if (point >= settings.bRank)
-        {
-            return "B";
-        }
-        return "C";
+        return "B";
     }
 }

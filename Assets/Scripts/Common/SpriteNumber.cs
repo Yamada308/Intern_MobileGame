@@ -23,6 +23,7 @@ public class SpriteNumber : MonoBehaviour
     [Header("表示")]
     [SerializeField] bool useComma = false;        // 3桁ごとに「,」を入れる(DigitSet に画像があるときだけ)
     [SerializeField, Range(0.1f, 1f)] float commaScale = 0.4f;   // 「,」の大きさ(数字の高さに対する割合)。小さくしたいときは下げる
+    [SerializeField, Range(0.2f, 2f)] float suffixScale = 1f;    // 単位(「円」など)の大きさ(数字の高さに対する割合)
     [SerializeField] int minDigits = 1;            // 最低の桁数(3 にすると、5 が 005 になる)
     [SerializeField] Color tint = Color.white;
 
@@ -114,6 +115,9 @@ public class SpriteNumber : MonoBehaviour
             sprites.Add(digits.GetDigit(text[i] - '0'));
         }
 
+        // 数字の右に、単位の画像(「円」など)をつける
+        if (digits.Suffix != null) sprites.Add(digits.Suffix);
+
         float uniform = digits.MaxAspect();
 
         for (int i = 0; i < sprites.Count; i++)
@@ -127,10 +131,12 @@ public class SpriteNumber : MonoBehaviour
 
             float aspect = s.rect.width / s.rect.height;
             bool isComma = s == digits.Comma;
-            if (uniformWidth && !isComma) aspect = uniform;
+            bool isSuffix = s == digits.Suffix;
+            if (uniformWidth && !isComma && !isSuffix) aspect = uniform;
 
             float h = digitHeight;
             if (isComma) h = digitHeight * commaScale;
+            if (isSuffix) h = digitHeight * suffixScale;
             cell.rectTransform.sizeDelta = new Vector2(h * aspect, h);
         }
 

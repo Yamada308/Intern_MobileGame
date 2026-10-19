@@ -3,6 +3,7 @@ using UnityEngine;
 
 // 表示だけ担当: 詳細画面の評価点・ランク・ランク別コメント・ランク別の色を出す
 // (ランクを回して発表する演出は RankReveal の担当。ここは、発表のあとに見える詳細画面側)
+// ランクごとのきらめきなどの演出は RankEffect の担当(つなぐと、ランクを渡して始めさせる)
 public class RankView : MonoBehaviour
 {
     [SerializeField] TMP_Text pointText;
@@ -10,6 +11,7 @@ public class RankView : MonoBehaviour
     [SerializeField] RankFace rankFace;          // 任意。ランクを画像で見せるなら(回さず、そのまま表示)
     [SerializeField] TMP_Text commentText;
     [SerializeField] RankThemeView themeView;
+    [SerializeField] RankEffect effect;          // 任意。ランクごとの演出(きらめき・ゆれ)
     [SerializeField] string pointFormat = "評価点 {0}";
     [SerializeField] string rankFormat = "{0}";
 
@@ -36,6 +38,10 @@ public class RankView : MonoBehaviour
         if (themeView != null)
         {
             themeView.Apply(outcome.Rank, outcome.Settings);
+        }
+        if (effect != null)
+        {
+            effect.Play(outcome.Rank);
         }
     }
 }

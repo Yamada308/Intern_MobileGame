@@ -7,8 +7,7 @@ public class RankSettings
     public float accuracyWeight = 70f; // 正解率の配点
     public float comboWeight = 30f;    // コンボ率の配点
     public int sRank = 90;             // この点以上でS
-    public int aRank = 70;             // この点以上でA
-    public int bRank = 50;             // この点以上でB(未満はC)
+    public int aRank = 70;             // この点以上でA(未満はB)
     public RankCommentEntry[] comments = new RankCommentEntry[0];
     public RankThemeEntry[] themes = new RankThemeEntry[0];
 }
