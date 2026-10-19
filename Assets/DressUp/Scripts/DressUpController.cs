@@ -4,15 +4,18 @@ using UnityEngine;
 
 public class DressUpController : MonoBehaviour
 {
+    //キャラ着せ替え
     [SerializeField] CharacterView character;
     [SerializeField] ClothListView ownedList;
     [SerializeField] ClothListView equippedList;
     [SerializeField] RectTransform[] tabButtons;
     [SerializeField] float selectedScale = 1.2f;
 
+    //配信画面着せ替え
     [SerializeField] SteamScreenView steamScreen;
     [SerializeField] GameObject characterPanel;
     [SerializeField] GameObject steamPanel;
+    [SerializeField] GameObject ownedPanel;
 
     //モードごとに、リストへ出すカテゴリ
     static readonly ItemCategory[] CharacterCategories =
@@ -26,6 +29,8 @@ public class DressUpController : MonoBehaviour
     {
         ItemCategory.ScreenCustomization
     };
+
+    bool isStreamMode;
 
     ItemCategory[] currentCategories = CharacterCategories;
 
@@ -67,19 +72,19 @@ public class DressUpController : MonoBehaviour
     //モードを切り替えて、画面を更新する
     void ApplyMode(int tabIndex)
     {
-        bool isSteam = tabIndex == 1;
+       isStreamMode = tabIndex == 1;
 
-        currentCategories = isSteam? StreamCategories : CharacterCategories;
+        currentCategories = isStreamMode? StreamCategories : CharacterCategories;
 
         //左のプレビューを切り替える
         if(characterPanel != null)
         {
-            characterPanel.SetActive(!isSteam);
+            characterPanel.SetActive(!isStreamMode);
         }
 
         if(steamPanel != null)
         {
-            steamPanel.SetActive(isSteam);
+            steamPanel.SetActive(isStreamMode);
         }
 
         UpdateTabVisual(tabIndex);
@@ -97,19 +102,31 @@ public class DressUpController : MonoBehaviour
 
     void Refresh()
     {
+        Debug.Log($"[Refresh]　steamScreen={(steamScreen == null ? "null" : "OK")}");
+
         //左のキャラの見た目を更新
         character.Refresh(state);
         if (steamScreen != null) steamScreen.Refresh(state);
 
         //今のモードのカテゴリだけを、リストに出す
         var ownedInMode = owned.Where(x => currentCategories.Contains(x.category)).ToList();
-        var equippedInMode = state.Items.Where(x => currentCategories.Contains(x.category)).ToList();
 
-        //下：所持リスト
-        ownedList.Show(ownedInMode, item => state.Equip(item));
+        if(isStreamMode)
+        {
+            //配信画面着せ替え：右に3パターンの着せ替えを並べる
+            equippedList.Show(ownedInMode, item => state.Equip(item));
 
-        //右：今選んでるもの
-        equippedList.Show(equippedInMode, item => state.Unequip(item.category));
+            //下のリストは空に
+            ownedList.Show(new List<ItemData>(), _ => { });
+        }
+        else
+        {
+            //キャラ着せ替え：　下→所持している衣装　右→今着用している衣装
+            var equippedInMode = state.Items.Where(x => currentCategories.Contains(x.category)).ToList();
+
+            ownedList.Show(ownedInMode, item => state.Equip(item));
+            equippedList.Show(equippedInMode, item => state.Unequip(item.category));
+        }
 
     }
 

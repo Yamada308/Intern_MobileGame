@@ -16,7 +16,9 @@ public class SteamScreenView : MonoBehaviour
 
     public void Refresh(EquipState state)
     {
-        if(patterns == null || patterns.Length == 0)
+        
+
+        if (patterns == null || patterns.Length == 0)
         {
             return;
         }
@@ -40,6 +42,7 @@ public class SteamScreenView : MonoBehaviour
                 Debug.LogWarning($"配信画面パターンにid{item.id}が登録されていません");
             }
         }
+        Debug.Log($"[配信画面]選択id = {(item == null ? "無し" : item.id.ToString())}/表示パターン={index}");
 
         //選ばれたいとつだけ表示
         for(int i = 0;i < patterns.Length;i++)
