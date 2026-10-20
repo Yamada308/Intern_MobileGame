@@ -9,6 +9,7 @@ public enum ItemCategory
     Pants,      // ズボン
     Goods,      // グッズ
     ScreenCustomization,    // 画面着せ替え
+    face,
     NonCategory,  // カテゴリなし
 }
 

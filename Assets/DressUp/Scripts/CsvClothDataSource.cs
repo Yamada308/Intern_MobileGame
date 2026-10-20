@@ -26,25 +26,23 @@ public class CsvClothDataSource : IClothDataSource
             return result;
         }
 
-        // 所持データのJSONファイルを直接読む
+        var ids = new List<int>();
+
+        // 所持データのJSONファイルを直接読む(無ければ何も持っていない扱い)
         string path = GetAcquiredItemFilePath();
-        if (!File.Exists(path))
+        if (File.Exists(path))
         {
-            Debug.Log($"所持データのファイルがありません: {path}");
-            return result;
+            var saveData = JsonUtility.FromJson<SaveData>(File.ReadAllText(path));
+            if (saveData != null)
+            {
+                ids.AddRange(saveData.inventory.Where(x => x.count > 0).Select(x => x.itemID));
+            }
         }
 
-        var saveData = JsonUtility.FromJson<SaveData>(File.ReadAllText(path));
-        if (saveData == null) return result;
+        // デフォルト衣装は、いつでも着られるようにする
+        ids.AddRange(OutFitSaveStore.DefaultItemIDs);
 
-        // 所持データのid一覧を、idの昇順で回す(個数0以下は除外)
-        var ownedIds = saveData.inventory
-            .Where(x => x.count > 0)
-            .Select(x => x.itemID)
-            .Distinct()
-            .OrderBy(x => x);
-
-        foreach (int id in ownedIds)
+        foreach (int id in ids.Distinct().OrderBy(x => x))
         {
             var item = db.GetItem(id);
             if (item == null) continue;
@@ -57,7 +55,6 @@ public class CsvClothDataSource : IClothDataSource
 
         return result;
     }
-
     // 所持データJSONの場所(ItemDataSaveManagerと同じパスにそろえる)
     static string GetAcquiredItemFilePath()
     {
@@ -71,8 +68,7 @@ public class CsvClothDataSource : IClothDataSource
     // 前回着ていた衣装のidを、保存ファイルから読む
     public IReadOnlyList<int> GetEquippedIds()
     {
-        var data = OutFitSaveStore.Load();
-        return OutFitSaveStore.Current(data).items.Select(e => e.itemID).ToList();
+        return OutFitSaveStore.LoadEquippedIds(); 
     }
 
     // 今着ている衣装のidを、保存ファイル(OutFitData.json)に書く

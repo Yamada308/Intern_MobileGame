@@ -30,11 +30,11 @@ public class MainCharacter : MonoBehaviour
 
         var state = new EquipState();
 
-        foreach(var entry in outfit.items)
+        foreach (int id in OutFitSaveStore.LoadEquippedIds())
         {
-            var item = db.GetItem(entry.itemID);
+            var item = db.GetItem(id);
 
-            if(item != null)
+            if (item != null)
             {
                 state.Equip(item);
             }
