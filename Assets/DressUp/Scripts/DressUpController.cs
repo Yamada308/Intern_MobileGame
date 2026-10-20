@@ -1,6 +1,7 @@
 using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
+using UnityEngine.UI;
 
 public class DressUpController : MonoBehaviour
 {
@@ -17,6 +18,12 @@ public class DressUpController : MonoBehaviour
     [SerializeField] GameObject steamPanel;
     [SerializeField] GameObject ownedPanel;
     [SerializeField] GameObject ownedDim;
+
+    //ボタン関連
+    [SerializeField] GameObject[] tabNormalObjects;
+    [SerializeField] GameObject[] tabSelectedObjects;
+
+    [SerializeField] Sprite[] equippedFrames;
 
     //モードごとに、リストへ出すカテゴリ
     static readonly ItemCategory[] CharacterCategories =
@@ -126,18 +133,32 @@ public class DressUpController : MonoBehaviour
         }
         else
         {
-           //今着ている服
-            var equippedInMode = state.Items.Where(x => CharacterCategories.Contains(x.category)).ToList();
-            equippedList.Show(equippedInMode, item => state.Unequip(item.category));
+            // 着ている服を、頭・服・ズボンの固定位置で出す(着ていない場所は空欄)
+            var slots = CharacterCategories.Select(cat => state.Get(cat)).ToList();
+            equippedList.Show(slots, item => state.Unequip(item.category),equippedFrames);
         }
     }
 
     void UpdateTabVisual(int selectedIndex)
     {
-        for(int i = 0; i < tabButtons.Length; i++)
+        for (int i = 0; i < tabButtons.Length; i++)
         {
-            float scale = (i == selectedIndex) ? selectedScale : 1f;
-            tabButtons[i].localScale = Vector3.one * scale;
+            bool selected = (i == selectedIndex);
+
+            // 大きさ
+            tabButtons[i].localScale = Vector3.one * (selected ? selectedScale : 1f);
+
+            // 通常用・選択中用のオブジェクトを切り替える
+            if (tabNormalObjects != null && i < tabNormalObjects.Length && tabNormalObjects[i] != null)
+            {
+                tabNormalObjects[i].SetActive(!selected);
+            }
+
+            if (tabSelectedObjects != null && i < tabSelectedObjects.Length && tabSelectedObjects[i] != null)
+            {
+                tabSelectedObjects[i].SetActive(selected);
+            }
         }
     }
+
 }

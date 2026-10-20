@@ -8,10 +8,32 @@ public class ClothItemButton : MonoBehaviour
     [SerializeField] Image icon;
     [SerializeField] TMP_Text nameText;
     [SerializeField] Button button;
+    [SerializeField] Image frame;
+
+    CanvasGroup group;
+    Sprite defaultFrame;
+    bool frameCached;
+
+    CanvasGroup Group
+    {
+        get
+        {
+            if(group == null)
+            {
+                group = gameObject.AddComponent<CanvasGroup>();            
+            }
+            return group;
+        }
+    }
 
     //このマスに衣装の情報を設定する
     public void SetUp(ItemData item,Action onClick)
     {
+        //空欄から再利用された場合に備えて表示をもとに戻す
+        Group.alpha = 1f;
+        Group.interactable = true;
+        Group.blocksRaycasts = true;
+
         //名前を表示
         nameText.text = item.name;
 
@@ -30,5 +52,29 @@ public class ClothItemButton : MonoBehaviour
         //新しい推されたときの処理を登録する
         button.onClick.AddListener(() => onClick?.Invoke());
     }
-    
+
+    public void SetEmpty()
+    {
+        button.onClick.RemoveAllListeners();
+
+        Group.alpha = 0f;
+        Group.interactable = false;
+        Group.blocksRaycasts = false;
+    }
+
+    // 枠の画像を差し替える(nullならプレハブ本来の枠に戻す)
+    public void SetFrame(Sprite sprite)
+    {
+        if (frame == null) return;
+
+        // 最初に、本来の枠を覚えておく
+        if (!frameCached)
+        {
+            defaultFrame = frame.sprite;
+            frameCached = true;
+        }
+
+        frame.sprite = sprite != null ? sprite : defaultFrame;
+    }
+
 }
