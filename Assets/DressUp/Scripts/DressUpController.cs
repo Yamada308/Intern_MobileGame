@@ -16,6 +16,7 @@ public class DressUpController : MonoBehaviour
     [SerializeField] GameObject characterPanel;
     [SerializeField] GameObject steamPanel;
     [SerializeField] GameObject ownedPanel;
+    [SerializeField] GameObject ownedDim;
 
     //モードごとに、リストへ出すカテゴリ
     static readonly ItemCategory[] CharacterCategories =
@@ -87,6 +88,13 @@ public class DressUpController : MonoBehaviour
             steamPanel.SetActive(isStreamMode);
         }
 
+        //下のリストはキャラ着せ替えと同じ
+        //配信画面の着せ替えの時だけ位画像をかぶせる
+        if(ownedDim != null)
+        {
+            ownedDim.SetActive(isStreamMode);
+        }
+
         UpdateTabVisual(tabIndex);
         Refresh();
     }
@@ -102,32 +110,26 @@ public class DressUpController : MonoBehaviour
 
     void Refresh()
     {
-        Debug.Log($"[Refresh]　steamScreen={(steamScreen == null ? "null" : "OK")}");
-
-        //左のキャラの見た目を更新
+        // 左のプレビューを更新
         character.Refresh(state);
         if (steamScreen != null) steamScreen.Refresh(state);
 
-        //今のモードのカテゴリだけを、リストに出す
-        var ownedInMode = owned.Where(x => currentCategories.Contains(x.category)).ToList();
+        // 下のリストは両着せ替えでも、キャラの衣装を出す(配信画面モードでは暗い画像で使えない)
+        var characterOwned = owned.Where(x => CharacterCategories.Contains(x.category)).ToList();
+        ownedList.Show(characterOwned, item => state.Equip(item));
 
-        if(isStreamMode)
+        if (isStreamMode)
         {
-            //配信画面着せ替え：右に3パターンの着せ替えを並べる
+           //三パターンを出力 
+            var ownedInMode = owned.Where(x => currentCategories.Contains(x.category)).ToList();
             equippedList.Show(ownedInMode, item => state.Equip(item));
-
-            //下のリストは空に
-            ownedList.Show(new List<ItemData>(), _ => { });
         }
         else
         {
-            //キャラ着せ替え：　下→所持している衣装　右→今着用している衣装
-            var equippedInMode = state.Items.Where(x => currentCategories.Contains(x.category)).ToList();
-
-            ownedList.Show(ownedInMode, item => state.Equip(item));
+           //今着ている服
+            var equippedInMode = state.Items.Where(x => CharacterCategories.Contains(x.category)).ToList();
             equippedList.Show(equippedInMode, item => state.Unequip(item.category));
         }
-
     }
 
     void UpdateTabVisual(int selectedIndex)
