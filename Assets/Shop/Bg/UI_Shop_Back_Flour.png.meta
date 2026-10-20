@@ -1,10 +1,31 @@
 fileFormatVersion: 2
-guid: e8642441cfb56334dbe77b42217d18e6
+guid: 857287a7f65d9b543b9a26818113dd21
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 7292940603491484429
-    second: UI_Shop_Back5_0
+      213: -5570045253492784403
+    second: UI_Shop_Back_Flour_0
+  - first:
+      213: 7313167703012509009
+    second: UI_Shop_Back_Flour_1
+  - first:
+      213: -622559020725565655
+    second: UI_Shop_Back_Flour_2
+  - first:
+      213: 3091128479901342263
+    second: UI_Shop_Back_Flour_3
+  - first:
+      213: 5505771812940871342
+    second: UI_Shop_Back_Flour_4
+  - first:
+      213: -3522541986045861796
+    second: UI_Shop_Back_Flour_5
+  - first:
+      213: -2150542925360055524
+    second: UI_Shop_Back_Flour_6
+  - first:
+      213: 357736786132872935
+    second: UI_Shop_Back_Flour_7
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -113,7 +134,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: UI_Shop_Back5_0
+      name: UI_Shop_Back_Flour_0
       rect:
         serializedVersion: 2
         x: 0
@@ -128,8 +149,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: d030227d6dab53560800000000000000
-      internalID: 7292940603491484429
+      spriteID: de246b27a5933b2b0800000000000000
+      internalID: -5570045253492784403
       vertices: []
       indices: 
       edges: []
@@ -138,7 +159,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: b22e25df520251e4d9047e4f3b2d47d6
     internalID: 0
     vertices: []
     indices: 
@@ -148,7 +169,14 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      UI_Shop_Back5_0: 7292940603491484429
+      UI_Shop_Back_Flour_0: -5570045253492784403
+      UI_Shop_Back_Flour_1: 7313167703012509009
+      UI_Shop_Back_Flour_2: -622559020725565655
+      UI_Shop_Back_Flour_3: 3091128479901342263
+      UI_Shop_Back_Flour_4: 5505771812940871342
+      UI_Shop_Back_Flour_5: -3522541986045861796
+      UI_Shop_Back_Flour_6: -2150542925360055524
+      UI_Shop_Back_Flour_7: 357736786132872935
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

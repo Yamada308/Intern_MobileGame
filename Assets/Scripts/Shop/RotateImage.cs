@@ -2,17 +2,17 @@ using UnityEngine;
 
 public class RotateImage : MonoBehaviour
 {
+    [SerializeField][Header("1秒あたりの回転スピード（オイラー角）")] private Vector3 rotateSpeed = new Vector3(0, 0, -30f);
 
     private GameObject rotateObject;
 
-    
-    [SerializeField][Header("1秒あたりの回転スピード(オイラー角)")] private Vector3 rotateSpeed = new Vector3(0, 0, -100f);
-
     void Start()
     {
-    
-        rotateObject = this.gameObject;
- 
+        // 自分自身を回転対象にする
+        if (rotateObject == null)
+        {
+            rotateObject = this.gameObject;
+        }
     }
 
     void Update()
