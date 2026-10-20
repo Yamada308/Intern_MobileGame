@@ -60,6 +60,9 @@ public class CountUpNumber : MonoBehaviour
 
     IEnumerator Animate(int from, int target)
     {
+        // 傘の遷移の最中は、数え始めずに待つ(見えない間に、数え終わらないように)
+        while (SceneTransition.IsBusy) yield return null;
+
         if (startDelay > 0f)
         {
             yield return new WaitForSecondsRealtime(startDelay);
