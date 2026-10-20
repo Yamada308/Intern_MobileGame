@@ -1,0 +1,24 @@
+using UnityEngine;
+
+public enum EndingType
+{
+    True = 1,   // トゥルー
+    Happy,      // ハッピー
+    Bad,        // バッド
+
+}
+
+public class EndingManager : MonoBehaviour
+{
+    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    void Start()
+    {
+        
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        
+    }
+}
