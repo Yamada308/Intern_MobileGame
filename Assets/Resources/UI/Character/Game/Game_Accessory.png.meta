@@ -1,10 +1,16 @@
 fileFormatVersion: 2
-guid: 36b15d46f249d764a9f1ef4c6e1486a5
+guid: 35c0a50388422dc409dc4e60501a9040
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -3242346682640546785
-    second: Game_Accessory_0
+      213: -8068847554624463266
+    second: Game_Accessory 1_0
+  - first:
+      213: -6839173506701845116
+    second: Game_Accessory 1_1
+  - first:
+      213: 7083507297693877952
+    second: Game_Accessory 1_2
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -113,13 +119,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Game_Accessory_0
+      name: Game_Accessory 1_0
       rect:
         serializedVersion: 2
-        x: 288
-        y: 182
-        width: 1540
-        height: 3783
+        x: 704
+        y: 3392
+        width: 147
+        height: 199
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -128,8 +134,52 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: f144b8eeeded003d0800000000000000
-      internalID: -3242346682640546785
+      spriteID: e5e54df46e1b50090800000000000000
+      internalID: -8068847554624463266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game_Accessory 1_1
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 3573
+        width: 187
+        height: 380
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48d16cf5eef5611a0800000000000000
+      internalID: -6839173506701845116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game_Accessory 1_2
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 2968
+        width: 557
+        height: 985
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c64ee27b5cad4260800000000000000
+      internalID: 7083507297693877952
       vertices: []
       indices: 
       edges: []
@@ -148,7 +198,9 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Game_Accessory_0: -3242346682640546785
+      Game_Accessory 1_0: -8068847554624463266
+      Game_Accessory 1_1: -6839173506701845116
+      Game_Accessory 1_2: 7083507297693877952
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
