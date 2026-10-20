@@ -1,9 +1,11 @@
+using System.Linq;
 using System;
 using System.Collections.Generic;
 using System.IO;
 using UnityEngine;
 
 //着せ替えの保存データを持てる形
+
 
 //1つの衣装の装備データ
 [Serializable]
@@ -33,6 +35,8 @@ public class OutFitSaveData
 //読み書きを担当する(オブジェクトには就けない！)
 public class OutFitSaveStore
 {
+    public static readonly int[] DefaultItemIDs = { 4, 5, 6 };
+
     // 保存場所
     //  ・エディタ:Assets/Resources/Data/OutFitData.json(手で編集できる)
     //  ・実機ビルド:persistentDataPath(Assets内は実機では書き込めないため)
@@ -42,6 +46,21 @@ public class OutFitSaveStore
 #else
         Path.Combine(Application.persistentDataPath, "OutFitData.json");
 #endif
+
+    //奇蹄類sh層のid一覧を返す。保存データがないときはデフォルト衣装
+    public static IReadOnlyList<int> LoadEquippedIds()
+    {
+        var data = Load();
+
+        //一度も保存されていなばあイ
+        if (data.outfits.Count == 0)
+        {
+            return DefaultItemIDs;
+        }
+
+        return Current(data).items.Select(equals => equals.itemID).ToList();
+    }
+
 
     //読み込んミ
     public static OutFitSaveData Load()

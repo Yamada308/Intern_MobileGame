@@ -123,7 +123,11 @@ public class DressUpController : MonoBehaviour
 
         // 下のリストは両着せ替えでも、キャラの衣装を出す(配信画面モードでは暗い画像で使えない)
         var characterOwned = owned.Where(x => CharacterCategories.Contains(x.category)).ToList();
-        ownedList.Show(characterOwned, item => state.Equip(item));
+        ownedList.Show(characterOwned, item =>
+        {
+            Debug.Log($"配信パターンをクリック:id={item.id}");
+            state.Equip(item); 
+        });
 
         if (isStreamMode)
         {

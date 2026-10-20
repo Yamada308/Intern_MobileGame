@@ -1,31 +1,39 @@
 {
     "inventory": [
         {
+            "itemID": 4,
+            "count": 1
+        },
+        {
+            "itemID": 16,
+            "count": 2
+        },
+        {
+            "itemID": 17,
+            "count": 1
+        },
+        {
+            "itemID": 5,
+            "count": 1
+        },
+        {
+            "itemID": 6,
+            "count": 1
+        },
+        {
+            "itemID": 1,
+            "count": 1
+        },
+        {
+            "itemID": 2,
+            "count": 1
+        },
+        {
+            "itemID": 3,
+            "count": 1
+        },
+        {
             "itemID": 15,
-            "count": 1
-        },
-        {
-            "itemID": 22,
-            "count": 1
-        },
-        {
-            "itemID": 8,
-            "count": 1
-        },
-        {
-            "itemID": 9,
-            "count": 1
-        },
-        {
-            "itemID": 21,
-            "count": 1
-        },
-        {
-            "itemID": 20,
-            "count": 1
-        },
-        {
-            "itemID": 19,
             "count": 1
         }
     ]
