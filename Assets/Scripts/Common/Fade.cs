@@ -77,7 +77,7 @@ public class Fade : MonoBehaviour
         if (currentRoutine != null) StopCoroutine(currentRoutine);
 
         // サイズ1の状態から0へ縮小させるアニメーションのコルーチンを開始する
-        currentRoutine = StartCoroutine(FadeRoutine(1000f, 0f));
+        currentRoutine = StartCoroutine(FadeRoutine(1.0f, 0.0f));
     }
 
     /// <summary>
@@ -92,7 +92,7 @@ public class Fade : MonoBehaviour
         if (currentRoutine != null) StopCoroutine(currentRoutine);
 
         // サイズ0の状態から1へ拡大させるアニメーションのコルーチンを開始する
-        currentRoutine = StartCoroutine(FadeRoutine(0f, 1f));
+        currentRoutine = StartCoroutine(FadeRoutine(0.0f, 1.0f));
 
     }
 
