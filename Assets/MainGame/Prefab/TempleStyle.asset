@@ -15,42 +15,42 @@ MonoBehaviour:
   themeId: Temple
   displayName: "\u5BFA\u9662"
   normal:
-    backgroundSprite: {fileID: -3616268809143008033, guid: 87b0c446c25f85c44a9ed5f6fcdf9bcf, type: 3}
+    backgroundSprite: {fileID: -1168306187184951861, guid: 192c68f626c6e53448b91f6e5dcbd32b, type: 3}
     overrideBackgroundColor: 1
     backgroundColor: {r: 1, g: 1, b: 1, a: 1}
     overrideTextColors: 1
     headerColor: {r: 0, g: 0, b: 0, a: 1}
     textColor: {r: 0, g: 0, b: 0, a: 1}
     boldText: 1
-    minHeight: 180
+    minHeight: 190
     showAvatar: 0
     keepAvatarSpace: 1
     avatarSprite: {fileID: 0}
     frameSprites: []
     frameColor: {r: 1, g: 1, b: 1, a: 1}
   superChat:
-    backgroundSprite: {fileID: -893209542852938155, guid: 4345d41af55b2cd46a53d998bef34561, type: 3}
+    backgroundSprite: {fileID: -3903761962971301761, guid: 991607e83a8639f42a8a97a9dc293512, type: 3}
     overrideBackgroundColor: 1
     backgroundColor: {r: 1, g: 1, b: 1, a: 1}
     overrideTextColors: 0
     headerColor: {r: 1, g: 1, b: 1, a: 1}
     textColor: {r: 1, g: 1, b: 1, a: 1}
     boldText: 1
-    minHeight: 180
+    minHeight: 190
     showAvatar: 0
     keepAvatarSpace: 1
     avatarSprite: {fileID: 0}
     frameSprites: []
     frameColor: {r: 1, g: 1, b: 1, a: 1}
   troll:
-    backgroundSprite: {fileID: -2834600542028712965, guid: 72a9342a759a6ff4f82609a1b6bc008e, type: 3}
+    backgroundSprite: {fileID: 939021704589613188, guid: 4093515d83856dc4baa94fef52ffb755, type: 3}
     overrideBackgroundColor: 1
     backgroundColor: {r: 1, g: 1, b: 1, a: 1}
     overrideTextColors: 1
     headerColor: {r: 0, g: 0, b: 0, a: 1}
     textColor: {r: 0, g: 0, b: 0, a: 1}
     boldText: 1
-    minHeight: 200
+    minHeight: 210
     showAvatar: 0
     keepAvatarSpace: 1
     avatarSprite: {fileID: 0}
