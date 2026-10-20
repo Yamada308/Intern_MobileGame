@@ -86,6 +86,7 @@ GameObject:
   - component: {fileID: 6848739500177559050}
   - component: {fileID: 1149838441333768217}
   - component: {fileID: 7432040023214886582}
+  - component: {fileID: 756555926259425757}
   m_Layer: 5
   m_Name: CharacterRoot
   m_TagString: Untagged
@@ -145,6 +146,35 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MainCharacter
   character: {fileID: 1149838441333768217}
   loadSaveOutfit: 1
+--- !u!114 &756555926259425757
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3149669988482911618}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ebbd3601742c1c3479e6db789b14dc12, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CharacterFaceChanger
+  faceImage: {fileID: 433073696380695880}
+  interval: 3
+  randomOrder: 1
+  face:
+  - {fileID: 21300000, guid: 58309afb29c79c146be7240bb07cee78, type: 3}
+  - {fileID: 21300000, guid: 829223c8eaa01fe43b4349cf4102746c, type: 3}
+  - {fileID: 21300000, guid: e37f4f686f0b4474b9ca82e2d6e5a332, type: 3}
+  - {fileID: 21300000, guid: 8dd0a58c2675ff34e8be247471a96185, type: 3}
+  - {fileID: 21300000, guid: 2041038362553664880687bed7f5fa55, type: 3}
+  - {fileID: 21300000, guid: 280f1ff092e2ed644b881106875f1ccc, type: 3}
+  - {fileID: 21300000, guid: 7c0dfc60544e6b64894186c308170403, type: 3}
+  - {fileID: 21300000, guid: 425e93fad2e409e4895e2aa2f269f968, type: 3}
+  - {fileID: 21300000, guid: 0b0fc50a5b113a7449a7b7e046c0eaf5, type: 3}
+  - {fileID: 21300000, guid: ba7a55a4f57580a45ab3d3968084f2ca, type: 3}
+  - {fileID: 21300000, guid: 36c381d19b25102408b2c7f0838e253f, type: 3}
+  useCSV: 0
+  faceCategory: 0
 --- !u!1 &3661093534435533585
 GameObject:
   m_ObjectHideFlags: 0
