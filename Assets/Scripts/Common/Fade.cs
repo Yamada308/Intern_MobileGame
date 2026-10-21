@@ -102,7 +102,7 @@ public class Fade : MonoBehaviour
 
         while (elapsedTime < fadeTime)
         {
-            elapsedTime += Time.deltaTime;
+            elapsedTime += Time.unscaledDeltaTime;
             float t = Mathf.Clamp01(elapsedTime / fadeTime);
 
             // イージングをかけたい場合は Mathf.SmoothStep も使えます

@@ -34,6 +34,9 @@ public class CountdownView : MonoBehaviour
         {
             baseHeight = numberImage.rectTransform.sizeDelta.y;
         }
+
+        // 数字が出るまでは、画像を隠しておく(画像が空のまま、白い四角に見えるのを防ぐ)
+        if (numberImage != null) numberImage.enabled = false;
     }
 
     /// 画面を覆って表示する(下のスワイプも受け付けなくなる)

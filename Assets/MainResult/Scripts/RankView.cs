@@ -12,12 +12,18 @@ public class RankView : MonoBehaviour
     [SerializeField] TMP_Text commentText;
     [SerializeField] RankThemeView themeView;
     [SerializeField] RankEffect effect;          // 任意。ランクごとの演出(きらめき・ゆれ)
+    [SerializeField] bool playEffectAtStart = true;   // OFF にすると、演出は PlayEffect() を呼ばれたときに始まる(ResultSequence が呼ぶ)
+    RankOutcome current;
+    bool hasOutcome;
+
     [SerializeField] string pointFormat = "評価点 {0}";
     [SerializeField] string rankFormat = "{0}";
 
     void Start()
     {
         RankOutcome outcome = RankOutcome.Create();
+        current = outcome;
+        hasOutcome = true;
 
         if (pointText != null)
         {
@@ -39,9 +45,16 @@ public class RankView : MonoBehaviour
         {
             themeView.Apply(outcome.Rank, outcome.Settings);
         }
-        if (effect != null)
+        if (effect != null && playEffectAtStart)
         {
             effect.Play(outcome.Rank);
         }
+    }
+
+    /// ランクごとの演出(揺れ・光る輪など)を始める(スタンプが着地した瞬間に呼ぶ)
+    public void PlayEffect()
+    {
+        if (effect == null || !hasOutcome) return;
+        effect.Play(current.Rank);
     }
 }
