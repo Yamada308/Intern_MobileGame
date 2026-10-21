@@ -27,7 +27,7 @@ public class ChangeScene : MonoBehaviour
         Fade.Instance.FadeOut();
 
         // フェードが終わるまで待つ
-        yield return new WaitForSeconds(Fade.Instance.FadeTime);
+        yield return new WaitForSecondsRealtime(Fade.Instance.FadeTime);
 
         // 画面が隠れたあとにシーンを切り替える
         SceneManager.LoadScene(sceneName);

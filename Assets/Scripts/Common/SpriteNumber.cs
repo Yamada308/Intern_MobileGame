@@ -88,7 +88,7 @@ public class SpriteNumber : MonoBehaviour
         hasValue = false;
         for (int i = 0; i < cells.Count; i++)
         {
-            cells[i].gameObject.SetActive(false);
+            RootOf(cells[i]).gameObject.SetActive(false);
         }
     }
 
@@ -123,10 +123,11 @@ public class SpriteNumber : MonoBehaviour
         for (int i = 0; i < sprites.Count; i++)
         {
             Image cell = GetCell(i);
+            RectTransform root = RootOf(cell);
             Sprite s = sprites[i];
             cell.sprite = s;
             cell.color = tint;
-            cell.gameObject.SetActive(s != null);
+            root.gameObject.SetActive(s != null);
             if (s == null) continue;
 
             float aspect = s.rect.width / s.rect.height;
@@ -137,14 +138,42 @@ public class SpriteNumber : MonoBehaviour
             float h = digitHeight;
             if (isComma) h = digitHeight * commaScale;
             if (isSuffix) h = digitHeight * suffixScale;
-            cell.rectTransform.sizeDelta = new Vector2(h * aspect, h);
+
+            if (isComma)
+            {
+                // 「,」は、入れ物の高さを数字と同じにして、画像は下にそろえる(数字の下の線に合わせる)
+                root.sizeDelta = new Vector2(h * aspect, digitHeight);
+                RectTransform r = cell.rectTransform;
+                r.anchorMin = new Vector2(0.5f, 0f);
+                r.anchorMax = new Vector2(0.5f, 0f);
+                r.pivot = new Vector2(0.5f, 0f);
+                r.anchoredPosition = Vector2.zero;
+                r.sizeDelta = new Vector2(h * aspect, h);
+            }
+            else
+            {
+                // 数字と単位は、入れ物いっぱいに広げる
+                root.sizeDelta = new Vector2(h * aspect, h);
+                RectTransform r = cell.rectTransform;
+                r.anchorMin = Vector2.zero;
+                r.anchorMax = Vector2.one;
+                r.pivot = new Vector2(0.5f, 0.5f);
+                r.offsetMin = Vector2.zero;
+                r.offsetMax = Vector2.zero;
+            }
         }
 
         // 余った分は隠す
         for (int i = sprites.Count; i < cells.Count; i++)
         {
-            cells[i].gameObject.SetActive(false);
+            RootOf(cells[i]).gameObject.SetActive(false);
         }
+    }
+
+    // 桁の入れ物(Image の親)を返す
+    RectTransform RootOf(Image cell)
+    {
+        return (RectTransform)cell.transform.parent;
     }
 
     // 桁の Image を返す(足りなければ作る)
@@ -152,8 +181,12 @@ public class SpriteNumber : MonoBehaviour
     {
         while (cells.Count <= index)
         {
-            GameObject go = new GameObject("Digit" + cells.Count, typeof(RectTransform), typeof(Image));
-            go.transform.SetParent(transform, false);
+            // 入れ物(並びの基準)の中に、画像を入れる。「,」を下にそろえるため
+            GameObject root = new GameObject("Digit" + cells.Count, typeof(RectTransform));
+            root.transform.SetParent(transform, false);
+
+            GameObject go = new GameObject("Image", typeof(RectTransform), typeof(Image));
+            go.transform.SetParent(root.transform, false);
 
             Image img = go.GetComponent<Image>();
             img.raycastTarget = false;
