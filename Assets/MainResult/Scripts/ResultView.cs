@@ -41,6 +41,8 @@ public class ResultView : MonoBehaviour
 
     [Header("ランク発表(任意)")]
     [SerializeField] RankReveal reveal;   // つなぐと、発表が終わってからお金のカウントアップを始める
+    [Header("演出の順番を、別の部品に任せるとき(任意)")]
+    [SerializeField] bool startManually = false;   // ON にすると、お金の数字は、始まる前の数字で待つ。カウントアップは、ShowMoney() を呼ばれたときに始まる(ResultSequence が呼ぶ)
 
     void Start()
     {
@@ -51,7 +53,12 @@ public class ResultView : MonoBehaviour
         Show(accuracyText, accuracyFormat, GameResult.AccuracyPercent);
         Show(bestComboText, bestComboFormat, GameResult.BestCombo);
 
-        if (reveal != null && !reveal.IsDone)
+        if (startManually)
+        {
+            // 演出の順番を待つ。いまは、カウントアップを始める前の数字で待つ
+            PrepareMoney();
+        }
+        else if (reveal != null && !reveal.IsDone)
         {
             // 発表の間は、カウントアップを始める前の数字で待つ
             PrepareMoney();
@@ -76,15 +83,28 @@ public class ResultView : MonoBehaviour
         if (totalCoinsCountUp != null) totalCoinsCountUp.SetImmediate(before);
     }
 
-    // 獲得金額と所持金(CountUpNumber があればカウントアップ、なければそのまま表示)
-    void ShowMoney()
+    // 獲得金額と所持金を、同時に見せる(演出の順番を別の部品に任せないときの、ふだんの見せ方)
+    public void ShowMoney()
+    {
+        ShowEarned();
+        TransferToTotal();
+    }
+
+    // 1. 獲得金額だけを、0 からカウントアップで見せる(所持金は、獲得前のまま待つ)
+    public void ShowEarned()
+    {
+        int earned = GameResult.CoinsEarned;
+
+        if (coinsEarnedCountUp != null) coinsEarnedCountUp.Play(0, earned);
+        else Show(coinsEarnedText, coinsEarnedFormat, earned);
+    }
+
+    // 2. 所持金を、獲得前から獲得後の金額まで増やす(獲得金額は、そのまま残す)
+    public void TransferToTotal()
     {
         int earned = GameResult.CoinsEarned;
         int total = CurrentMoney();
         int before = Mathf.Max(0, total - earned);   // 獲得前の所持金(獲得分はすでに MoneyManager に足されている)
-
-        if (coinsEarnedCountUp != null) coinsEarnedCountUp.Play(0, earned);
-        else Show(coinsEarnedText, coinsEarnedFormat, earned);
 
         if (totalCoinsCountUp != null) totalCoinsCountUp.Play(before, total);
         else Show(totalCoinsText, totalCoinsFormat, total);
