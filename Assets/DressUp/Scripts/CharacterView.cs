@@ -8,10 +8,16 @@ public class CharacterView : MonoBehaviour
     [SerializeField] Image clothesImage;
     [SerializeField] Image pantsImage;
 
+    [SerializeField] Image clothesLayerImage;
+
     public void Refresh(EquipState state)
     {
         Apply(headpieceImage, state.Get(ItemCategory.Headpiece));
-        Apply(clothesImage, state.Get(ItemCategory.Clothes));
+
+        var clothes = state.Get(ItemCategory.Clothes);
+        Apply(clothesImage, clothes);
+        ApplyLayer(clothesLayerImage, clothes);
+
         Apply(pantsImage, state.Get(ItemCategory.Pants));
     }
 
@@ -28,6 +34,34 @@ public class CharacterView : MonoBehaviour
         img.sprite = ItemSpriteLoader.LoadWear(item);
         img.enabled = img.sprite != null;
 
+       
+    }
+
+    void ApplyLayer(Image layerImg,ItemData item)
+    {
+        if (layerImg == null)
+        {
+            return; 
+        }
+
+        Sprite layerSprite = ItemSpriteLoader.LoadLayer(item);
+
+        if (layerSprite == null)
+        {
+            // •‚ğ’…‚Ä‚¢‚È‚¢or2–‡–Ú‚ª–³‚¢•‚Í”ñ•\¦
+            layerImg.enabled = false;
+            return;
+        }
+
+        layerImg.sprite = layerSprite;
+        layerImg.enabled = true;
+
+        Place(layerImg, item);
+    }
+
+    //ˆß‘•‚²‚Æ‚Ì‡‚í‚¹ˆÊ’u‚ğ”½‰f‚·‚é
+    void Place(Image img,ItemData item)
+    {
         // ˆß‘•‚²‚Æ‚Ì‡‚í‚¹ˆÊ’u‚ğ”½‰f‚·‚é
         var fit = ClothFitStore.Get(item.id);
         var rt = img.rectTransform;

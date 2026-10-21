@@ -33,4 +33,21 @@ public class ItemSpriteLoader
         Debug.LogWarning($"着る用の画像が見つかりません: {item.assetsPass}_wear(アイコンで代用)");
         return Resources.Load<Sprite>(item.assetsPass);   // 開発中だけの代用
     }
+
+    //二枚目のレイヤー画像を読む
+    public static Sprite LoadLayer(ItemData item)
+    {
+        if(item == null || string.IsNullOrEmpty(item.clothesDownassetsPass))
+        {
+            return null;
+        }
+
+        var sprite = Resources.Load<Sprite>(item.clothesDownassetsPass);
+
+        if(sprite != null)
+        {
+            Debug.LogWarning($"レイヤー画像が見つかりません:{item.clothesDownassetsPass}");
+        }
+        return sprite;
+    }
 }
