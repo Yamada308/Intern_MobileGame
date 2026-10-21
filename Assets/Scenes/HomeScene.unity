@@ -787,10 +787,10 @@ RectTransform:
   m_Children:
   - {fileID: 1049133481}
   - {fileID: 1936286237}
-  - {fileID: 558041452}
   - {fileID: 1187994957}
   - {fileID: 1846527857}
   - {fileID: 892881086}
+  - {fileID: 558041452}
   m_Father: {fileID: 842528937}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -1628,6 +1628,7 @@ GameObject:
   - component: {fileID: 558041455}
   - component: {fileID: 558041454}
   - component: {fileID: 558041453}
+  - component: {fileID: 558041457}
   m_Layer: 5
   m_Name: Shop
   m_TagString: Untagged
@@ -1711,6 +1712,18 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
+      - m_Target: {fileID: 558041457}
+        m_TargetAssemblyTypeName: PlaySE, Assembly-CSharp
+        m_MethodName: Play
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
       - m_Target: {fileID: 558041453}
         m_TargetAssemblyTypeName: ChangeScene, Assembly-CSharp
         m_MethodName: SceneChange
@@ -1761,6 +1774,22 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 558041451}
   m_CullTransparentMesh: 1
+--- !u!114 &558041457
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 558041451}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 47d8bac5eba417b448e9df0f839e1c5b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlaySE
+  clickSE:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 108dab8037287b449bce23475bb20356, type: 2}
 --- !u!1 &569164881
 GameObject:
   m_ObjectHideFlags: 0
@@ -2222,6 +2251,76 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 643707348}
   m_CullTransparentMesh: 1
+--- !u!1 &656224075
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 656224077}
+  - component: {fileID: 656224076}
+  - component: {fileID: 656224078}
+  m_Layer: 0
+  m_Name: AudioManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &656224076
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 656224075}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 204db38d54748f245a001bd95af11450, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AudioManager
+--- !u!4 &656224077
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 656224075}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 1.41035, y: -2.71554, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &656224078
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 656224075}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a513b104b69e2b04cafc14af08f7ad4b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: AK.Wwise.Unity.MonoBehaviour::AkBank
+  triggerList: ae8d9d44
+  useOtherObject: 0
+  data:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: d304f35edf5ea04408a51e0387fde27b, type: 2}
+  decodeBank: 0
+  overrideLoadSetting: 0
+  loadAsynchronous: 0
+  saveDecodedBank: 0
+  unloadTriggerList: 958ca0ea
+  bankNameInternal: 
+  valueGuidInternal: 
 --- !u!1 &766531956
 GameObject:
   m_ObjectHideFlags: 0
@@ -2826,6 +2925,7 @@ GameObject:
   - component: {fileID: 1187994960}
   - component: {fileID: 1187994959}
   - component: {fileID: 1187994958}
+  - component: {fileID: 1187994962}
   m_Layer: 5
   m_Name: DressUp
   m_TagString: Untagged
@@ -2921,6 +3021,18 @@ MonoBehaviour:
           m_StringArgument: DressUpScene
           m_BoolArgument: 0
         m_CallState: 2
+      - m_Target: {fileID: 1187994962}
+        m_TargetAssemblyTypeName: PlaySE, Assembly-CSharp
+        m_MethodName: Play
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1187994960
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2959,6 +3071,22 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1187994956}
   m_CullTransparentMesh: 1
+--- !u!114 &1187994962
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1187994956}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 47d8bac5eba417b448e9df0f839e1c5b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlaySE
+  clickSE:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 108dab8037287b449bce23475bb20356, type: 2}
 --- !u!1 &1194299031
 GameObject:
   m_ObjectHideFlags: 0
@@ -4313,8 +4441,9 @@ SceneRoots:
   m_Roots:
   - {fileID: 95951894}
   - {fileID: 435601783}
+  - {fileID: 656224077}
   - {fileID: 626682897}
   - {fileID: 1919590464}
   - {fileID: 184671936}
-  - {fileID: 842528937}
   - {fileID: 423334356}
+  - {fileID: 842528937}

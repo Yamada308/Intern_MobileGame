@@ -6,6 +6,7 @@
 				<SoundBank Name="Main" ID="{DB5967B5-BD9C-4DCD-985E-16E859B14114}">
 					<ObjectInclusionList>
 						<ObjectRef Name="Default Work Unit" ID="{94247A9A-06A2-41E7-873A-3F5E74524C6C}" WorkUnitID="{94247A9A-06A2-41E7-873A-3F5E74524C6C}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_SE_UI_App_Tap" ID="{311580D4-63C2-4439-8584-AF6718B26FA5}" WorkUnitID="{94247A9A-06A2-41E7-873A-3F5E74524C6C}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="Default Work Unit" ID="{BF1E9337-7A1A-4C7B-8658-E0941BF7D2AB}" WorkUnitID="{BF1E9337-7A1A-4C7B-8658-E0941BF7D2AB}" Origin="Manual" Filter="7"/>
 					</ObjectInclusionList>
 					<ObjectExclusionList/>

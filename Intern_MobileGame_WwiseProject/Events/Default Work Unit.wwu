@@ -4,6 +4,17 @@
 		<WorkUnit Name="Default Work Unit" ID="{94247A9A-06A2-41E7-873A-3F5E74524C6C}" PersistMode="Standalone">
 			<ChildrenList>
 				<Folder Name="Play_SE" ID="{D58DEBE0-6467-4E19-881E-5ABCC023D710}" ShortID="741250317"/>
+				<Event Name="Play_SE_UI_App_Tap" ID="{311580D4-63C2-4439-8584-AF6718B26FA5}">
+					<ChildrenList>
+						<Action Name="" ID="{89B249E0-1B60-4565-8E79-C1698D20EC74}" ShortID="388868010">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="SE_UI_App_Tap" ID="{1E57E18F-AE48-4866-A81D-3FCA0E1DFC0B}" WorkUnitID="{55DC8E68-5C55-4D5E-8435-CB1A2A560F5C}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
 			</ChildrenList>
 		</WorkUnit>
 	</Events>

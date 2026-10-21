@@ -14,12 +14,19 @@ public class AudioManager : MonoBehaviour
 
     void Awake()
     {
+
+         Debug.Log("AudioManager Awake é¿çs");   
+                          
+
         //èdï°ñhé~
-        if(Instance != null)
+        if (Instance != null)
         {
             Destroy(gameObject);
             return;
         }
+
+        
+        Instance = this;
 
         //ÉVÅ[ÉìÇÇ‹ÇΩÇ¢Ç≈écÇ∑(ìrêÿÇÍñhé~)
         DontDestroyOnLoad(gameObject);

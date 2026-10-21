@@ -10,7 +10,7 @@ public class PlaySE : MonoBehaviour
     public AK.Wwise.Event clickSE;
 
     //ƒ{ƒ^ƒ“‚ÌOnClick‚É“o˜^‚µ‚ÄŒÄ‚Ô
-    public void OnClick()
+    public void Play()
     {
         AudioManager.Instance.PlaySE(clickSE);
     }

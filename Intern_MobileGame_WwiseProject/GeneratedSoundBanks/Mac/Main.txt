@@ -1,3 +1,6 @@
+Event	ID	Name			Wwise Object Path	Notes
+	168694649	Play_SE_UI_App_Tap			\Default Work Unit\Play_SE_UI_App_Tap	
+
 In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	95939637	SE_UI_heavy_OK	.cache\BC\{BC770A05-0136-62C3-01E2-186D796D78DD}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_UI_heavy_OK		247136
 	129021201	SE_UI_Cancel	.cache\3A\{3AEC9DCE-6467-FD8F-8E05-1B4810D7F18B}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_UI_Cancel		240160

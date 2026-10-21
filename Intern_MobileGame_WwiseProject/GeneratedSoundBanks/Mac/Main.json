@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{DB5967B5-BD9C-4DCD-985E-16E859B14114}",
     "Language": "SFX",
-    "Hash": "{1A639AE9-043A-F0C6-332C-496955DECA83}",
+    "Hash": "{AF0338FC-3D5E-2D5B-9348-E3D18A681F49}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Main",
     "ShortName": "Main",
     "Path": "Main.bnk",
@@ -111,9 +111,25 @@
       "ShortName": "SE_UI_Game_Start.wav",
       "CachePath": "5B/{5B08F328-FB88-435B-4E05-9F9E7F95F7FB}.wem"
      }
+    ],
+    "Events": [
+     {
+      "Id": "168694649",
+      "Name": "Play_SE_UI_App_Tap",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_SE_UI_App_Tap",
+      "GUID": "{311580D4-63C2-4439-8584-AF6718B26FA5}",
+      "DurationType": "OneShot",
+      "DurationMin": "1.2073333",
+      "DurationMax": "1.2073333",
+      "MediaRefs": [
+       {
+        "Id": "226622669"
+       }
+      ]
+     }
     ]
    }
   ],
-  "FileHash": "{5A23A31C-75AD-A23B-A84F-45B059FD001E}"
+  "FileHash": "{6A05F4DC-FB51-4EF9-A06B-FB189343BB0B}"
  }
 }
