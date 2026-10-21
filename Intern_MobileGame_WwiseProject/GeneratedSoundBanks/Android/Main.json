@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{DB5967B5-BD9C-4DCD-985E-16E859B14114}",
     "Language": "SFX",
-    "Hash": "{AF0338FC-3D5E-2D5B-9348-E3D18A681F49}",
+    "Hash": "{ECCFE36A-3234-3E8A-711E-8738DDE3E322}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Main",
     "ShortName": "Main",
     "Path": "Main.bnk",
@@ -114,6 +114,62 @@
     ],
     "Events": [
      {
+      "Id": "1346180692",
+      "Name": "Play_SE_Hingle_fade_Fail",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_SE_Hingle_fade_Fail",
+      "GUID": "{BF0AF763-D9EF-40AD-8D32-A7E06DB7CE6D}",
+      "DurationType": "OneShot",
+      "DurationMin": "5.3033333",
+      "DurationMax": "5.3033333",
+      "MediaRefs": [
+       {
+        "Id": "257182196"
+       }
+      ]
+     },
+     {
+      "Id": "1361527580",
+      "Name": "Play_SE_InGame_SuperChat",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_SE_InGame_SuperChat",
+      "GUID": "{F8F0B67D-C6BA-4251-9E3F-6E515FE69EAD}",
+      "DurationType": "OneShot",
+      "DurationMin": "2.5726666",
+      "DurationMax": "2.5726666",
+      "MediaRefs": [
+       {
+        "Id": "968452513"
+       }
+      ]
+     },
+     {
+      "Id": "1151792820",
+      "Name": "Play_SE_Membership_Buy",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_SE_Membership_Buy",
+      "GUID": "{E7BBE280-5FF3-4ED9-8455-7DAB857D0360}",
+      "DurationType": "OneShot",
+      "DurationMin": "2.5726666",
+      "DurationMax": "2.5726666",
+      "MediaRefs": [
+       {
+        "Id": "1032628934"
+       }
+      ]
+     },
+     {
+      "Id": "4117880273",
+      "Name": "Play_SE_UI__BuyCancel",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_SE_UI__BuyCancel",
+      "GUID": "{7637D7AA-D20D-4024-B988-B2035D0992DE}",
+      "DurationType": "OneShot",
+      "DurationMin": "2.5",
+      "DurationMax": "2.5",
+      "MediaRefs": [
+       {
+        "Id": "972730046"
+       }
+      ]
+     },
+     {
       "Id": "168694649",
       "Name": "Play_SE_UI_App_Tap",
       "ObjectPath": "\\Events\\Default Work Unit\\Play_SE_UI_App_Tap",
@@ -126,10 +182,108 @@
         "Id": "226622669"
        }
       ]
+     },
+     {
+      "Id": "1260200520",
+      "Name": "Play_SE_UI_Cancel",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_SE_UI_Cancel",
+      "GUID": "{3C149ABD-508B-483F-8683-3C9746754199}",
+      "DurationType": "OneShot",
+      "DurationMin": "2.5",
+      "DurationMax": "2.5",
+      "MediaRefs": [
+       {
+        "Id": "129021201"
+       }
+      ]
+     },
+     {
+      "Id": "1437232595",
+      "Name": "Play_SE_UI_Comment_Sort_Fail",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_SE_UI_Comment_Sort_Fail",
+      "GUID": "{9CA19761-F254-4954-A766-D0228171FF70}",
+      "DurationType": "OneShot",
+      "DurationMin": "1.2073333",
+      "DurationMax": "1.2073333",
+      "MediaRefs": [
+       {
+        "Id": "504822238"
+       }
+      ]
+     },
+     {
+      "Id": "3284458956",
+      "Name": "Play_SE_UI_Comment_Sort_Success",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_SE_UI_Comment_Sort_Success",
+      "GUID": "{06A2155A-7480-451D-B29C-077E18ABD101}",
+      "DurationType": "OneShot",
+      "DurationMin": "2.5726666",
+      "DurationMax": "2.5726666",
+      "MediaRefs": [
+       {
+        "Id": "373811146"
+       }
+      ]
+     },
+     {
+      "Id": "3341297941",
+      "Name": "Play_SE_UI_Game_Start",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_SE_UI_Game_Start",
+      "GUID": "{136A144D-FC57-4ACC-9936-373DCA34B17A}",
+      "DurationType": "OneShot",
+      "DurationMin": "5.3033333",
+      "DurationMax": "5.3033333",
+      "MediaRefs": [
+       {
+        "Id": "1063780524"
+       }
+      ]
+     },
+     {
+      "Id": "329688140",
+      "Name": "Play_SE_UI_heavy_OK",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_SE_UI_heavy_OK",
+      "GUID": "{8F11770F-C25C-4AFA-B6E7-D21E8371D2ED}",
+      "DurationType": "OneShot",
+      "DurationMin": "2.5726666",
+      "DurationMax": "2.5726666",
+      "MediaRefs": [
+       {
+        "Id": "95939637"
+       }
+      ]
+     },
+     {
+      "Id": "2216475119",
+      "Name": "Play_SE_UI_light_OK",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_SE_UI_light_OK",
+      "GUID": "{1DD3F82D-E70D-47D8-8960-A913DC2B0BD8}",
+      "DurationType": "OneShot",
+      "DurationMin": "1.5",
+      "DurationMax": "1.5",
+      "MediaRefs": [
+       {
+        "Id": "343977037"
+       }
+      ]
+     },
+     {
+      "Id": "2664541043",
+      "Name": "Play_SE_UI_Shop_Buy",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_SE_UI_Shop_Buy",
+      "GUID": "{C2201490-CC8A-406A-99A2-63FC1AE3A861}",
+      "DurationType": "OneShot",
+      "DurationMin": "2.5",
+      "DurationMax": "2.5",
+      "MediaRefs": [
+       {
+        "Id": "234751331"
+       }
+      ]
      }
     ]
    }
   ],
-  "FileHash": "{FE709399-B815-7FC9-D206-1A4841292E04}"
+  "FileHash": "{97750C7F-2198-1BF9-D244-479871592DE4}"
  }
 }

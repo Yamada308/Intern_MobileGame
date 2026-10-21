@@ -1,5 +1,16 @@
 Event	ID	Name			Wwise Object Path	Notes
 	168694649	Play_SE_UI_App_Tap			\Default Work Unit\Play_SE_UI_App_Tap	
+	329688140	Play_SE_UI_heavy_OK			\Default Work Unit\Play_SE_UI_heavy_OK	
+	1151792820	Play_SE_Membership_Buy			\Default Work Unit\Play_SE_Membership_Buy	
+	1260200520	Play_SE_UI_Cancel			\Default Work Unit\Play_SE_UI_Cancel	
+	1346180692	Play_SE_Hingle_fade_Fail			\Default Work Unit\Play_SE_Hingle_fade_Fail	
+	1361527580	Play_SE_InGame_SuperChat			\Default Work Unit\Play_SE_InGame_SuperChat	
+	1437232595	Play_SE_UI_Comment_Sort_Fail			\Default Work Unit\Play_SE_UI_Comment_Sort_Fail	
+	2216475119	Play_SE_UI_light_OK			\Default Work Unit\Play_SE_UI_light_OK	
+	2664541043	Play_SE_UI_Shop_Buy			\Default Work Unit\Play_SE_UI_Shop_Buy	
+	3284458956	Play_SE_UI_Comment_Sort_Success			\Default Work Unit\Play_SE_UI_Comment_Sort_Success	
+	3341297941	Play_SE_UI_Game_Start			\Default Work Unit\Play_SE_UI_Game_Start	
+	4117880273	Play_SE_UI__BuyCancel			\Default Work Unit\Play_SE_UI__BuyCancel	
 
 In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	95939637	SE_UI_heavy_OK	.cache\BC\{BC770A05-0136-62C3-01E2-186D796D78DD}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_UI_heavy_OK		247136
