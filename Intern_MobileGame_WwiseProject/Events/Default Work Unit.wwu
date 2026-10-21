@@ -1,6 +1,145 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{94247A9A-06A2-41E7-873A-3F5E74524C6C}" SchemaVersion="133">
 	<Events>
-		<WorkUnit Name="Default Work Unit" ID="{94247A9A-06A2-41E7-873A-3F5E74524C6C}" PersistMode="Standalone"/>
+		<WorkUnit Name="Default Work Unit" ID="{94247A9A-06A2-41E7-873A-3F5E74524C6C}" PersistMode="Standalone">
+			<ChildrenList>
+				<Folder Name="SE_Play" ID="{8B425478-95BA-4EE5-B91F-9351FCF235AD}" ShortID="826535336">
+					<ChildrenList>
+						<Event Name="Play_SE_Hingle_fade_Fail" ID="{5D4A77F3-98E6-4DA7-9205-5E48CE539053}">
+							<ChildrenList>
+								<Action Name="" ID="{226893FB-A46F-4A7C-AA44-95A5319BC151}" ShortID="611213259">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SE_Hingle_fade_Fail" ID="{3A074B84-396D-4EE2-8E31-35AD3499F8E9}" WorkUnitID="{AC5C9D64-DF82-4735-AE1E-A4F0536A1A54}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_SE_InGame_SuperChat" ID="{E1F77256-5D36-4E9B-BD97-701C89FA0D8B}">
+							<ChildrenList>
+								<Action Name="" ID="{D6AFCDC7-7375-49DD-A781-1D636FC3C75B}" ShortID="470936771">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SE_InGame_SuperChat" ID="{152C35FE-7084-4C4B-8ADE-5C1008A5834F}" WorkUnitID="{AC5C9D64-DF82-4735-AE1E-A4F0536A1A54}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_SE_Membership_Buy" ID="{255AC9AE-0C6F-4626-B9CD-EFDBB856750A}">
+							<ChildrenList>
+								<Action Name="" ID="{47F545E2-150A-4A80-90E4-8FABE1732DB6}" ShortID="167840705">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SE_Membership_Buy" ID="{8EF8E4C6-3BF1-4E74-A72F-92BE2822341A}" WorkUnitID="{AC5C9D64-DF82-4735-AE1E-A4F0536A1A54}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_SE_UI__BuyCancel" ID="{BA81824F-B188-43A4-9D5B-63FD4F3F8D04}">
+							<ChildrenList>
+								<Action Name="" ID="{21DA997A-FE17-439A-9B37-AC855BDEF7F2}" ShortID="345752603">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SE_UI_ BuyCancel" ID="{51C15E39-B2A4-403E-A055-AE7CE84EEE4F}" WorkUnitID="{AC5C9D64-DF82-4735-AE1E-A4F0536A1A54}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_SE_UI_App_Tap" ID="{C481EE08-908A-49C0-8AA9-30007DDDF457}">
+							<ChildrenList>
+								<Action Name="" ID="{CC256D34-3825-4607-9167-F0BA1C45C6C3}" ShortID="63549679">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SE_UI_App_Tap" ID="{81F55B0F-640E-4BB5-8502-3E42454F4EC7}" WorkUnitID="{AC5C9D64-DF82-4735-AE1E-A4F0536A1A54}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_SE_UI_Cancel" ID="{1D9AC940-A23A-45EA-8F0B-9061DFD99ECA}">
+							<ChildrenList>
+								<Action Name="" ID="{67C357EB-4379-46FD-BCB3-5EA696D1E625}" ShortID="424541605">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SE_UI_Cancel" ID="{3A1B7F07-DE7A-4364-B5E1-58276A07C1FD}" WorkUnitID="{AC5C9D64-DF82-4735-AE1E-A4F0536A1A54}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_SE_UI_Comment_Sort_Fail" ID="{17EFE716-C3C7-4C0C-B27C-585C59609D04}">
+							<ChildrenList>
+								<Action Name="" ID="{56017761-2C94-4C12-AED7-6284B9DEEF6C}" ShortID="772281468">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SE_UI_Comment_Sort_Fail" ID="{CB23E4DA-1EDC-4140-BF80-0222EE629752}" WorkUnitID="{AC5C9D64-DF82-4735-AE1E-A4F0536A1A54}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_SE_UI_Comment_Sort_Success" ID="{8202B768-6A88-4A7E-B005-C21AA8822DA6}">
+							<ChildrenList>
+								<Action Name="" ID="{A7BE68A0-3B09-4095-B65E-B87436A7DCB9}" ShortID="298333312">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SE_UI_Comment_Sort_Success" ID="{1DE0F232-849A-49F6-A9C1-27AFD3451A12}" WorkUnitID="{AC5C9D64-DF82-4735-AE1E-A4F0536A1A54}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_SE_UI_Game_Start" ID="{341A1F56-62DF-4144-9FE9-90F33881DAE2}">
+							<ChildrenList>
+								<Action Name="" ID="{5DE96FBA-F768-44BA-9AEC-014FAF3AD9D8}" ShortID="545740824">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SE_UI_Game_Start" ID="{A232F460-D040-4205-AFD8-A836145FD743}" WorkUnitID="{AC5C9D64-DF82-4735-AE1E-A4F0536A1A54}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_SE_UI_heavy_OK" ID="{A6311E25-9C4D-4FE4-B802-D605BAC79477}">
+							<ChildrenList>
+								<Action Name="" ID="{36A25859-8B31-465E-B032-6F59D76440E6}" ShortID="227134080">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SE_UI_heavy_OK" ID="{B395BEEE-1C85-4A1C-9C46-13A7E07C939A}" WorkUnitID="{AC5C9D64-DF82-4735-AE1E-A4F0536A1A54}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_SE_UI_light_OK" ID="{2E7E179A-C8F7-4260-A61F-30B4F98A0FF1}">
+							<ChildrenList>
+								<Action Name="" ID="{D54BA9B9-AC43-4CCB-BB0D-32E5B50FD515}" ShortID="1062748375">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SE_UI_light_OK" ID="{5300E0D0-8E9D-4483-8B4E-7FCAE565ABAA}" WorkUnitID="{AC5C9D64-DF82-4735-AE1E-A4F0536A1A54}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_SE_UI_Shop_Buy" ID="{744DBBDD-1E66-46D4-A423-67AE814A3A93}">
+							<ChildrenList>
+								<Action Name="" ID="{69604AE7-F047-43A6-9EC4-A64F612E7D57}" ShortID="957750488">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SE_UI_Shop_Buy" ID="{0FE6D76C-5F2A-4EC3-9481-3C6B2E8980E6}" WorkUnitID="{AC5C9D64-DF82-4735-AE1E-A4F0536A1A54}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+					</ChildrenList>
+				</Folder>
+			</ChildrenList>
+		</WorkUnit>
 	</Events>
 </WwiseDocument>

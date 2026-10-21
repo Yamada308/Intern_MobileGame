@@ -1,5 +1,7 @@
 Audio Bus	ID	Name			Wwise Object Path	Notes
 	2246998526	Main Audio Bus			\Default Work Unit\Main Audio Bus	
+	2886307548	MusicBus			\Default Work Unit\Main Audio Bus\MusicBus	
+	4034525105	SEBus			\Default Work Unit\Main Audio Bus\SEBus	
 
 Audio Devices	ID	Name	Type				Notes
 	2317455096	No_Output	No Output			

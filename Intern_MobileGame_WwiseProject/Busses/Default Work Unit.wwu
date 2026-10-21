@@ -9,6 +9,10 @@
 							<ObjectRef Name="System" ID="{679D8E8B-1943-4C0D-864C-8AAF2E8731DD}" WorkUnitID="{BA7659D4-B9F0-4140-AA71-29FA341C071A}"/>
 						</Reference>
 					</ReferenceList>
+					<ChildrenList>
+						<Bus Name="MusicBus" ID="{37EA4D41-C542-42CC-8DC8-56AF70E96F21}"/>
+						<Bus Name="SEBus" ID="{4E078865-4713-457E-BA2A-CA39EA483B55}"/>
+					</ChildrenList>
 				</Bus>
 			</ChildrenList>
 		</WorkUnit>

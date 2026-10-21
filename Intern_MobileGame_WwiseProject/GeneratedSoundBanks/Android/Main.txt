@@ -1,0 +1,28 @@
+Event	ID	Name			Wwise Object Path	Notes
+	168694649	Play_SE_UI_App_Tap			\Default Work Unit\SE_Play\Play_SE_UI_App_Tap	
+	329688140	Play_SE_UI_heavy_OK			\Default Work Unit\SE_Play\Play_SE_UI_heavy_OK	
+	1151792820	Play_SE_Membership_Buy			\Default Work Unit\SE_Play\Play_SE_Membership_Buy	
+	1260200520	Play_SE_UI_Cancel			\Default Work Unit\SE_Play\Play_SE_UI_Cancel	
+	1346180692	Play_SE_Hingle_fade_Fail			\Default Work Unit\SE_Play\Play_SE_Hingle_fade_Fail	
+	1361527580	Play_SE_InGame_SuperChat			\Default Work Unit\SE_Play\Play_SE_InGame_SuperChat	
+	1437232595	Play_SE_UI_Comment_Sort_Fail			\Default Work Unit\SE_Play\Play_SE_UI_Comment_Sort_Fail	
+	2216475119	Play_SE_UI_light_OK			\Default Work Unit\SE_Play\Play_SE_UI_light_OK	
+	2664541043	Play_SE_UI_Shop_Buy			\Default Work Unit\SE_Play\Play_SE_UI_Shop_Buy	
+	3284458956	Play_SE_UI_Comment_Sort_Success			\Default Work Unit\SE_Play\Play_SE_UI_Comment_Sort_Success	
+	3341297941	Play_SE_UI_Game_Start			\Default Work Unit\SE_Play\Play_SE_UI_Game_Start	
+	4117880273	Play_SE_UI__BuyCancel			\Default Work Unit\SE_Play\Play_SE_UI__BuyCancel	
+
+In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
+	63329590	SE_UI_Game_Start	.cache\5B\{5B08F328-FB88-435B-4E05-9F9E7F95F7FB}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_UI_Game_Start		509280
+	107620327	SE_UI_Cancel	.cache\3A\{3AEC9DCE-6467-FD8F-8E05-1B4810D7F18B}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_UI_Cancel		240160
+	163447548	SE_UI_App_Tap	.cache\46\{46B89068-C83B-5145-7235-5A1366609BF6}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_UI_App_Tap		116064
+	302871966	SE_UI_Shop_Buy	.cache\2F\{2FAA8F2A-4DBB-F24F-C2EA-3CF6419BF58E}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_UI_Shop_Buy		240160
+	468537031	SE_UI_Comment_Sort_Success	.cache\A3\{A3C606B3-4CB5-1B93-8126-B7640DFE9FB0}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_UI_Comment_Sort_Success		247136
+	690886601	SE_UI_heavy_OK	.cache\BC\{BC770A05-0136-62C3-01E2-186D796D78DD}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_UI_heavy_OK		247136
+	697488503	SE_Membership_Buy	.cache\5C\{5C0A6268-8478-E056-2FD6-20B136944B90}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_Membership_Buy		247136
+	796830436	SE_Hingle_fade_Fail	.cache\0D\{0DF483AF-7A6E-6A0B-F345-B773E94525F1}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_Hingle_fade_Fail		509280
+	817816116	SE_UI_ BuyCancel	.cache\2C\{2CD84AFC-00C7-F51E-C31F-A641172A4002}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_UI_ BuyCancel		240160
+	932527543	SE_UI_Comment_Sort_Fail	.cache\47\{47B8A5E1-2985-8AB1-1BE3-414392517E17}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_UI_Comment_Sort_Fail		116064
+	961978955	SE_InGame_SuperChat	.cache\B9\{B9CAE4C6-0CC6-9641-CCA7-67FDB20A934F}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_InGame_SuperChat		247136
+	1064206892	SE_UI_light_OK	.cache\EE\{EECA996B-9264-FC50-E5AC-9C8CFC662912}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_UI_light_OK		144160
+
