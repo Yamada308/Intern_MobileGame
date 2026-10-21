@@ -65,6 +65,13 @@ public class SwipeableRow : MonoBehaviour, IBeginDragHandler, IDragHandler, IEnd
         rootCanvas = GetComponentInParent<Canvas>().rootCanvas;
     }
 
+    /// スワイプしたときの色を変える(テーマの見た目を反映するときに、ChatRow が呼ぶ)
+    public void SetTints(Color left, Color right)
+    {
+        leftTint = left;
+        rightTint = right;
+    }
+
     /// スワイプできる行にする。tag は判定に使う
     public void Setup(string tag)
     {

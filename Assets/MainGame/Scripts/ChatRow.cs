@@ -83,6 +83,13 @@ public class ChatRow : MonoBehaviour
             text.color = style.textColor;
         }
 
+        // スワイプしたときの色(ON のときだけ。OFF は Prefab の色のまま)
+        if (style.overrideSwipeColors)
+        {
+            SwipeableRow swipe = GetComponent<SwipeableRow>();
+            if (swipe != null) swipe.SetTints(style.swipeLeftColor, style.swipeRightColor);
+        }
+
         // 太字(ON のときだけ太くする。OFF は Prefab の字体のまま)
         FontStyles headerStyle = baseHeaderStyle;
         FontStyles textStyle = baseTextStyle;
