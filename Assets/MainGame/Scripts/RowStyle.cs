@@ -20,6 +20,11 @@ public class RowStyle
     public Color textColor = Color.white;                    // 本文の色
     public bool boldText;                                    // ON にすると、名前と本文を太字にする(OFF なら Prefab のまま)
 
+    [Header("スワイプしたときの色(行を左右に動かすと、背景がこの色に染まる)")]
+    public bool overrideSwipeColors;                         // ON のときだけ、下の色に変える(OFF なら Prefab の色のまま)
+    public Color swipeLeftColor = new Color(0.9f, 0.2f, 0.2f, 0.6f);    // 左(NG)に動かしたとき
+    public Color swipeRightColor = new Color(0.2f, 0.8f, 0.4f, 0.6f);   // 右(OK)に動かしたとき
+
     [Header("コメント1つぶんの高さ")]
     public float minHeight = 0f;                             // コメント1つの最低の高さ。0 なら Prefab のまま(広げたいときは Prefab の値より大きくする)
 
