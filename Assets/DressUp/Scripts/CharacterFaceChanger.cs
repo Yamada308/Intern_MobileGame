@@ -3,9 +3,6 @@ using UnityEngine.UI;
 using System.Linq;
 using System.Collections;
 using System.Collections.Generic;
-using UnityEditor.U2D.Aseprite;
-using UnityEngine.TextCore.Text;
-using Unity.VisualScripting;
 
 public class CharacterFaceChanger : MonoBehaviour
 {
