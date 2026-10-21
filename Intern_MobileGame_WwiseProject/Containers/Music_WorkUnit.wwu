@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{236AA59B-F561-429A-AB7E-B07E86B235CB}" SchemaVersion="133" RootDocumentID="{BF1E9337-7A1A-4C7B-8658-E0941BF7D2AB}" ParentDocumentID="{BF1E9337-7A1A-4C7B-8658-E0941BF7D2AB}">
+	<Containers>
+		<WorkUnit Name="Music_WorkUnit" ID="{236AA59B-F561-429A-AB7E-B07E86B235CB}" OwnerID="{BF1E9337-7A1A-4C7B-8658-E0941BF7D2AB}" PersistMode="Nested"/>
+	</Containers>
+</WwiseDocument>

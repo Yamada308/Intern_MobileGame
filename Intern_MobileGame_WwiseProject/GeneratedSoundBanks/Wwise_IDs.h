@@ -11,9 +11,17 @@
 
 namespace AK
 {
+    namespace BANKS
+    {
+        static const AkUniqueID INIT = 1355168291U;
+        static const AkUniqueID MAIN = 3161908922U;
+    } // namespace BANKS
+
     namespace BUSSES
     {
         static const AkUniqueID MAIN_AUDIO_BUS = 2246998526U;
+        static const AkUniqueID MUSIC_BUS = 2680856269U;
+        static const AkUniqueID SE_BUS = 3274462294U;
     } // namespace BUSSES
 
     namespace AUDIO_DEVICES

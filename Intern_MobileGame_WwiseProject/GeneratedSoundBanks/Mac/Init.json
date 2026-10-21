@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{701ECBBD-9C7B-4030-8CDB-749EE5D1C7B9}",
     "Language": "SFX",
-    "Hash": "{8CBC2CD0-42C0-9F20-AFE8-5201E29BE1BB}",
+    "Hash": "{C48801BD-1715-3C67-A1B4-9003BB852E17}",
     "ObjectPath": "Init",
     "ShortName": "Init",
     "Path": "Init.bnk",
@@ -40,10 +40,22 @@
       "Name": "Main Audio Bus",
       "ObjectPath": "\\Busses\\Default Work Unit\\Main Audio Bus",
       "GUID": "{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}"
+     },
+     {
+      "Id": "2680856269",
+      "Name": "Music_Bus",
+      "ObjectPath": "\\Busses\\Default Work Unit\\Main Audio Bus\\Music_Bus",
+      "GUID": "{1A2B65E9-1FAF-4090-AC49-B852A5A67271}"
+     },
+     {
+      "Id": "3274462294",
+      "Name": "SE_Bus",
+      "ObjectPath": "\\Busses\\Default Work Unit\\Main Audio Bus\\SE_Bus",
+      "GUID": "{C11EF226-DE26-4645-839C-B6AAC7747A63}"
      }
     ]
    }
   ],
-  "FileHash": "{2970C800-DA00-C6B3-E3C4-38F38AB3F5A2}"
+  "FileHash": "{3913D568-D37D-F029-3871-0C8E4AA08222}"
  }
 }

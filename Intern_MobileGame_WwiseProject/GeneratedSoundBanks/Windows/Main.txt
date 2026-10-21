@@ -1,0 +1,14 @@
+In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
+	95939637	SE_UI_heavy_OK	.cache\BC\{BC770A05-0136-62C3-01E2-186D796D78DD}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_UI_heavy_OK		247136
+	129021201	SE_UI_Cancel	.cache\3A\{3AEC9DCE-6467-FD8F-8E05-1B4810D7F18B}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_UI_Cancel		240160
+	226622669	SE_UI_App_Tap	.cache\46\{46B89068-C83B-5145-7235-5A1366609BF6}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_UI_App_Tap		116064
+	234751331	SE_UI_Shop_Buy	.cache\2F\{2FAA8F2A-4DBB-F24F-C2EA-3CF6419BF58E}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_UI_Shop_Buy		240160
+	257182196	SE_Hingle_fade_Fail	.cache\0D\{0DF483AF-7A6E-6A0B-F345-B773E94525F1}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_Hingle_fade_Fail		509280
+	343977037	SE_UI_light_OK	.cache\EE\{EECA996B-9264-FC50-E5AC-9C8CFC662912}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_UI_light_OK		144160
+	373811146	SE_UI_Comment_Sort_Success	.cache\A3\{A3C606B3-4CB5-1B93-8126-B7640DFE9FB0}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_UI_Comment_Sort_Success		247136
+	504822238	SE_UI_Comment_Sort_Fail	.cache\47\{47B8A5E1-2985-8AB1-1BE3-414392517E17}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_UI_Comment_Sort_Fail		116064
+	968452513	SE_InGame_SuperChat	.cache\B9\{B9CAE4C6-0CC6-9641-CCA7-67FDB20A934F}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_InGame_SuperChat		247136
+	972730046	SE_UI_ BuyCancel	.cache\2C\{2CD84AFC-00C7-F51E-C31F-A641172A4002}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_UI_ BuyCancel		240160
+	1032628934	SE_Membership_Buy	.cache\5C\{5C0A6268-8478-E056-2FD6-20B136944B90}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_Membership_Buy		247136
+	1063780524	SE_UI_Game_Start	.cache\5B\{5B08F328-FB88-435B-4E05-9F9E7F95F7FB}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_UI_Game_Start		509280
+

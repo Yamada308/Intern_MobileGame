@@ -1,0 +1,119 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Mac",
+  "BasePlatform": "Mac",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "3161908922",
+    "Type": "User",
+    "GUID": "{DB5967B5-BD9C-4DCD-985E-16E859B14114}",
+    "Language": "SFX",
+    "Hash": "{1A639AE9-043A-F0C6-332C-496955DECA83}",
+    "ObjectPath": "\\SoundBanks\\Default Work Unit\\Main",
+    "ShortName": "Main",
+    "Path": "Main.bnk",
+    "Media": [
+     {
+      "Id": "95939637",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SE_UI_heavy_OK.wav",
+      "CachePath": "BC/{BC770A05-0136-62C3-01E2-186D796D78DD}.wem"
+     },
+     {
+      "Id": "129021201",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SE_UI_Cancel.wav",
+      "CachePath": "3A/{3AEC9DCE-6467-FD8F-8E05-1B4810D7F18B}.wem"
+     },
+     {
+      "Id": "226622669",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SE_UI_App_Tap.wav",
+      "CachePath": "46/{46B89068-C83B-5145-7235-5A1366609BF6}.wem"
+     },
+     {
+      "Id": "234751331",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SE_UI_Shop_Buy.wav",
+      "CachePath": "2F/{2FAA8F2A-4DBB-F24F-C2EA-3CF6419BF58E}.wem"
+     },
+     {
+      "Id": "257182196",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SE_Hingle_fade_Fail.wav",
+      "CachePath": "0D/{0DF483AF-7A6E-6A0B-F345-B773E94525F1}.wem"
+     },
+     {
+      "Id": "343977037",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SE_UI_light_OK.wav",
+      "CachePath": "EE/{EECA996B-9264-FC50-E5AC-9C8CFC662912}.wem"
+     },
+     {
+      "Id": "373811146",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SE_UI_Comment_Sort_Success.wav",
+      "CachePath": "A3/{A3C606B3-4CB5-1B93-8126-B7640DFE9FB0}.wem"
+     },
+     {
+      "Id": "504822238",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SE_UI_Comment_Sort_Fail.wav",
+      "CachePath": "47/{47B8A5E1-2985-8AB1-1BE3-414392517E17}.wem"
+     },
+     {
+      "Id": "968452513",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SE_InGame_SuperChat.wav",
+      "CachePath": "B9/{B9CAE4C6-0CC6-9641-CCA7-67FDB20A934F}.wem"
+     },
+     {
+      "Id": "972730046",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SE_UI_ BuyCancel.wav",
+      "CachePath": "2C/{2CD84AFC-00C7-F51E-C31F-A641172A4002}.wem"
+     },
+     {
+      "Id": "1032628934",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SE_Membership_Buy.wav",
+      "CachePath": "5C/{5C0A6268-8478-E056-2FD6-20B136944B90}.wem"
+     },
+     {
+      "Id": "1063780524",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SE_UI_Game_Start.wav",
+      "CachePath": "5B/{5B08F328-FB88-435B-4E05-9F9E7F95F7FB}.wem"
+     }
+    ]
+   }
+  ],
+  "FileHash": "{5A23A31C-75AD-A23B-A84F-45B059FD001E}"
+ }
+}
