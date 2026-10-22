@@ -6051,6 +6051,7 @@ GameObject:
   - component: {fileID: 906416679}
   - component: {fileID: 906416678}
   - component: {fileID: 906416677}
+  - component: {fileID: 906416680}
   m_Layer: 5
   m_Name: Count-
   m_TagString: Untagged
@@ -6121,6 +6122,18 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
+      - m_Target: {fileID: 906416680}
+        m_TargetAssemblyTypeName: PlaySE, Assembly-CSharp
+        m_MethodName: Play
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
       - m_Target: {fileID: 1855327755}
         m_TargetAssemblyTypeName: BuyItemCount, Assembly-CSharp
         m_MethodName: MinusBuyItemCount
@@ -6171,6 +6184,22 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 906416675}
   m_CullTransparentMesh: 1
+--- !u!114 &906416680
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 906416675}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 47d8bac5eba417b448e9df0f839e1c5b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlaySE
+  clickSE:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 108dab8037287b449bce23475bb20356, type: 2}
 --- !u!1 &908679634
 GameObject:
   m_ObjectHideFlags: 0
@@ -6442,6 +6471,7 @@ GameObject:
   - component: {fileID: 964495605}
   - component: {fileID: 964495604}
   - component: {fileID: 964495603}
+  - component: {fileID: 964495606}
   m_Layer: 5
   m_Name: NotBuy
   m_TagString: Untagged
@@ -6512,6 +6542,18 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
+      - m_Target: {fileID: 964495606}
+        m_TargetAssemblyTypeName: PlaySE, Assembly-CSharp
+        m_MethodName: Play
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
       - m_Target: {fileID: 1417694552}
         m_TargetAssemblyTypeName: itemBuyButton, Assembly-CSharp
         m_MethodName: OnNotBuyButton
@@ -6562,6 +6604,22 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 964495601}
   m_CullTransparentMesh: 1
+--- !u!114 &964495606
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 964495601}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 47d8bac5eba417b448e9df0f839e1c5b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlaySE
+  clickSE:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 2f9aa3f4e643b9a4db31024ca20f625a, type: 2}
 --- !u!1 &979622215
 GameObject:
   m_ObjectHideFlags: 0
@@ -8314,6 +8372,7 @@ GameObject:
   - component: {fileID: 1164037270}
   - component: {fileID: 1164037269}
   - component: {fileID: 1164037268}
+  - component: {fileID: 1164037271}
   m_Layer: 5
   m_Name: Buy
   m_TagString: Untagged
@@ -8384,6 +8443,18 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
+      - m_Target: {fileID: 1164037271}
+        m_TargetAssemblyTypeName: PlaySE, Assembly-CSharp
+        m_MethodName: Play
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
       - m_Target: {fileID: 1417694552}
         m_TargetAssemblyTypeName: itemBuyButton, Assembly-CSharp
         m_MethodName: OnBuyButton
@@ -8434,6 +8505,22 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1164037266}
   m_CullTransparentMesh: 1
+--- !u!114 &1164037271
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1164037266}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 47d8bac5eba417b448e9df0f839e1c5b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlaySE
+  clickSE:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 98edef7c1f621e24a8c210180fab990d, type: 2}
 --- !u!1 &1176494536
 GameObject:
   m_ObjectHideFlags: 0
@@ -9966,6 +10053,7 @@ GameObject:
   - component: {fileID: 1471702468}
   - component: {fileID: 1471702467}
   - component: {fileID: 1471702466}
+  - component: {fileID: 1471702469}
   m_Layer: 5
   m_Name: Count+
   m_TagString: Untagged
@@ -10036,6 +10124,18 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
+      - m_Target: {fileID: 1471702469}
+        m_TargetAssemblyTypeName: PlaySE, Assembly-CSharp
+        m_MethodName: Play
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
       - m_Target: {fileID: 1855327755}
         m_TargetAssemblyTypeName: BuyItemCount, Assembly-CSharp
         m_MethodName: AddBuyItemCount
@@ -10086,6 +10186,22 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1471702464}
   m_CullTransparentMesh: 1
+--- !u!114 &1471702469
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1471702464}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 47d8bac5eba417b448e9df0f839e1c5b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlaySE
+  clickSE:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 108dab8037287b449bce23475bb20356, type: 2}
 --- !u!1 &1474889616
 GameObject:
   m_ObjectHideFlags: 0
