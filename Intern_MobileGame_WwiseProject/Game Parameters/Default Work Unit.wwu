@@ -1,6 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{3C7285DB-BA46-4949-B311-E268A82BF6E3}" SchemaVersion="133">
 	<GameParameters>
-		<WorkUnit Name="Default Work Unit" ID="{3C7285DB-BA46-4949-B311-E268A82BF6E3}" PersistMode="Standalone"/>
+		<WorkUnit Name="Default Work Unit" ID="{3C7285DB-BA46-4949-B311-E268A82BF6E3}" PersistMode="Standalone">
+			<ChildrenList>
+				<GameParameter Name="BGMVolume" ID="{53209968-17A1-44ED-BB9E-914940C73FE5}">
+					<PropertyList>
+						<Property Name="InitialValue" Type="Real64" Value="0"/>
+						<Property Name="Max" Type="Real64" Value="0"/>
+						<Property Name="Min" Type="Real64" Value="-80"/>
+					</PropertyList>
+				</GameParameter>
+				<GameParameter Name="SEVolume" ID="{E43D02E3-5838-410B-AA88-5A09E2934860}">
+					<PropertyList>
+						<Property Name="InitialValue" Type="Real64" Value="0"/>
+						<Property Name="Max" Type="Real64" Value="0"/>
+						<Property Name="Min" Type="Real64" Value="-80"/>
+					</PropertyList>
+				</GameParameter>
+			</ChildrenList>
+		</WorkUnit>
 	</GameParameters>
 </WwiseDocument>

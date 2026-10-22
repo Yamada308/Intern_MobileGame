@@ -116,10 +116,10 @@ TextureImporter:
       name: UI_home_Icon_Shop_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 169
-        height: 169
+        x: 1
+        y: 5
+        width: 176
+        height: 191
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}

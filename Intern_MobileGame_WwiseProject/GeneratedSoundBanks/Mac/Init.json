@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{701ECBBD-9C7B-4030-8CDB-749EE5D1C7B9}",
     "Language": "SFX",
-    "Hash": "{C48801BD-1715-3C67-A1B4-9003BB852E17}",
+    "Hash": "{B7B51D0D-79C0-AF94-EB68-FDBF2A81AC12}",
     "ObjectPath": "Init",
     "ShortName": "Init",
     "Path": "Init.bnk",
@@ -53,9 +53,23 @@
       "ObjectPath": "\\Busses\\Default Work Unit\\Main Audio Bus\\SE_Bus",
       "GUID": "{C11EF226-DE26-4645-839C-B6AAC7747A63}"
      }
+    ],
+    "GameParameters": [
+     {
+      "Id": "3043206523",
+      "Name": "BGMVolume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\BGMVolume",
+      "GUID": "{53209968-17A1-44ED-BB9E-914940C73FE5}"
+     },
+     {
+      "Id": "3362400191",
+      "Name": "SEVolume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\SEVolume",
+      "GUID": "{E43D02E3-5838-410B-AA88-5A09E2934860}"
+     }
     ]
    }
   ],
-  "FileHash": "{3913D568-D37D-F029-3871-0C8E4AA08222}"
+  "FileHash": "{52902155-23A9-0DDB-504B-E763C540FB6F}"
  }
 }

@@ -10,8 +10,80 @@
 						</Reference>
 					</ReferenceList>
 					<ChildrenList>
-						<Bus Name="SE_Bus" ID="{C11EF226-DE26-4645-839C-B6AAC7747A63}"/>
-						<Bus Name="Music_Bus" ID="{1A2B65E9-1FAF-4090-AC49-B852A5A67271}"/>
+						<Bus Name="SE_Bus" ID="{C11EF226-DE26-4645-839C-B6AAC7747A63}">
+							<ObjectLists>
+								<ObjectList Name="RTPC">
+									<RTPC Name="" ID="{45963C6C-5143-4534-A841-6CAD3D690BCE}" ShortID="1053668554">
+										<PropertyList>
+											<Property Name="PropertyName" Type="string" Value="BusVolume"/>
+										</PropertyList>
+										<ReferenceList>
+											<Reference Name="ControlInput">
+												<ObjectRef Name="SEVolume" ID="{E43D02E3-5838-410B-AA88-5A09E2934860}" WorkUnitID="{3C7285DB-BA46-4949-B311-E268A82BF6E3}"/>
+											</Reference>
+											<Reference Name="Curve">
+												<Custom>
+													<Curve Name="" ID="{27BA3E9E-D632-4974-8737-33BB1DB3B049}">
+														<PropertyList>
+															<Property Name="Flags" Type="int32" Value="3"/>
+														</PropertyList>
+														<PointList>
+															<Point>
+																<XPos>-80</XPos>
+																<YPos>-200</YPos>
+																<Flags>5</Flags>
+															</Point>
+															<Point>
+																<XPos>0</XPos>
+																<YPos>0</YPos>
+																<Flags>37</Flags>
+															</Point>
+														</PointList>
+													</Curve>
+												</Custom>
+											</Reference>
+										</ReferenceList>
+									</RTPC>
+								</ObjectList>
+							</ObjectLists>
+						</Bus>
+						<Bus Name="Music_Bus" ID="{1A2B65E9-1FAF-4090-AC49-B852A5A67271}">
+							<ObjectLists>
+								<ObjectList Name="RTPC">
+									<RTPC Name="" ID="{523BAD7D-8252-4CFB-8AE3-9EFB11FADACF}" ShortID="457205770">
+										<PropertyList>
+											<Property Name="PropertyName" Type="string" Value="BusVolume"/>
+										</PropertyList>
+										<ReferenceList>
+											<Reference Name="ControlInput">
+												<ObjectRef Name="BGMVolume" ID="{53209968-17A1-44ED-BB9E-914940C73FE5}" WorkUnitID="{3C7285DB-BA46-4949-B311-E268A82BF6E3}"/>
+											</Reference>
+											<Reference Name="Curve">
+												<Custom>
+													<Curve Name="" ID="{FA55088F-318D-490B-8228-653DB82DD5A6}">
+														<PropertyList>
+															<Property Name="Flags" Type="int32" Value="3"/>
+														</PropertyList>
+														<PointList>
+															<Point>
+																<XPos>-80</XPos>
+																<YPos>-200</YPos>
+																<Flags>5</Flags>
+															</Point>
+															<Point>
+																<XPos>0</XPos>
+																<YPos>0</YPos>
+																<Flags>37</Flags>
+															</Point>
+														</PointList>
+													</Curve>
+												</Custom>
+											</Reference>
+										</ReferenceList>
+									</RTPC>
+								</ObjectList>
+							</ObjectLists>
+						</Bus>
 					</ChildrenList>
 				</Bus>
 			</ChildrenList>

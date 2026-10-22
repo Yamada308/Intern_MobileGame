@@ -27,6 +27,12 @@ namespace AK
         static const AkUniqueID PLAY_SE_UI_SHOP_BUY = 2664541043U;
     } // namespace EVENTS
 
+    namespace GAME_PARAMETERS
+    {
+        static const AkUniqueID BGMVOLUME = 3043206523U;
+        static const AkUniqueID SEVOLUME = 3362400191U;
+    } // namespace GAME_PARAMETERS
+
     namespace BANKS
     {
         static const AkUniqueID INIT = 1355168291U;
