@@ -22,7 +22,7 @@ MonoBehaviour:
     headerColor: {r: 0, g: 0, b: 0, a: 1}
     textColor: {r: 0, g: 0, b: 0, a: 1}
     boldText: 1
-    overrideSwipeColors: 0
+    overrideSwipeColors: 1
     swipeLeftColor: {r: 0.20000002, g: 0.8000001, b: 0.40000004, a: 0.6}
     swipeRightColor: {r: 0.90196085, g: 0.20000002, b: 0.20000002, a: 0.6}
     minHeight: 190
@@ -39,7 +39,7 @@ MonoBehaviour:
     headerColor: {r: 1, g: 1, b: 1, a: 1}
     textColor: {r: 1, g: 1, b: 1, a: 1}
     boldText: 1
-    overrideSwipeColors: 0
+    overrideSwipeColors: 1
     swipeLeftColor: {r: 0.20000002, g: 0.8000001, b: 0.40000004, a: 0.6}
     swipeRightColor: {r: 0.90196085, g: 0.20000002, b: 0.20000002, a: 0.6}
     minHeight: 190
@@ -56,7 +56,7 @@ MonoBehaviour:
     headerColor: {r: 0, g: 0, b: 0, a: 1}
     textColor: {r: 0, g: 0, b: 0, a: 1}
     boldText: 1
-    overrideSwipeColors: 0
+    overrideSwipeColors: 1
     swipeLeftColor: {r: 0.20000002, g: 0.8000001, b: 0.40000004, a: 0.6}
     swipeRightColor: {r: 0.90196085, g: 0.20000002, b: 0.20000002, a: 0.6}
     minHeight: 210
