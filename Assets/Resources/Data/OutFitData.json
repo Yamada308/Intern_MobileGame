@@ -6,16 +6,16 @@
             "name": "コーデ1",
             "items": [
                 {
-                    "category": "Pants",
-                    "itemID": 3
+                    "category": "Headpiece",
+                    "itemID": 4
                 },
                 {
                     "category": "Clothes",
-                    "itemID": 5
+                    "itemID": 2
                 },
                 {
-                    "category": "ScreenCustomization",
-                    "itemID": 30
+                    "category": "Pants",
+                    "itemID": 3
                 }
             ]
         }
