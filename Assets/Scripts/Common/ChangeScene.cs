@@ -8,11 +8,6 @@ public class ChangeScene : MonoBehaviour
 
     private void Awake()
     {
-        if (Instance != null)
-        {
-            Destroy(gameObject);
-            return;
-        }
 
         //シングルトンインスタンスを設定
         Instance = this;
