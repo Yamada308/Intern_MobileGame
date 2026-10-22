@@ -46,6 +46,13 @@ public class DressUpController : MonoBehaviour
     List<ItemData> owned;
     readonly EquipState state = new();
 
+    //タップして脱げるカテゴリ
+    static readonly ItemCategory[] RemovableCategory =
+    {
+        ItemCategory.Headpiece,
+    };
+
+
     bool IsEquipped(ItemData item)
     {
         var worn = state.Get(item.category);
@@ -141,7 +148,18 @@ public class DressUpController : MonoBehaviour
         {
             // 着ている服を、頭・服・ズボンの固定位置で出す(着ていない場所は空欄)
             var slots = CharacterCategories.Select(cat => state.Get(cat)).ToList();
-            equippedList.Show(slots, item => state.Unequip(item.category),equippedFrames);
+
+
+
+            equippedList.Show(slots, item =>
+            {
+                //脱げるのはアくセのみ
+                if (RemovableCategory.Contains(item.category))
+                {
+                    state.Unequip(item.category);
+                }
+            }, equippedFrames);
+
         }
     }
 

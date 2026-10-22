@@ -43,6 +43,14 @@
         {
             "itemID": 13,
             "count": 1
+        },
+        {
+            "itemID": 31,
+            "count": 1
+        },
+        {
+            "itemID": 30,
+            "count": 1
         }
     ]
 }
