@@ -1,0 +1,101 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aa541c8723fb3f24884f8dae1838446b, type: 3}
+  m_Name: DefaultStyle
+  m_EditorClassIdentifier: Assembly-CSharp::ChatTheme
+  themeId: default
+  displayName: "\u6A19\u6E96"
+  normal:
+    backgroundSprite: {fileID: -8148052705911320605, guid: 00b20d6f5045c2547957f13c0a511d15, type: 3}
+    overrideBackgroundColor: 1
+    backgroundColor: {r: 1, g: 1, b: 1, a: 1}
+    overrideTextColors: 1
+    headerColor: {r: 1, g: 1, b: 1, a: 1}
+    textColor: {r: 1, g: 1, b: 1, a: 1}
+    boldText: 1
+    overrideSwipeColors: 1
+    swipeLeftColor: {r: 0.9, g: 0.2, b: 0.2, a: 0.6}
+    swipeRightColor: {r: 0.2, g: 0.8, b: 0.4, a: 0.6}
+    minHeight: 190
+    showAvatar: 0
+    keepAvatarSpace: 1
+    avatarSprite: {fileID: 0}
+    frameSprites: []
+    frameColor: {r: 1, g: 1, b: 1, a: 1}
+  superChat:
+    backgroundSprite: {fileID: -6767228328221430477, guid: 023174685b526e646bc31a5c9a5bf877, type: 3}
+    overrideBackgroundColor: 1
+    backgroundColor: {r: 1, g: 1, b: 1, a: 1}
+    overrideTextColors: 1
+    headerColor: {r: 1, g: 1, b: 1, a: 1}
+    textColor: {r: 1, g: 1, b: 1, a: 1}
+    boldText: 1
+    overrideSwipeColors: 0
+    swipeLeftColor: {r: 0.9, g: 0.2, b: 0.2, a: 0.6}
+    swipeRightColor: {r: 0.2, g: 0.8, b: 0.4, a: 0.6}
+    minHeight: 190
+    showAvatar: 0
+    keepAvatarSpace: 1
+    avatarSprite: {fileID: 0}
+    frameSprites: []
+    frameColor: {r: 1, g: 1, b: 1, a: 1}
+  troll:
+    backgroundSprite: {fileID: 8309564426230347130, guid: 1dfd280729cf4ad4ab7ecd1deb8b52d1, type: 3}
+    overrideBackgroundColor: 1
+    backgroundColor: {r: 1, g: 1, b: 1, a: 1}
+    overrideTextColors: 1
+    headerColor: {r: 1, g: 1, b: 1, a: 1}
+    textColor: {r: 1, g: 1, b: 1, a: 1}
+    boldText: 1
+    overrideSwipeColors: 1
+    swipeLeftColor: {r: 0.9, g: 0.2, b: 0.2, a: 0.6}
+    swipeRightColor: {r: 0.2, g: 0.8, b: 0.4, a: 0.6}
+    minHeight: 210
+    showAvatar: 0
+    keepAvatarSpace: 1
+    avatarSprite: {fileID: 0}
+    frameSprites: []
+    frameColor: {r: 1, g: 1, b: 1, a: 1}
+  slots:
+  - slot: 0
+    sprite: {fileID: -8574136616130361364, guid: 02130710b7788c047a9956f9733d6e75, type: 3}
+    overrideColor: 0
+    color: {r: 0, g: 0, b: 0, a: 0}
+  - slot: 1
+    sprite: {fileID: -758055057293348450, guid: 7afafc2d0b44f544587967ef5a8bcf47, type: 3}
+    overrideColor: 0
+    color: {r: 0, g: 0, b: 0, a: 0}
+  - slot: 4
+    sprite: {fileID: 4847286273761877, guid: 2e3ddc87b7dd5ed40947eb749b7ae3d8, type: 3}
+    overrideColor: 0
+    color: {r: 0, g: 0, b: 0, a: 0}
+  - slot: 3
+    sprite: {fileID: 1534724860929903190, guid: 9eb838e09a223aa409c53b9768010f6a, type: 3}
+    overrideColor: 0
+    color: {r: 0, g: 0, b: 0, a: 0}
+  scoreDigits: {fileID: 11400000, guid: 9f281b2eb3fe2444d83437acd9a1c78e, type: 2}
+  comboDigits: {fileID: 11400000, guid: 7097edc518eab574780cf4735778672a, type: 2}
+  multiplierSprites:
+  - multiplier: 1
+    sprite: {fileID: 21300000, guid: 9be6532188ea6dc418fe8e2f980c9f87, type: 3}
+  - multiplier: 1.5
+    sprite: {fileID: 21300000, guid: c1fbfb55c6ab87d4eb184d1808f0381c, type: 3}
+  - multiplier: 2
+    sprite: {fileID: 21300000, guid: 03a9d4660a228b84faa533673ae9df61, type: 3}
+  - multiplier: 2.5
+    sprite: {fileID: 21300000, guid: 49d2563240329584d9412011943ad170, type: 3}
+  - multiplier: 3
+    sprite: {fileID: 21300000, guid: 1edc5fa869bc92749bd3100faec1031f, type: 3}
+  - multiplier: 3
+    sprite: {fileID: 21300000, guid: 2ce5ada57004f7146a90f6e95b629ca4, type: 3}
+  - multiplier: 4.5
+    sprite: {fileID: 21300000, guid: 23520d8326092b14aab4d487e7a808e8, type: 3}
