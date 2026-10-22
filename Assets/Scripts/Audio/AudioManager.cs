@@ -21,14 +21,13 @@ public class AudioManager : MonoBehaviour
     private const string SeKey  = "SEVolume";
 
     //現在の音量
-
+    public float BGMVolume { get; private set; } = 1f;
+    public float SEVolume { get; private set; } = 1f;
 
     void Awake()
     {
-
          Debug.Log("AudioManager Awake 実行");   
                           
-
         //重複防止
         if (Instance != null)
         {
@@ -36,11 +35,26 @@ public class AudioManager : MonoBehaviour
             return;
         }
 
-        
         Instance = this;
 
         //シーンをまたいで残す(途切れ防止)
         DontDestroyOnLoad(gameObject);
+
+        //保存されている音量を読み込む
+        BGMVolume = PlayerPrefs.GetFloat(BgmKey, 1f);
+        SEVolume = PlayerPrefs.GetFloat(SeKey, 1f);
+    }
+
+    void Start()
+    {
+        if(Instance != this)
+        {
+            return;
+        }
+
+        //起動時に保存してあった音量をWwiseに反映
+        ApplyBGM();
+        ApplySE();
     }
 
     //BGMの再生
@@ -91,6 +105,46 @@ public class AudioManager : MonoBehaviour
         }
 
         se.Post(source != null ? source : gameObject);
+    }
+
+    public void SetBGMVolume(float linear)
+    {
+        BGMVolume = linear;
+        PlayerPrefs.SetFloat(BgmKey, linear);
+        ApplyBGM();
+    }
+
+    //SE音量変更
+    public void SetSEVolume(float linear)
+    {
+        SEVolume = linear;
+        PlayerPrefs.SetFloat(SeKey, linear);
+        ApplySE();
+    }
+
+    //現在のBGM音量をWwiseに送る
+    private void ApplyBGM()
+    {
+        //RTPCが未設定なら無効
+        if(bgmVolumeRtpc != null && bgmVolumeRtpc.IsValid())
+        {
+            //全体に反映
+            bgmVolumeRtpc.SetGlobalValue(ToDb(BGMVolume));
+        }
+    }
+
+    private void ApplySE()
+    {
+        if(seVolumeRtpc != null && seVolumeRtpc.IsValid())
+        {
+            seVolumeRtpc.SetGlobalValue(ToDb(SEVolume));
+        }
+    }
+
+    //インスペクターで設定するスライドの値をｄＢに変換 
+    private static float ToDb(float linear)
+    {
+        return Mathf.Log10(Mathf.Clamp(linear, 0.0001f, 1f)) * 20f;
     }
 
 }
