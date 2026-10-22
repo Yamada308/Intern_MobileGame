@@ -8,6 +8,7 @@ public class PlayerSaveData
     public int version = 1;
     public int money = 0;
     public MembershipRankType membershipRank = MembershipRankType.NotRank;
+    public string lastRank = "";   // rank of the last play ("S" / "A" / "B"). written by RankRecorder in the result scene
 }
 
 
