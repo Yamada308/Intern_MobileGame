@@ -1649,10 +1649,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76327699ab1ff6a4fb182e5b930a57ce, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ChatThemeProvider
-  currentTheme: {fileID: 11400000, guid: 7fe706498f650b54aa0936ed38461c6f, type: 2}
+  currentTheme: {fileID: 11400000, guid: 341d1be3d19ff964cac3586f8def68b6, type: 2}
   catalog:
+  - {fileID: 11400000, guid: 341d1be3d19ff964cac3586f8def68b6, type: 2}
   - {fileID: 11400000, guid: d6beef7238c7fb441a3db347b7b48fa2, type: 2}
   - {fileID: 11400000, guid: 7fe706498f650b54aa0936ed38461c6f, type: 2}
+  - {fileID: 11400000, guid: 8d69c3de3644b334faf17943b31b62cd, type: 2}
+  - {fileID: 11400000, guid: 0248df34703a0d44c89dfd8becb3b94f, type: 2}
 --- !u!224 &433721697
 RectTransform:
   m_ObjectHideFlags: 0

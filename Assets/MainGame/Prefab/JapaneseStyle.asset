@@ -12,8 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: aa541c8723fb3f24884f8dae1838446b, type: 3}
   m_Name: JapaneseStyle
   m_EditorClassIdentifier: Assembly-CSharp::ChatTheme
-  themeId: default
-  displayName: "\u6A19\u6E96"
+  themeId: Japan
+  displayName: "\u65E5\u672C\u30C1"
   normal:
     backgroundSprite: {fileID: -8598730567918554381, guid: 1857a71eb7c5ea44b864ad44042753e0, type: 3}
     overrideBackgroundColor: 1
@@ -21,6 +21,10 @@ MonoBehaviour:
     overrideTextColors: 1
     headerColor: {r: 1, g: 1, b: 1, a: 1}
     textColor: {r: 1, g: 1, b: 1, a: 1}
+    boldText: 0
+    overrideSwipeColors: 0
+    swipeLeftColor: {r: 0.9, g: 0.2, b: 0.2, a: 0.6}
+    swipeRightColor: {r: 0.2, g: 0.8, b: 0.4, a: 0.6}
     minHeight: 180
     showAvatar: 0
     keepAvatarSpace: 1
@@ -34,6 +38,10 @@ MonoBehaviour:
     overrideTextColors: 0
     headerColor: {r: 1, g: 1, b: 1, a: 1}
     textColor: {r: 1, g: 1, b: 1, a: 1}
+    boldText: 0
+    overrideSwipeColors: 0
+    swipeLeftColor: {r: 0.9, g: 0.2, b: 0.2, a: 0.6}
+    swipeRightColor: {r: 0.2, g: 0.8, b: 0.4, a: 0.6}
     minHeight: 180
     showAvatar: 0
     keepAvatarSpace: 1
@@ -47,6 +55,10 @@ MonoBehaviour:
     overrideTextColors: 0
     headerColor: {r: 1, g: 1, b: 1, a: 1}
     textColor: {r: 1, g: 1, b: 1, a: 1}
+    boldText: 0
+    overrideSwipeColors: 0
+    swipeLeftColor: {r: 0.9, g: 0.2, b: 0.2, a: 0.6}
+    swipeRightColor: {r: 0.2, g: 0.8, b: 0.4, a: 0.6}
     minHeight: 200
     showAvatar: 0
     keepAvatarSpace: 1

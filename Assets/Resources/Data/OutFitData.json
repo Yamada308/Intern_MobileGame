@@ -7,11 +7,11 @@
             "items": [
                 {
                     "category": "Headpiece",
-                    "itemID": 1
+                    "itemID": 4
                 },
                 {
                     "category": "Clothes",
-                    "itemID": 5
+                    "itemID": 2
                 },
                 {
                     "category": "Pants",
