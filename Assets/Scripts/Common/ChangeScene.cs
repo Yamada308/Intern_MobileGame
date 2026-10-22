@@ -4,6 +4,20 @@ using UnityEngine.SceneManagement;
 
 public class ChangeScene : MonoBehaviour
 {
+    public static ChangeScene Instance { get; private set; }
+
+    private void Awake()
+    {
+        if (Instance != null)
+        {
+            Destroy(gameObject);
+            return;
+        }
+
+        //シングルトンインスタンスを設定
+        Instance = this;
+    }
+
     // シーンの遷移
     public void SceneChange(string sceneName)
     {
@@ -29,7 +43,7 @@ public class ChangeScene : MonoBehaviour
         // フェードが終わるまで待つ
         yield return new WaitForSecondsRealtime(Fade.Instance.FadeTime);
 
-        // LoadingSceneへ移動する（ここでLoading.csが動き出す）
+        // LoadingSceneへ移動する
         PlayerPrefs.SetString("NextScene", sceneName);
 
         // 一度LoadingSceneに移動する
