@@ -12,6 +12,17 @@ public class AudioManager : MonoBehaviour
     //åªç›BGMÇ™Ç≥Ç¢ÇπÇ¢Ç≥ÇÍÇƒÇ¢ÇÈÇ©
     private bool isPlayingBgm;
 
+    [Header("âπó (Wwise RTPC)")]
+    [SerializeField] private AK.Wwise.RTPC bgmVolumeRtpc;
+    [SerializeField] private AK.Wwise.RTPC seVolumeRtpc;
+
+    //BGM,SEÇ≈ï ÅXÇÃñºëOÇ≈ï€ë∂
+    private const string BgmKey = "BGMVolume";
+    private const string SeKey  = "SEVolume";
+
+    //åªç›ÇÃâπó 
+
+
     void Awake()
     {
 
