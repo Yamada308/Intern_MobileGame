@@ -45,10 +45,10 @@ public class ChangePage : MonoBehaviour
 
             textController.SetIsMoveText(false);
         }
-        // ページが6ページ以上ならホームに戻る
-        else if (currentPage >= 5)
+        // ページが6ページなら別の処理
+        else if (currentPage == 5)
         {
-            ChangeScene.Instance.SceneChange("TitleScene");
+
         }
         else
         {

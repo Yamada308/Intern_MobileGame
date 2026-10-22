@@ -9,7 +9,7 @@ public class Loading : MonoBehaviour
     [Header("UI参照")]
     [SerializeField][Header("TIPSを表示するテキスト")] private TextMeshProUGUI tipsText;
     [SerializeField][Header("now loading..... を表示するテキスト")] private TextMeshProUGUI loadingText;
-    [SerializeField][Header("時計回りに回転させるアイコン")] private RectTransform loadingIcon;
+    [SerializeField][Header("時計回りに回転させるアイコン（RectTransform）")] private RectTransform loadingIcon;
 
     [Header("アニメーション設定")]
     [SerializeField][Header("ドットが1つ増える間隔（秒）")] private float dotInterval = 0.5f;
@@ -19,12 +19,12 @@ public class Loading : MonoBehaviour
 
     private List<string> tipsList = new List<string>()
     {
-        "配信者の名前は梅宮めいというぞ",
-        "梅宮めいは実はコミュ障なんだって…",
-        "梅宮めいは幼く落ち着かない性格らしい…",
-        "高いメンシプに入るほど多くの配信を見られる！",
-        "ショップでは、配信者に着せ替えさせるアイテムを購入できる！",
-        "ホームから購入したアイテムが見えるらしい！"
+        "・配信者の名前は梅宮めいというぞ",
+        "・梅宮めいは実はコミュ障なんだって…",
+        "・梅宮めいは幼く落ち着かない性格らしい…",
+        "・高いメンシプに入るほど多くの配信を見られる！",
+        "・ショップでは、配信者に着せ替えさせるアイテムを購入できる！",
+        "・ホームから購入したアイテムが見えるらしい！"
     };
 
     void Start()
@@ -38,16 +38,6 @@ public class Loading : MonoBehaviour
         // TIPSとアニメーション開始
         ShowRandomTips();
         StartCoroutine(LoadingAnimationRoutine());
-
-        // すぐにロードを始めるのではなく、ローディング画面の描画が安定するまで1フレーム待ってから裏ロードを開始する
-        StartCoroutine(DelayedLoadStart());
-    }
-
-    private IEnumerator DelayedLoadStart()
-    {
-        // 画面が確実に描画されるまで1～2フレーム待機する
-        yield return null;
-        yield return null;
 
         // ChangeSceneから渡された「次にいくべきシーン名」をゲットして裏ロード＆待機を同時に開始
         string nextScene = PlayerPrefs.GetString("NextScene", "HomeScene");
