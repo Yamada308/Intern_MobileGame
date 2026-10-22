@@ -6,12 +6,8 @@
             "name": "コーデ1",
             "items": [
                 {
-                    "category": "ScreenCustomization",
-                    "itemID": 16
-                },
-                {
                     "category": "Headpiece",
-                    "itemID": 4
+                    "itemID": 1
                 },
                 {
                     "category": "Clothes",
@@ -19,7 +15,7 @@
                 },
                 {
                     "category": "Pants",
-                    "itemID": 6
+                    "itemID": 3
                 }
             ]
         }
