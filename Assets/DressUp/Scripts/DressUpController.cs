@@ -46,6 +46,12 @@ public class DressUpController : MonoBehaviour
     List<ItemData> owned;
     readonly EquipState state = new();
 
+    bool IsEquipped(ItemData item)
+    {
+        var worn = state.Get(item.category);
+        return worn != null && worn.id == item.id;
+    }
+
     void Start()
     {
         //データの窓口
@@ -123,11 +129,7 @@ public class DressUpController : MonoBehaviour
 
         // 下のリストは両着せ替えでも、キャラの衣装を出す(配信画面モードでは暗い画像で使えない)
         var characterOwned = owned.Where(x => CharacterCategories.Contains(x.category)).ToList();
-        ownedList.Show(characterOwned, item =>
-        {
-            Debug.Log($"配信パターンをクリック:id={item.id}");
-            state.Equip(item); 
-        });
+        ownedList.Show(characterOwned, item => state.Equip(item), isDimmed: IsEquipped);
 
         if (isStreamMode)
         {

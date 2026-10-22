@@ -62,7 +62,6 @@ public class CharacterView : MonoBehaviour
     //ˆß‘•‚²‚Æ‚Ì‡‚í‚¹ˆÊ’u‚ğ”½‰f‚·‚é
     void Place(Image img,ItemData item)
     {
-        // ˆß‘•‚²‚Æ‚Ì‡‚í‚¹ˆÊ’u‚ğ”½‰f‚·‚é
         var fit = ClothFitStore.Get(item.id);
         var rt = img.rectTransform;
 

@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using System.Security.Principal;
 using UnityEngine;
 
 public class ClothListView : MonoBehaviour
@@ -11,7 +12,7 @@ public class ClothListView : MonoBehaviour
     readonly List<ClothItemButton> pool = new();
 
     //一覧を表示
-    public void Show(IEnumerable<ItemData> items,Action<ItemData> onClick, Sprite[]frames = null)
+    public void Show(IEnumerable<ItemData> items,Action<ItemData> onClick, Sprite[]frames = null,Func<ItemData,bool>isDimmed = null)
     {
         int i = 0;  //今何番目のマスを処理しているか
 
@@ -35,12 +36,16 @@ public class ClothListView : MonoBehaviour
             {
                 // 着ていない場所は空欄にする
                 pool[i].SetEmpty();
+                pool[i].SetDim(false);
             }
             else
             {
                 // ラムダ式の中で使うために変数にコピーしておく
                 var captured = item;
                 pool[i].SetUp(captured, () => onClick(captured));
+
+                //暗く
+                pool[i].SetDim(isDimmed != null && isDimmed(captured));
             }
             i++;
         }

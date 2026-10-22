@@ -9,6 +9,7 @@ public class ClothItemButton : MonoBehaviour
     [SerializeField] TMP_Text nameText;
     [SerializeField] Button button;
     [SerializeField] Image frame;
+    [SerializeField] GameObject dim;
 
     CanvasGroup group;
     Sprite defaultFrame;
@@ -77,4 +78,11 @@ public class ClothItemButton : MonoBehaviour
         frame.sprite = sprite != null ? sprite : defaultFrame;
     }
 
+    public void SetDim(bool on)
+    {
+        if(dim != null)
+        {
+            dim.SetActive(on);
+        }
+    }
 }
