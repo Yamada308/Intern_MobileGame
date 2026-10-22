@@ -29,10 +29,12 @@ public class ChangeScene : MonoBehaviour
         // フェードが終わるまで待つ
         yield return new WaitForSecondsRealtime(Fade.Instance.FadeTime);
 
-        // 画面が隠れたあとにシーンを切り替える
-        SceneManager.LoadScene(sceneName);
+        // LoadingSceneへ移動する（ここでLoading.csが動き出す）
+        PlayerPrefs.SetString("NextScene", sceneName);
 
-        // シーンが切り替わったあとにフェードイン（画面を明るくする）を呼ぶ
-        Fade.Instance.FadeIn();
+        // 一度LoadingSceneに移動する
+        SceneManager.LoadScene("LoadingScene");
     }
+
+    
 }
