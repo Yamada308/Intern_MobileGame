@@ -188,6 +188,7 @@ GameObject:
   - component: {fileID: 80238135}
   - component: {fileID: 80238134}
   - component: {fileID: 80238137}
+  - component: {fileID: 80238138}
   m_Layer: 5
   m_Name: ScreenCustomization
   m_TagString: Untagged
@@ -258,6 +259,18 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
+      - m_Target: {fileID: 80238138}
+        m_TargetAssemblyTypeName: PlaySE, Assembly-CSharp
+        m_MethodName: Play
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
       - m_Target: {fileID: 80238137}
         m_TargetAssemblyTypeName: TabButtonEvent, Assembly-CSharp
         m_MethodName: UpdateButtonEvent
@@ -330,6 +343,22 @@ MonoBehaviour:
   selectSprite: {fileID: 506860311946415346, guid: 50618b834c8b085488c9ec8aaeb43dc0, type: 3}
   notSelectSprite: {fileID: 6758676315778136113, guid: 408a764cd2605464bab79ea2679766f0, type: 3}
   membershipTab: {fileID: 460889627}
+--- !u!114 &80238138
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 80238132}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 47d8bac5eba417b448e9df0f839e1c5b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlaySE
+  clickSE:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 90faaad3141d3d84e8e0e35ae00d6bd0, type: 2}
 --- !u!1 &112336243
 GameObject:
   m_ObjectHideFlags: 0
@@ -514,7 +543,7 @@ MonoBehaviour:
   clickSE:
     idInternal: 0
     valueGuidInternal: 
-    WwiseObjectReference: {fileID: 11400000, guid: 108dab8037287b449bce23475bb20356, type: 2}
+    WwiseObjectReference: {fileID: 11400000, guid: 85c56479d682ace44b38159e26348deb, type: 2}
 --- !u!1 &123475194
 GameObject:
   m_ObjectHideFlags: 0
@@ -922,7 +951,7 @@ MonoBehaviour:
   clickSE:
     idInternal: 0
     valueGuidInternal: 
-    WwiseObjectReference: {fileID: 11400000, guid: 108dab8037287b449bce23475bb20356, type: 2}
+    WwiseObjectReference: {fileID: 11400000, guid: 85c56479d682ace44b38159e26348deb, type: 2}
 --- !u!1 &174995850
 GameObject:
   m_ObjectHideFlags: 0
@@ -1318,6 +1347,7 @@ GameObject:
   - component: {fileID: 218506999}
   - component: {fileID: 218506998}
   - component: {fileID: 218507001}
+  - component: {fileID: 218507002}
   m_Layer: 5
   m_Name: Dress
   m_TagString: Untagged
@@ -1388,6 +1418,18 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
+      - m_Target: {fileID: 218507002}
+        m_TargetAssemblyTypeName: PlaySE, Assembly-CSharp
+        m_MethodName: Play
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
       - m_Target: {fileID: 218507001}
         m_TargetAssemblyTypeName: TabButtonEvent, Assembly-CSharp
         m_MethodName: UpdateButtonEvent
@@ -1460,6 +1502,22 @@ MonoBehaviour:
   selectSprite: {fileID: 4849310745597707019, guid: 0a7ea040a3ebbc041934468d29fed02d, type: 3}
   notSelectSprite: {fileID: -8240375348532236370, guid: a9939ef566131664393fdd7016ff79cd, type: 3}
   membershipTab: {fileID: 460889627}
+--- !u!114 &218507002
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 218506996}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 47d8bac5eba417b448e9df0f839e1c5b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlaySE
+  clickSE:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 90faaad3141d3d84e8e0e35ae00d6bd0, type: 2}
 --- !u!1 &241130830
 GameObject:
   m_ObjectHideFlags: 0
@@ -2180,7 +2238,7 @@ MonoBehaviour:
   clickSE:
     idInternal: 0
     valueGuidInternal: 
-    WwiseObjectReference: {fileID: 11400000, guid: 108dab8037287b449bce23475bb20356, type: 2}
+    WwiseObjectReference: {fileID: 11400000, guid: 85c56479d682ace44b38159e26348deb, type: 2}
 --- !u!1 &317805135
 GameObject:
   m_ObjectHideFlags: 0
@@ -2752,6 +2810,7 @@ GameObject:
   - component: {fileID: 431034362}
   - component: {fileID: 431034361}
   - component: {fileID: 431034360}
+  - component: {fileID: 431034363}
   m_Layer: 5
   m_Name: Buy
   m_TagString: Untagged
@@ -2822,6 +2881,18 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
+      - m_Target: {fileID: 431034363}
+        m_TargetAssemblyTypeName: PlaySE, Assembly-CSharp
+        m_MethodName: Play
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
       - m_Target: {fileID: 648590468}
         m_TargetAssemblyTypeName: MembershipByButton, Assembly-CSharp
         m_MethodName: OnBuyButton
@@ -2872,6 +2943,22 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 431034358}
   m_CullTransparentMesh: 1
+--- !u!114 &431034363
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 431034358}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 47d8bac5eba417b448e9df0f839e1c5b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlaySE
+  clickSE:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 908806909bd5fbc4f8bf3dab3bd6b545, type: 2}
 --- !u!1 &458637927
 GameObject:
   m_ObjectHideFlags: 0
@@ -3232,6 +3319,7 @@ GameObject:
   - component: {fileID: 482470860}
   - component: {fileID: 482470859}
   - component: {fileID: 482470862}
+  - component: {fileID: 482470863}
   m_Layer: 5
   m_Name: Goods
   m_TagString: Untagged
@@ -3302,6 +3390,18 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
+      - m_Target: {fileID: 482470863}
+        m_TargetAssemblyTypeName: PlaySE, Assembly-CSharp
+        m_MethodName: Play
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
       - m_Target: {fileID: 482470862}
         m_TargetAssemblyTypeName: TabButtonEvent, Assembly-CSharp
         m_MethodName: UpdateButtonEvent
@@ -3374,6 +3474,22 @@ MonoBehaviour:
   selectSprite: {fileID: 3807372587817744431, guid: 6fcc9f7295c57b54698f719ea23ed484, type: 3}
   notSelectSprite: {fileID: -6827072786582825287, guid: 0382ecdf00c04664cad08e1937242382, type: 3}
   membershipTab: {fileID: 460889627}
+--- !u!114 &482470863
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 482470857}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 47d8bac5eba417b448e9df0f839e1c5b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlaySE
+  clickSE:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 90faaad3141d3d84e8e0e35ae00d6bd0, type: 2}
 --- !u!1 &486484794
 GameObject:
   m_ObjectHideFlags: 0
@@ -3762,6 +3878,7 @@ GameObject:
   - component: {fileID: 642093756}
   - component: {fileID: 642093755}
   - component: {fileID: 642093754}
+  - component: {fileID: 642093757}
   m_Layer: 5
   m_Name: NotBuy
   m_TagString: Untagged
@@ -3832,6 +3949,18 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
+      - m_Target: {fileID: 642093757}
+        m_TargetAssemblyTypeName: PlaySE, Assembly-CSharp
+        m_MethodName: Play
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
       - m_Target: {fileID: 648590468}
         m_TargetAssemblyTypeName: MembershipByButton, Assembly-CSharp
         m_MethodName: OnNotBuyButton
@@ -3882,6 +4011,22 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 642093752}
   m_CullTransparentMesh: 1
+--- !u!114 &642093757
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 642093752}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 47d8bac5eba417b448e9df0f839e1c5b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlaySE
+  clickSE:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 2f9aa3f4e643b9a4db31024ca20f625a, type: 2}
 --- !u!1 &648590466
 GameObject:
   m_ObjectHideFlags: 0
@@ -4633,7 +4778,7 @@ MonoBehaviour:
   clickSE:
     idInternal: 0
     valueGuidInternal: 
-    WwiseObjectReference: {fileID: 11400000, guid: 108dab8037287b449bce23475bb20356, type: 2}
+    WwiseObjectReference: {fileID: 11400000, guid: 85c56479d682ace44b38159e26348deb, type: 2}
 --- !u!1 &753903516
 GameObject:
   m_ObjectHideFlags: 0
@@ -5079,7 +5224,7 @@ MonoBehaviour:
   clickSE:
     idInternal: 0
     valueGuidInternal: 
-    WwiseObjectReference: {fileID: 11400000, guid: 108dab8037287b449bce23475bb20356, type: 2}
+    WwiseObjectReference: {fileID: 11400000, guid: 85c56479d682ace44b38159e26348deb, type: 2}
 --- !u!1 &784128972
 GameObject:
   m_ObjectHideFlags: 0
@@ -5367,6 +5512,7 @@ GameObject:
   - component: {fileID: 851061114}
   - component: {fileID: 851061113}
   - component: {fileID: 851061116}
+  - component: {fileID: 851061117}
   m_Layer: 5
   m_Name: Membership
   m_TagString: Untagged
@@ -5437,6 +5583,18 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
+      - m_Target: {fileID: 851061117}
+        m_TargetAssemblyTypeName: PlaySE, Assembly-CSharp
+        m_MethodName: Play
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
       - m_Target: {fileID: 851061116}
         m_TargetAssemblyTypeName: TabButtonEvent, Assembly-CSharp
         m_MethodName: UpdateButtonEvent
@@ -5509,6 +5667,22 @@ MonoBehaviour:
   selectSprite: {fileID: 1428721290755190023, guid: 596ded8813e450d45b46ed5c3fdcc65e, type: 3}
   notSelectSprite: {fileID: -7308305972003199868, guid: a4bb4f9af6bb5484b937a5cde18b0fa8, type: 3}
   membershipTab: {fileID: 460889627}
+--- !u!114 &851061117
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 851061111}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 47d8bac5eba417b448e9df0f839e1c5b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlaySE
+  clickSE:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 90faaad3141d3d84e8e0e35ae00d6bd0, type: 2}
 --- !u!1 &851172504
 GameObject:
   m_ObjectHideFlags: 0
@@ -8039,7 +8213,7 @@ MonoBehaviour:
   clickSE:
     idInternal: 0
     valueGuidInternal: 
-    WwiseObjectReference: {fileID: 11400000, guid: 108dab8037287b449bce23475bb20356, type: 2}
+    WwiseObjectReference: {fileID: 11400000, guid: 85c56479d682ace44b38159e26348deb, type: 2}
 --- !u!1 &1122849170
 GameObject:
   m_ObjectHideFlags: 0
@@ -8224,7 +8398,7 @@ MonoBehaviour:
   clickSE:
     idInternal: 0
     valueGuidInternal: 
-    WwiseObjectReference: {fileID: 11400000, guid: 108dab8037287b449bce23475bb20356, type: 2}
+    WwiseObjectReference: {fileID: 11400000, guid: 85c56479d682ace44b38159e26348deb, type: 2}
 --- !u!1 &1138386982
 GameObject:
   m_ObjectHideFlags: 0
@@ -9415,7 +9589,7 @@ MonoBehaviour:
   clickSE:
     idInternal: 0
     valueGuidInternal: 
-    WwiseObjectReference: {fileID: 11400000, guid: 108dab8037287b449bce23475bb20356, type: 2}
+    WwiseObjectReference: {fileID: 11400000, guid: 85c56479d682ace44b38159e26348deb, type: 2}
 --- !u!1 &1340833552
 GameObject:
   m_ObjectHideFlags: 0
@@ -11776,7 +11950,7 @@ MonoBehaviour:
   clickSE:
     idInternal: 0
     valueGuidInternal: 
-    WwiseObjectReference: {fileID: 11400000, guid: 108dab8037287b449bce23475bb20356, type: 2}
+    WwiseObjectReference: {fileID: 11400000, guid: 85c56479d682ace44b38159e26348deb, type: 2}
 --- !u!1 &1966458495
 GameObject:
   m_ObjectHideFlags: 0

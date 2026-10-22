@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 7533489722221040621}
   - component: {fileID: 1973119957273316176}
   - component: {fileID: 2495839752542911306}
+  - component: {fileID: 9155522137530973232}
   m_Layer: 5
   m_Name: ClothItemButton
   m_TagString: Untagged
@@ -124,7 +125,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 7533489722221040621}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 9155522137530973232}
+        m_TargetAssemblyTypeName: PlaySE, Assembly-CSharp
+        m_MethodName: Play
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &2495839752542911306
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -142,6 +155,22 @@ MonoBehaviour:
   button: {fileID: 1973119957273316176}
   frame: {fileID: 5098785269016667981}
   dim: {fileID: 1560647620115273236}
+--- !u!114 &9155522137530973232
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 168727746101757242}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 47d8bac5eba417b448e9df0f839e1c5b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlaySE
+  clickSE:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 85c56479d682ace44b38159e26348deb, type: 2}
 --- !u!1 &1560647620115273236
 GameObject:
   m_ObjectHideFlags: 0
