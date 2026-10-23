@@ -124,7 +124,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 2997523633703270321}
         m_TargetAssemblyTypeName: ChangeScene, Assembly-CSharp
-        m_MethodName: set_name
+        m_MethodName: SceneChange
         m_Mode: 5
         m_Arguments:
           m_ObjectArgument: {fileID: 0}

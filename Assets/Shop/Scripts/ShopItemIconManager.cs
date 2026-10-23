@@ -72,7 +72,7 @@ public class ShopItemIconManager : MonoBehaviour
         if (itemImageUI == null || itemData == null) return;
 
         // Resources/ 以下のパスからSpriteとしてロード
-        Sprite itemSprite = Resources.Load<Sprite>(itemData.assetsPass);
+        Sprite itemSprite = Resources.Load<Sprite>(itemData.iconAssetsPass);
 
         if (itemSprite != null)
         {
@@ -83,7 +83,7 @@ public class ShopItemIconManager : MonoBehaviour
         }
         else
         {
-            Debug.Log($"画像の読み込みに失敗しました: {itemData.assetsPass}");
+            Debug.Log($"画像の読み込みに失敗しました: {itemData.iconAssetsPass}");
         }
     }
 

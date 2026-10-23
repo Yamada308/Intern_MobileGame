@@ -75,7 +75,7 @@ public class ItemDisplayManager : MonoBehaviour
         if (itemImageUI == null || itemData == null) return;
 
         // Resources/ 以下のパスからSpriteとしてロード
-        Sprite itemSprite = Resources.Load<Sprite>(itemData.assetsPass);
+        Sprite itemSprite = Resources.Load<Sprite>(itemData.iconAssetsPass);
 
         if (itemSprite != null)
         {
@@ -86,7 +86,7 @@ public class ItemDisplayManager : MonoBehaviour
         }
         else
         {
-            Debug.LogError($"画像の読み込みに失敗しました: {itemData.assetsPass}");
+            Debug.LogError($"画像の読み込みに失敗しました: {itemData.iconAssetsPass}");
         }
     }
 

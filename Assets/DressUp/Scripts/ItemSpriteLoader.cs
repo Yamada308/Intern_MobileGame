@@ -6,17 +6,17 @@ public class ItemSpriteLoader
     public static Sprite Load(ItemData item)
     {
         //itemがないor 画像のパスが空ならnullを返す
-        if(item == null || string.IsNullOrEmpty(item.assetsPass))
+        if(item == null || string.IsNullOrEmpty(item.iconAssetsPass))
         {
             return null;
         }
 
         //Resourcesフォルダの中から画像を探して読み込む
-        var sprite = Resources.Load<Sprite>(item.assetsPass);
+        var sprite = Resources.Load<Sprite>(item.iconAssetsPass);
 
         if(sprite == null)
         {
-            Debug.LogWarning($"アイコンが見つかりません:{item.assetsPass}");
+            Debug.LogWarning($"アイコンが見つかりません:{item.iconAssetsPass}");
         }
 
         return sprite;
@@ -25,28 +25,28 @@ public class ItemSpriteLoader
     //キャラに重ねる着る用の画像を読む
     public static Sprite LoadWear(ItemData item)
     {
-        if (item == null || string.IsNullOrEmpty(item.assetsPass)) return null;
+        if (item == null || string.IsNullOrEmpty(item.iconAssetsPass)) return null;
 
-        var sprite = Resources.Load<Sprite>(item.assetsPass + "_wear");
+        var sprite = Resources.Load<Sprite>(item.iconAssetsPass + "_wear");
         if (sprite != null) return sprite;
 
-        Debug.LogWarning($"着る用の画像が見つかりません: {item.assetsPass}_wear(アイコンで代用)");
-        return Resources.Load<Sprite>(item.assetsPass);   // 開発中だけの代用
+        Debug.LogWarning($"着る用の画像が見つかりません: {item.iconAssetsPass}_wear(アイコンで代用)");
+        return Resources.Load<Sprite>(item.iconAssetsPass);   // 開発中だけの代用
     }
 
     //二枚目のレイヤー画像を読む
     public static Sprite LoadLayer(ItemData item)
     {
-        if(item == null || string.IsNullOrEmpty(item.clothesDownassetsPass))
+        if(item == null || string.IsNullOrEmpty(item.clothesDownAssetsPass))
         {
             return null;
         }
 
-        var sprite = Resources.Load<Sprite>(item.clothesDownassetsPass);
+        var sprite = Resources.Load<Sprite>(item.clothesDownAssetsPass);
 
         if(sprite != null)
         {
-            Debug.LogWarning($"レイヤー画像が見つかりません:{item.clothesDownassetsPass}");
+            Debug.LogWarning($"レイヤー画像が見つかりません:{item.clothesDownAssetsPass}");
         }
         return sprite;
     }

@@ -1,3 +1,5 @@
+using System.Collections.Generic;
+using System.Linq;
 using UnityEngine;
 using UnityEngine.Rendering.Universal;
 
@@ -13,10 +15,11 @@ public class EndingManager : MonoBehaviour
 {
     public static EndingManager Instance { get; private set; }
 
+
     /// <summary>
     /// 現在のエンディングタイプ
     /// </summary>
-    public EndingType currentEndingType;
+    public EndingType currentEndingType = 0;
 
     private void Awake()
     {
@@ -32,13 +35,45 @@ public class EndingManager : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-
+       
     }
 
     // Update is called once per frame
     void Update()
     {
 
+    }
+
+    /// <summary>
+    /// 
+    /// </summary>
+    public void UpdateEndingType()
+    {
+        // 今回取ったリザルトのランクを取得
+        string rank = PlayerSaveDataManager.Instance.Data.lastRank;
+
+        // ハッピーエンドをすでに解放しているか確認する
+        bool hasUnlockedHappy = PlayerSaveDataManager.Instance.Data.unlockedRanks.Contains(EndingType.Happy);
+
+        // バッドエンドをすでに解放しているか確認する
+        bool hasUnlockedBad = PlayerSaveDataManager.Instance.Data.unlockedRanks.Contains(EndingType.Bad);
+
+        // ランクによってエンディングが変わる
+        if (rank == "S" && hasUnlockedHappy && hasUnlockedBad)
+        {
+            currentEndingType = EndingType.True;
+        }
+        else if (rank == "A" || rank == "S")
+        {
+            currentEndingType = EndingType.Happy;
+        }
+        else
+        {
+            currentEndingType = EndingType.Bad;
+        }
+
+        // 見たエンディングを保存する
+        SaveUnlockedEnding();
     }
 
     /// <summary>
@@ -72,6 +107,28 @@ public class EndingManager : MonoBehaviour
             EndingType.Bad => badPages,
             _ => badPages,
         };
+    }
+
+    /// <summary>
+    /// エンディングがまだ未登録であればセーブデータのリストに追加して保存する
+    /// </summary>
+    private void SaveUnlockedEnding()
+    {
+        var saveData = PlayerSaveDataManager.Instance.Data;
+
+        // リストが初期化されていない場合の安全対策
+        saveData.unlockedRanks ??= new List<EndingType>();
+
+        // まだリストに含まれていなければ追加する
+        if (!saveData.unlockedRanks.Contains(currentEndingType))
+        {
+            saveData.unlockedRanks.Add(currentEndingType);
+
+            // PlayerSaveDataManager の Save() を呼んでファイルに書き出す
+            PlayerSaveDataManager.Instance.Save();
+
+            //Debug.Log($"新しいエンディングを解放・記録しました: {currentEndingType}");
+        }
     }
 
 
