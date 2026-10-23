@@ -14,6 +14,7 @@ public class ChangePage : MonoBehaviour
     void Start()
     {
         currentPage = 0;
+        EndingManager.Instance.UpdateEndingType();
         PageChange();
     }
 

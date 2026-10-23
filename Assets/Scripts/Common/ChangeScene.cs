@@ -32,15 +32,22 @@ public class ChangeScene : MonoBehaviour
     private IEnumerator FadeAndSwitchScene(string sceneName)
     {
         // フェードアウトを開始する
-        Fade.Instance.FadeOut();
+        if (Fade.Instance != null)
+        {
+            Fade.Instance.FadeOut();
+        }
+
+        // フェードアウトが滑らかに動き出すための1フレームを挟む
+        yield return null;
 
         // フェードが終わるまで待つ
-        yield return new WaitForSecondsRealtime(Fade.Instance.FadeTime);
+        float waitTime = (Fade.Instance != null) ? Fade.Instance.FadeTime : 0.5f;
+        yield return new WaitForSecondsRealtime(waitTime);
 
-        // LoadingSceneへ移動する
+        // LoadingSceneへ移動する準備
         PlayerPrefs.SetString("NextScene", sceneName);
 
-        // 一度LoadingSceneに移動する
+        // ローディングシーンに切り替える
         SceneManager.LoadScene("LoadingScene");
     }
 
