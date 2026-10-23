@@ -1,6 +1,8 @@
 Event	ID	Name			Wwise Object Path	Notes
 	21327379	Pause_Music_InGame			\Default Work Unit\Music_Event\Pause-Resume_Music\Pause_Music_InGame	
 	33990855	Pause_Music_Dress_up			\Default Work Unit\Music_Event\Pause-Resume_Music\Pause_Music_Dress_up	
+	168694649	Play_SE_UI_App_Tap			\Default Work Unit\Play_SE\Play_SE_UI_App_Tap	
+	329688140	Play_SE_UI_heavy_OK			\Default Work Unit\Play_SE\Play_SE_UI_heavy_OK	
 	386834550	Pause_Music_Title			\Default Work Unit\Music_Event\Pause-Resume_Music\Pause_Music_Title	
 	522805889	Pause_Music_Home			\Default Work Unit\Music_Event\Pause-Resume_Music\Pause_Music_Home	
 	555622955	Stop_Music_InGame			\Default Work Unit\Music_Event\Stop_Music\Stop_Music_InGame	
@@ -9,19 +11,29 @@ Event	ID	Name			Wwise Object Path	Notes
 	962944353	Play_Music_InGame			\Default Work Unit\Music_Event\Play_Music\Play_Music_InGame	
 	1059710860	Resume_Music_InGame			\Default Work Unit\Music_Event\Pause-Resume_Music\Resume_Music_InGame	
 	1121121824	Play_Music_Title			\Default Work Unit\Music_Event\Play_Music\Play_Music_Title	
+	1151792820	Play_SE_Membership_Buy			\Default Work Unit\Play_SE\Play_SE_Membership_Buy	
 	1189013674	Resume_Music_Home			\Default Work Unit\Music_Event\Pause-Resume_Music\Resume_Music_Home	
+	1260200520	Play_SE_UI_Cancel			\Default Work Unit\Play_SE\Play_SE_UI_Cancel	
+	1346180692	Play_SE_Hingle_fade_Fail			\Default Work Unit\Play_SE\Play_SE_Hingle_fade_Fail	
 	1349091839	Stop_Music_Dress_up			\Default Work Unit\Music_Event\Stop_Music\Stop_Music_Dress_up	
+	1361527580	Play_SE_InGame_SuperChat			\Default Work Unit\Play_SE\Play_SE_InGame_SuperChat	
 	1379892568	Pause_Music_Shop			\Default Work Unit\Music_Event\Pause-Resume_Music\Pause_Music_Shop	
+	1437232595	Play_SE_UI_Comment_Sort_Fail			\Default Work Unit\Play_SE\Play_SE_UI_Comment_Sort_Fail	
 	1593343107	Resume_Music_Shop			\Default Work Unit\Music_Event\Pause-Resume_Music\Resume_Music_Shop	
 	1831996345	Stop_Music_Home			\Default Work Unit\Music_Event\Stop_Music\Stop_Music_Home	
+	2216475119	Play_SE_UI_light_OK			\Default Work Unit\Play_SE\Play_SE_UI_light_OK	
+	2664541043	Play_SE_UI_Shop_Buy			\Default Work Unit\Play_SE\Play_SE_UI_Shop_Buy	
 	2924111171	Play_Music_Home			\Default Work Unit\Music_Event\Play_Music\Play_Music_Home	
 	2997895341	Pause_Music_Ending			\Default Work Unit\Music_Event\Pause-Resume_Music\Pause_Music_Ending	
 	3025838403	Resume_Music_Title			\Default Work Unit\Music_Event\Pause-Resume_Music\Resume_Music_Title	
+	3284458956	Play_SE_UI_Comment_Sort_Success			\Default Work Unit\Play_SE\Play_SE_UI_Comment_Sort_Success	
+	3341297941	Play_SE_UI_Game_Start			\Default Work Unit\Play_SE\Play_SE_UI_Game_Start	
 	3495291992	Resume_Music_Dress_up			\Default Work Unit\Music_Event\Pause-Resume_Music\Resume_Music_Dress_up	
 	3526662893	Play_Music_Dress_up			\Default Work Unit\Music_Event\Play_Music\Play_Music_Dress_up	
 	3717731566	Stop_Music_Title			\Default Work Unit\Music_Event\Stop_Music\Stop_Music_Title	
 	3879594178	Resume_Music_Ending			\Default Work Unit\Music_Event\Pause-Resume_Music\Resume_Music_Ending	
 	3951622848	Stop_Music_Shop			\Default Work Unit\Music_Event\Stop_Music\Stop_Music_Shop	
+	4117880273	Play_SE_UI__BuyCancel			\Default Work Unit\Play_SE\Play_SE_UI__BuyCancel	
 	4186588453	Stop_Music_Ending			\Default Work Unit\Music_Event\Stop_Music\Stop_Music_Ending	
 
 In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size

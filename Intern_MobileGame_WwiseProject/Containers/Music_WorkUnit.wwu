@@ -12,7 +12,7 @@
 							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{921D0E90-002E-463C-9367-5E4AE7B95CF3}"/>
 						</Reference>
 						<Reference Name="OutputBus">
-							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
+							<ObjectRef Name="Music_Bus" ID="{1A2B65E9-1FAF-4090-AC49-B852A5A67271}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
 						</Reference>
 						<Reference Name="PlaylistRoot">
 							<Custom>
@@ -144,7 +144,7 @@
 							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{921D0E90-002E-463C-9367-5E4AE7B95CF3}"/>
 						</Reference>
 						<Reference Name="OutputBus">
-							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
+							<ObjectRef Name="Music_Bus" ID="{1A2B65E9-1FAF-4090-AC49-B852A5A67271}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
 						</Reference>
 						<Reference Name="PlaylistRoot">
 							<Custom>
@@ -276,7 +276,7 @@
 							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{921D0E90-002E-463C-9367-5E4AE7B95CF3}"/>
 						</Reference>
 						<Reference Name="OutputBus">
-							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
+							<ObjectRef Name="Music_Bus" ID="{1A2B65E9-1FAF-4090-AC49-B852A5A67271}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
 						</Reference>
 						<Reference Name="PlaylistRoot">
 							<Custom>
@@ -403,7 +403,7 @@
 							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{921D0E90-002E-463C-9367-5E4AE7B95CF3}"/>
 						</Reference>
 						<Reference Name="OutputBus">
-							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
+							<ObjectRef Name="Music_Bus" ID="{1A2B65E9-1FAF-4090-AC49-B852A5A67271}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
 						</Reference>
 						<Reference Name="PlaylistRoot">
 							<Custom>
@@ -526,7 +526,7 @@
 							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{921D0E90-002E-463C-9367-5E4AE7B95CF3}"/>
 						</Reference>
 						<Reference Name="OutputBus">
-							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
+							<ObjectRef Name="Music_Bus" ID="{1A2B65E9-1FAF-4090-AC49-B852A5A67271}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
 						</Reference>
 						<Reference Name="PlaylistRoot">
 							<Custom>
@@ -657,7 +657,7 @@
 							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{921D0E90-002E-463C-9367-5E4AE7B95CF3}"/>
 						</Reference>
 						<Reference Name="OutputBus">
-							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
+							<ObjectRef Name="Music_Bus" ID="{1A2B65E9-1FAF-4090-AC49-B852A5A67271}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
 						</Reference>
 						<Reference Name="PlaylistRoot">
 							<Custom>
