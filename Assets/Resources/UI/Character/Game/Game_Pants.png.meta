@@ -116,10 +116,10 @@ TextureImporter:
       name: Game_Pants_0
       rect:
         serializedVersion: 2
-        x: 288
-        y: 145
-        width: 1540
-        height: 3766
+        x: 572
+        y: 504
+        width: 1028
+        height: 2109
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}

@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: fcfd9423ffc3de74c83fc3db9a931e54
+guid: f9f579363c08f1440b783af672145293
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -8429405855418764812
-    second: UI_FullScreen_Default_0
+      213: 7836450794913379237
+    second: UI_Shop_Screen_Talk_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -113,12 +113,12 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: UI_FullScreen_Default_0
+      name: UI_Shop_Screen_Talk_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 1080
+        width: 2160
         height: 2160
       alignment: 0
       pivot: {x: 0, y: 0}
@@ -128,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 4f1ba20190cb40b80800000000000000
-      internalID: -8429405855418764812
+      spriteID: 5a3b3aa8a7aa0cc60800000000000000
+      internalID: 7836450794913379237
       vertices: []
       indices: 
       edges: []
@@ -148,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      UI_FullScreen_Default_0: -8429405855418764812
+      UI_Shop_Screen_Talk_0: 7836450794913379237
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

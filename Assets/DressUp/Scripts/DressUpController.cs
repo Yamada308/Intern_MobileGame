@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using System.Linq;
+using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -18,6 +19,9 @@ public class DressUpController : MonoBehaviour
     [SerializeField] GameObject steamPanel;
     [SerializeField] GameObject ownedPanel;
     [SerializeField] GameObject ownedDim;
+    [Header("デフォルトの配信画面")]
+    [SerializeField] string defaultScreenName = "デフォルト";
+    [SerializeField] Sprite defaultScreenIcon;
 
     //ボタン関連
     [SerializeField] GameObject[] tabNormalObjects;
@@ -140,9 +144,19 @@ public class DressUpController : MonoBehaviour
 
         if (isStreamMode)
         {
-           //三パターンを出力 
+            //デフォルト
+            var defaultEntry = new ManualEntry
+            {
+                name = defaultScreenName,
+                icon = defaultScreenIcon,
+                onClick = () => state.Unequip(ItemCategory.ScreenCustomization)
+            };
+
+            Debug.Log("デフォルトの配信画面ボタンを出します");
+
+            //三パターンを出力 
             var ownedInMode = owned.Where(x => currentCategories.Contains(x.category)).ToList();
-            equippedList.Show(ownedInMode, item => state.Equip(item));
+            equippedList.Show(ownedInMode, item => state.Equip(item), head: defaultEntry);
         }
         else
         {

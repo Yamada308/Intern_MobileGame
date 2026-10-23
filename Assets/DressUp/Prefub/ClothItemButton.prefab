@@ -155,6 +155,7 @@ MonoBehaviour:
   button: {fileID: 1973119957273316176}
   frame: {fileID: 5098785269016667981}
   dim: {fileID: 1560647620115273236}
+  shineMaterial: {fileID: 2100000, guid: 3ff761028ccb44845b3bfd93a05b0e40, type: 2}
 --- !u!114 &9155522137530973232
 MonoBehaviour:
   m_ObjectHideFlags: 0

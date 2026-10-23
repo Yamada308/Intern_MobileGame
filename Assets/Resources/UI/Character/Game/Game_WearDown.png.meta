@@ -116,10 +116,10 @@ TextureImporter:
       name: Game_WearDown_0
       rect:
         serializedVersion: 2
-        x: 288
-        y: 182
-        width: 1540
-        height: 3729
+        x: 1158
+        y: 1652
+        width: 567
+        height: 1422
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}

@@ -12,40 +12,46 @@ public class SteamScreenView : MonoBehaviour
     }
 
     [SerializeField] Pattern[] patterns;
+    [SerializeField] GameObject defaultPattern;
     [SerializeField] int defaultPattenIndex = 0;    //何も選ばれていないとき出すパターン
 
     public void Refresh(EquipState state)
     {
-        
+        //選ばれている配信画面アイテム
+        var item = state.Get(ItemCategory.ScreenCustomization);
 
-        if (patterns == null || patterns.Length == 0)
+        //表示するパターン番号
+        int index = -1;
+
+        if(item != null && patterns != null)
+        {
+            index = Array.FindIndex(patterns, p => p.itemID == item.id);
+
+            if(index < 0)
+            {
+                Debug.LogWarning($"配信画面パターンid{item.id}が未登録");
+            }
+        }
+
+        //標準が用意されていないときはpatternの中から出す
+        if(index < 0 && defaultPattern == null && patterns.Length > 0)
+        {
+            index = Mathf.Clamp(defaultPattenIndex, 0, patterns.Length - 1);
+        }
+
+        //デフォルトを出すのはパターンが呼ばれていないとき
+        if(defaultPattern != null)
+        {
+            defaultPattern.SetActive(index < 0);
+        }
+
+        //選ばれたものだけ表示
+        if(patterns == null)
         {
             return;
         }
 
-        //今選ばれている配信画面アイテム
-        var item = state.Get(ItemCategory.ScreenCustomization);
-
-        //表示するパターンの番号を決める
-        int index = Mathf.Clamp(defaultPattenIndex, 0, patterns.Length - 1);
-
-        if(item != null)
-        {
-            int found = Array.FindIndex(patterns, p => p.itemID == item.id);
-
-            if (found >= 0)
-            {
-                index = found;
-            }
-            else
-            {
-                Debug.LogWarning($"配信画面パターンにid{item.id}が登録されていません");
-            }
-        }
-        Debug.Log($"[配信画面]選択id = {(item == null ? "無し" : item.id.ToString())}/表示パターン={index}");
-
-        //選ばれたいとつだけ表示
-        for(int i = 0;i < patterns.Length;i++)
+        for(int i = 0; i < patterns.Length; i++)
         {
             if (patterns[i].root != null)
             {

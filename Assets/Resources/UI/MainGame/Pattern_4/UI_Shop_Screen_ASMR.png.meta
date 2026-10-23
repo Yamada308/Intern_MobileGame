@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 06ba505ea28a7614a80bcbe0323c8e4a
+guid: 67ce42a211ab4ce4c81ac3219fb5dcf4
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 87951064589854773
-    second: UI_FullScreen_Game_0
+      213: -7220531124257778994
+    second: UI_Shop_Screen_ASMR_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -113,13 +113,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: UI_FullScreen_Game_0
+      name: UI_Shop_Screen_ASMR_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 1080
-        height: 2160
+        width: 272
+        height: 342
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -128,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 538ee7af607783100800000000000000
-      internalID: 87951064589854773
+      spriteID: ec296f0d2358bcb90800000000000000
+      internalID: -7220531124257778994
       vertices: []
       indices: 
       edges: []
@@ -148,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      UI_FullScreen_Game_0: 87951064589854773
+      UI_Shop_Screen_ASMR_0: -7220531124257778994
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

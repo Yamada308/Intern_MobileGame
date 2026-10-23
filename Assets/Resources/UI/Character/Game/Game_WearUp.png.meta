@@ -119,10 +119,10 @@ TextureImporter:
       name: Game_WearUp_0
       rect:
         serializedVersion: 2
-        x: 288
-        y: 182
-        width: 1540
-        height: 3729
+        x: 519
+        y: 2413
+        width: 889
+        height: 890
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -141,10 +141,10 @@ TextureImporter:
       name: Game_WearUp_1
       rect:
         serializedVersion: 2
-        x: 1836
-        y: 2023
-        width: 8
-        height: 8
+        x: 926
+        y: 3292
+        width: 43
+        height: 15
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
