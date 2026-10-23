@@ -51,6 +51,14 @@
         {
             "itemID": 30,
             "count": 1
+        },
+        {
+            "itemID": 8,
+            "count": 1
+        },
+        {
+            "itemID": 29,
+            "count": 1
         }
     ]
 }
