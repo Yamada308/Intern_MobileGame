@@ -1,7 +1,8 @@
 using System;
+using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
-using TMPro;
+using static UnityEditor.Progress;
 
 public class ClothItemButton : MonoBehaviour
 {
@@ -10,6 +11,7 @@ public class ClothItemButton : MonoBehaviour
     [SerializeField] Button button;
     [SerializeField] Image frame;
     [SerializeField] GameObject dim;
+    [SerializeField] Material shineMaterial;
 
     CanvasGroup group;
     Sprite defaultFrame;
@@ -54,6 +56,34 @@ public class ClothItemButton : MonoBehaviour
         button.onClick.AddListener(() => onClick?.Invoke());
     }
 
+    //デフォルト壁紙(CSVには登録しない)
+    public void SetUpManual(string label,Sprite sprite,Action onClick)
+    {
+        //空欄から再利用された場合に備えて表示をもとに戻す
+        Group.alpha = 1f;
+        Group.interactable = true;
+        Group.blocksRaycasts = true;
+
+        //名前を表示
+        nameText.text = label;
+
+        icon.type = Image.Type.Simple;
+        icon.preserveAspect = true;
+
+        //画像を読み込んで表示
+        icon.sprite = sprite;
+
+        //画像がないときはImageを非表示にする
+        icon.enabled = icon.sprite != null;
+
+        //ボタンの再利用対策
+        button.onClick.RemoveAllListeners();
+
+        //新しい推されたときの処理を登録する
+        button.onClick.AddListener(() => onClick?.Invoke());
+
+    }
+
     public void SetEmpty()
     {
         button.onClick.RemoveAllListeners();
@@ -76,6 +106,14 @@ public class ClothItemButton : MonoBehaviour
         }
 
         frame.sprite = sprite != null ? sprite : defaultFrame;
+    }
+
+    public void SetFrameShine(bool on)
+    {
+        if(frame == null) return;
+
+        //nullだと通常のマテリアルに
+        frame.material = on ? shineMaterial : null;
     }
 
     public void SetDim(bool on)

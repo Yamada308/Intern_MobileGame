@@ -1,0 +1,681 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Android",
+  "BasePlatform": "Android",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "3161908922",
+    "Type": "User",
+    "GUID": "{DB5967B5-BD9C-4DCD-985E-16E859B14114}",
+    "Language": "SFX",
+    "Hash": "{A7430CEF-ADF5-799F-B255-078B5FB5C89A}",
+    "ObjectPath": "\\SoundBanks\\Default Work Unit\\Main",
+    "ShortName": "Main",
+    "Path": "Main.bnk",
+    "Media": [
+     {
+      "Id": "88081043",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Title.wav",
+      "CachePath": "08/{08E05A41-1BFF-EB92-9DE9-0B1E3FAD0DE0}.wem"
+     },
+     {
+      "Id": "95939637",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SE_UI_heavy_OK.wav",
+      "CachePath": "BC/{BC770A05-0136-62C3-01E2-186D796D78DD}.wem"
+     },
+     {
+      "Id": "129021201",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SE_UI_Cancel.wav",
+      "CachePath": "3A/{3AEC9DCE-6467-FD8F-8E05-1B4810D7F18B}.wem"
+     },
+     {
+      "Id": "148723661",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Home.wav",
+      "CachePath": "0B/{0BF0DDAA-BDC5-DFE2-1A66-843563ACC323}.wem"
+     },
+     {
+      "Id": "177247442",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "InGame.wav",
+      "CachePath": "D7/{D76CD477-7694-6AA7-BDAC-8B25394E096C}.wem"
+     },
+     {
+      "Id": "226622669",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SE_UI_App_Tap.wav",
+      "CachePath": "46/{46B89068-C83B-5145-7235-5A1366609BF6}.wem"
+     },
+     {
+      "Id": "234751331",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SE_UI_Shop_Buy.wav",
+      "CachePath": "2F/{2FAA8F2A-4DBB-F24F-C2EA-3CF6419BF58E}.wem"
+     },
+     {
+      "Id": "257182196",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SE_Hingle_fade_Fail.wav",
+      "CachePath": "0D/{0DF483AF-7A6E-6A0B-F345-B773E94525F1}.wem"
+     },
+     {
+      "Id": "335505970",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Ending.wav",
+      "CachePath": "E0/{E07E259E-5071-FBBD-504B-E39B21AA0F22}.wem"
+     },
+     {
+      "Id": "343977037",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SE_UI_light_OK.wav",
+      "CachePath": "EE/{EECA996B-9264-FC50-E5AC-9C8CFC662912}.wem"
+     },
+     {
+      "Id": "373811146",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SE_UI_Comment_Sort_Success.wav",
+      "CachePath": "A3/{A3C606B3-4CB5-1B93-8126-B7640DFE9FB0}.wem"
+     },
+     {
+      "Id": "487963818",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Dress-up.wav",
+      "CachePath": "6E/{6EB0854B-3F65-3F1A-3263-FEE4602ACA91}.wem"
+     },
+     {
+      "Id": "504822238",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SE_UI_Comment_Sort_Fail.wav",
+      "CachePath": "47/{47B8A5E1-2985-8AB1-1BE3-414392517E17}.wem"
+     },
+     {
+      "Id": "744591510",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Shop.wav",
+      "CachePath": "FE/{FE4CC0CF-C0FB-2475-BC1C-C3D324E1EF60}.wem"
+     },
+     {
+      "Id": "968452513",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SE_InGame_SuperChat.wav",
+      "CachePath": "B9/{B9CAE4C6-0CC6-9641-CCA7-67FDB20A934F}.wem"
+     },
+     {
+      "Id": "972730046",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SE_UI_ BuyCancel.wav",
+      "CachePath": "2C/{2CD84AFC-00C7-F51E-C31F-A641172A4002}.wem"
+     },
+     {
+      "Id": "1032628934",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SE_Membership_Buy.wav",
+      "CachePath": "5C/{5C0A6268-8478-E056-2FD6-20B136944B90}.wem"
+     },
+     {
+      "Id": "1063780524",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SE_UI_Game_Start.wav",
+      "CachePath": "5B/{5B08F328-FB88-435B-4E05-9F9E7F95F7FB}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "33990855",
+      "Name": "Pause_Music_Dress_up",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music_Event\\Pause-Resume_Music\\Pause_Music_Dress_up",
+      "GUID": "{9BEA5B69-CD7E-40A6-98DB-B827FCEF79FF}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0",
+      "MediaRefs": [
+       {
+        "Id": "487963818"
+       }
+      ]
+     },
+     {
+      "Id": "2997895341",
+      "Name": "Pause_Music_Ending",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music_Event\\Pause-Resume_Music\\Pause_Music_Ending",
+      "GUID": "{3AFBE20C-2229-4D99-8644-F0559AA095AC}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0",
+      "MediaRefs": [
+       {
+        "Id": "335505970"
+       }
+      ]
+     },
+     {
+      "Id": "522805889",
+      "Name": "Pause_Music_Home",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music_Event\\Pause-Resume_Music\\Pause_Music_Home",
+      "GUID": "{2810FC6D-43D0-4413-89F9-15B9C4831647}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0",
+      "MediaRefs": [
+       {
+        "Id": "148723661"
+       }
+      ]
+     },
+     {
+      "Id": "21327379",
+      "Name": "Pause_Music_InGame",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music_Event\\Pause-Resume_Music\\Pause_Music_InGame",
+      "GUID": "{1ECBF1A2-44EE-466C-9F95-1D5853B3EEA0}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0",
+      "MediaRefs": [
+       {
+        "Id": "177247442"
+       }
+      ]
+     },
+     {
+      "Id": "1379892568",
+      "Name": "Pause_Music_Shop",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music_Event\\Pause-Resume_Music\\Pause_Music_Shop",
+      "GUID": "{2888A459-DBDE-4B24-8C99-4CE24833A79E}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0",
+      "MediaRefs": [
+       {
+        "Id": "744591510"
+       }
+      ]
+     },
+     {
+      "Id": "386834550",
+      "Name": "Pause_Music_Title",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music_Event\\Pause-Resume_Music\\Pause_Music_Title",
+      "GUID": "{BD9371F3-4578-4795-830F-21BB5C102ADA}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0",
+      "MediaRefs": [
+       {
+        "Id": "88081043"
+       }
+      ]
+     },
+     {
+      "Id": "3526662893",
+      "Name": "Play_Music_Dress_up",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music_Event\\Play_Music\\Play_Music_Dress_up",
+      "GUID": "{A69E8357-CAFB-4301-AE85-60A9BFBDF7EF}",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "487963818"
+       }
+      ]
+     },
+     {
+      "Id": "565149447",
+      "Name": "Play_Music_Ending",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music_Event\\Play_Music\\Play_Music_Ending",
+      "GUID": "{E6EA8AA6-4B22-411D-878A-E64E1B6CB2A8}",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "335505970"
+       }
+      ]
+     },
+     {
+      "Id": "2924111171",
+      "Name": "Play_Music_Home",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music_Event\\Play_Music\\Play_Music_Home",
+      "GUID": "{7D223BD3-0BF0-4866-B757-EDE7DC1D26E5}",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "148723661"
+       }
+      ]
+     },
+     {
+      "Id": "962944353",
+      "Name": "Play_Music_InGame",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music_Event\\Play_Music\\Play_Music_InGame",
+      "GUID": "{8E089E5A-8636-4C8D-9A67-A675F99E6494}",
+      "DurationType": "OneShot",
+      "DurationMin": "106.39131",
+      "DurationMax": "106.39131",
+      "MediaRefs": [
+       {
+        "Id": "177247442"
+       }
+      ]
+     },
+     {
+      "Id": "689815390",
+      "Name": "Play_Music_Shop",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music_Event\\Play_Music\\Play_Music_Shop",
+      "GUID": "{E0494546-335E-414C-B522-E7A9F94FB0FC}",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "744591510"
+       }
+      ]
+     },
+     {
+      "Id": "1121121824",
+      "Name": "Play_Music_Title",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music_Event\\Play_Music\\Play_Music_Title",
+      "GUID": "{4E059321-F50A-495A-8147-3405237DE1EE}",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "88081043"
+       }
+      ]
+     },
+     {
+      "Id": "1346180692",
+      "Name": "Play_SE_Hingle_fade_Fail",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_SE\\Play_SE_Hingle_fade_Fail",
+      "GUID": "{F1FE7805-897A-403E-99EB-FBF2D9636CC6}",
+      "DurationType": "OneShot",
+      "DurationMin": "5.3033333",
+      "DurationMax": "5.3033333",
+      "MediaRefs": [
+       {
+        "Id": "257182196"
+       }
+      ]
+     },
+     {
+      "Id": "1361527580",
+      "Name": "Play_SE_InGame_SuperChat",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_SE\\Play_SE_InGame_SuperChat",
+      "GUID": "{69FA3D15-CDA0-48F5-80E0-237C294351E8}",
+      "DurationType": "OneShot",
+      "DurationMin": "2.5726666",
+      "DurationMax": "2.5726666",
+      "MediaRefs": [
+       {
+        "Id": "968452513"
+       }
+      ]
+     },
+     {
+      "Id": "1151792820",
+      "Name": "Play_SE_Membership_Buy",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_SE\\Play_SE_Membership_Buy",
+      "GUID": "{3D643B4C-4BFF-40C4-98F0-3BAC19A7CDC5}",
+      "DurationType": "OneShot",
+      "DurationMin": "2.5726666",
+      "DurationMax": "2.5726666",
+      "MediaRefs": [
+       {
+        "Id": "1032628934"
+       }
+      ]
+     },
+     {
+      "Id": "4117880273",
+      "Name": "Play_SE_UI__BuyCancel",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_SE\\Play_SE_UI__BuyCancel",
+      "GUID": "{11A57DFC-B4D4-40F6-ACE6-4961144508B5}",
+      "DurationType": "OneShot",
+      "DurationMin": "2.5",
+      "DurationMax": "2.5",
+      "MediaRefs": [
+       {
+        "Id": "972730046"
+       }
+      ]
+     },
+     {
+      "Id": "168694649",
+      "Name": "Play_SE_UI_App_Tap",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_SE\\Play_SE_UI_App_Tap",
+      "GUID": "{966D6B0A-0648-43D9-80B3-8700B2F38C3F}",
+      "DurationType": "OneShot",
+      "DurationMin": "1.2073333",
+      "DurationMax": "1.2073333",
+      "MediaRefs": [
+       {
+        "Id": "226622669"
+       }
+      ]
+     },
+     {
+      "Id": "1260200520",
+      "Name": "Play_SE_UI_Cancel",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_SE\\Play_SE_UI_Cancel",
+      "GUID": "{FEC84706-D9B1-470C-A923-F1ECF80C2034}",
+      "DurationType": "OneShot",
+      "DurationMin": "2.5",
+      "DurationMax": "2.5",
+      "MediaRefs": [
+       {
+        "Id": "129021201"
+       }
+      ]
+     },
+     {
+      "Id": "1437232595",
+      "Name": "Play_SE_UI_Comment_Sort_Fail",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_SE\\Play_SE_UI_Comment_Sort_Fail",
+      "GUID": "{2514A1F7-9048-4A2B-AB51-1502DE201387}",
+      "DurationType": "OneShot",
+      "DurationMin": "1.2073333",
+      "DurationMax": "1.2073333",
+      "MediaRefs": [
+       {
+        "Id": "504822238"
+       }
+      ]
+     },
+     {
+      "Id": "3284458956",
+      "Name": "Play_SE_UI_Comment_Sort_Success",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_SE\\Play_SE_UI_Comment_Sort_Success",
+      "GUID": "{A330AE82-B913-4160-BC4D-39AAB664D3BE}",
+      "DurationType": "OneShot",
+      "DurationMin": "2.5726666",
+      "DurationMax": "2.5726666",
+      "MediaRefs": [
+       {
+        "Id": "373811146"
+       }
+      ]
+     },
+     {
+      "Id": "3341297941",
+      "Name": "Play_SE_UI_Game_Start",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_SE\\Play_SE_UI_Game_Start",
+      "GUID": "{951BC35C-51D2-45CC-A101-77A90119EFB2}",
+      "DurationType": "OneShot",
+      "DurationMin": "5.3033333",
+      "DurationMax": "5.3033333",
+      "MediaRefs": [
+       {
+        "Id": "1063780524"
+       }
+      ]
+     },
+     {
+      "Id": "329688140",
+      "Name": "Play_SE_UI_heavy_OK",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_SE\\Play_SE_UI_heavy_OK",
+      "GUID": "{F76656AE-B9AA-4B47-9047-8D583D5618DD}",
+      "DurationType": "OneShot",
+      "DurationMin": "2.5726666",
+      "DurationMax": "2.5726666",
+      "MediaRefs": [
+       {
+        "Id": "95939637"
+       }
+      ]
+     },
+     {
+      "Id": "2216475119",
+      "Name": "Play_SE_UI_light_OK",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_SE\\Play_SE_UI_light_OK",
+      "GUID": "{7BA17B8B-B08E-4C65-A12F-9B4F34E77D14}",
+      "DurationType": "OneShot",
+      "DurationMin": "1.5",
+      "DurationMax": "1.5",
+      "MediaRefs": [
+       {
+        "Id": "343977037"
+       }
+      ]
+     },
+     {
+      "Id": "2664541043",
+      "Name": "Play_SE_UI_Shop_Buy",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_SE\\Play_SE_UI_Shop_Buy",
+      "GUID": "{EFDE6569-15A1-4143-AB1B-34E5F2A90D6E}",
+      "DurationType": "OneShot",
+      "DurationMin": "2.5",
+      "DurationMax": "2.5",
+      "MediaRefs": [
+       {
+        "Id": "234751331"
+       }
+      ]
+     },
+     {
+      "Id": "3495291992",
+      "Name": "Resume_Music_Dress_up",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music_Event\\Pause-Resume_Music\\Resume_Music_Dress_up",
+      "GUID": "{B320F09E-936B-4AB8-8F7A-16A34BDA42CF}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0",
+      "MediaRefs": [
+       {
+        "Id": "487963818"
+       }
+      ]
+     },
+     {
+      "Id": "3879594178",
+      "Name": "Resume_Music_Ending",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music_Event\\Pause-Resume_Music\\Resume_Music_Ending",
+      "GUID": "{7A8E7784-4073-4BF2-BB73-EF6330AEEB34}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0",
+      "MediaRefs": [
+       {
+        "Id": "335505970"
+       }
+      ]
+     },
+     {
+      "Id": "1189013674",
+      "Name": "Resume_Music_Home",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music_Event\\Pause-Resume_Music\\Resume_Music_Home",
+      "GUID": "{6477E323-C62E-4390-9564-1474E90041CA}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0",
+      "MediaRefs": [
+       {
+        "Id": "148723661"
+       }
+      ]
+     },
+     {
+      "Id": "1059710860",
+      "Name": "Resume_Music_InGame",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music_Event\\Pause-Resume_Music\\Resume_Music_InGame",
+      "GUID": "{D0E30C5D-2A10-4724-A24E-7C5035F31718}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0",
+      "MediaRefs": [
+       {
+        "Id": "177247442"
+       }
+      ]
+     },
+     {
+      "Id": "1593343107",
+      "Name": "Resume_Music_Shop",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music_Event\\Pause-Resume_Music\\Resume_Music_Shop",
+      "GUID": "{3B99F542-A6B5-4FA6-BDF3-6DEF67994C99}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0",
+      "MediaRefs": [
+       {
+        "Id": "744591510"
+       }
+      ]
+     },
+     {
+      "Id": "3025838403",
+      "Name": "Resume_Music_Title",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music_Event\\Pause-Resume_Music\\Resume_Music_Title",
+      "GUID": "{90B63467-AE19-4581-BECA-25614B4E4E6A}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0",
+      "MediaRefs": [
+       {
+        "Id": "88081043"
+       }
+      ]
+     },
+     {
+      "Id": "1349091839",
+      "Name": "Stop_Music_Dress_up",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music_Event\\Stop_Music\\Stop_Music_Dress_up",
+      "GUID": "{8D442237-3A76-43E2-9526-C8F8D17A73E4}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0",
+      "MediaRefs": [
+       {
+        "Id": "487963818"
+       }
+      ]
+     },
+     {
+      "Id": "4186588453",
+      "Name": "Stop_Music_Ending",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music_Event\\Stop_Music\\Stop_Music_Ending",
+      "GUID": "{424832D3-9417-4C91-B7DB-35ADDC7AB9CC}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0",
+      "MediaRefs": [
+       {
+        "Id": "335505970"
+       }
+      ]
+     },
+     {
+      "Id": "1831996345",
+      "Name": "Stop_Music_Home",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music_Event\\Stop_Music\\Stop_Music_Home",
+      "GUID": "{B23F0D57-2EAE-4594-AD8F-85835B2B8E3D}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0",
+      "MediaRefs": [
+       {
+        "Id": "148723661"
+       }
+      ]
+     },
+     {
+      "Id": "555622955",
+      "Name": "Stop_Music_InGame",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music_Event\\Stop_Music\\Stop_Music_InGame",
+      "GUID": "{DED5B3DA-0A79-4598-ACD2-AF63B04B7B0C}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0",
+      "MediaRefs": [
+       {
+        "Id": "177247442"
+       }
+      ]
+     },
+     {
+      "Id": "3951622848",
+      "Name": "Stop_Music_Shop",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music_Event\\Stop_Music\\Stop_Music_Shop",
+      "GUID": "{55C43DF4-1E4A-4040-8C90-3152A2C680BB}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0",
+      "MediaRefs": [
+       {
+        "Id": "744591510"
+       }
+      ]
+     },
+     {
+      "Id": "3717731566",
+      "Name": "Stop_Music_Title",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music_Event\\Stop_Music\\Stop_Music_Title",
+      "GUID": "{41AD28D6-6EF2-42CB-9932-6A89607C4228}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0",
+      "MediaRefs": [
+       {
+        "Id": "88081043"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{E49612DE-42BB-F58A-DCF8-0F8F38C05C41}"
+ }
+}
