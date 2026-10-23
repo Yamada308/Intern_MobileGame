@@ -8,7 +8,6 @@ public class ChangeScene : MonoBehaviour
 
     private void Awake()
     {
-
         //シングルトンインスタンスを設定
         Instance = this;
     }
