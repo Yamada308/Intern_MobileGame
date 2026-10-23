@@ -197,7 +197,7 @@
 											</PropertyList>
 											<ReferenceList>
 												<Reference Name="Target">
-													<ObjectRef Name="Music_InGame" ID="{8DDF6A8A-0BBC-4574-94D4-2E6B960721EF}" WorkUnitID="{236AA59B-F561-429A-AB7E-B07E86B235CB}"/>
+													<ObjectRef Name="Music_InGames" ID="{8DDF6A8A-0BBC-4574-94D4-2E6B960721EF}" WorkUnitID="{236AA59B-F561-429A-AB7E-B07E86B235CB}"/>
 												</Reference>
 											</ReferenceList>
 										</Action>
@@ -287,7 +287,7 @@
 											</PropertyList>
 											<ReferenceList>
 												<Reference Name="Target">
-													<ObjectRef Name="Music_InGame" ID="{8DDF6A8A-0BBC-4574-94D4-2E6B960721EF}" WorkUnitID="{236AA59B-F561-429A-AB7E-B07E86B235CB}"/>
+													<ObjectRef Name="Music_InGames" ID="{8DDF6A8A-0BBC-4574-94D4-2E6B960721EF}" WorkUnitID="{236AA59B-F561-429A-AB7E-B07E86B235CB}"/>
 												</Reference>
 											</ReferenceList>
 										</Action>
@@ -365,7 +365,7 @@
 										<Action Name="" ID="{CAF0D25A-5F72-4ED4-B678-A30E3181A834}" ShortID="606969809">
 											<ReferenceList>
 												<Reference Name="Target">
-													<ObjectRef Name="Music_InGame" ID="{8DDF6A8A-0BBC-4574-94D4-2E6B960721EF}" WorkUnitID="{236AA59B-F561-429A-AB7E-B07E86B235CB}"/>
+													<ObjectRef Name="Music_InGames" ID="{8DDF6A8A-0BBC-4574-94D4-2E6B960721EF}" WorkUnitID="{236AA59B-F561-429A-AB7E-B07E86B235CB}"/>
 												</Reference>
 											</ReferenceList>
 										</Action>
@@ -451,7 +451,7 @@
 											</PropertyList>
 											<ReferenceList>
 												<Reference Name="Target">
-													<ObjectRef Name="Music_InGame" ID="{8DDF6A8A-0BBC-4574-94D4-2E6B960721EF}" WorkUnitID="{236AA59B-F561-429A-AB7E-B07E86B235CB}"/>
+													<ObjectRef Name="Music_InGames" ID="{8DDF6A8A-0BBC-4574-94D4-2E6B960721EF}" WorkUnitID="{236AA59B-F561-429A-AB7E-B07E86B235CB}"/>
 												</Reference>
 											</ReferenceList>
 										</Action>

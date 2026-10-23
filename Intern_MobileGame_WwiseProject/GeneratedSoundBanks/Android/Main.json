@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{DB5967B5-BD9C-4DCD-985E-16E859B14114}",
     "Language": "SFX",
-    "Hash": "{A7430CEF-ADF5-799F-B255-078B5FB5C89A}",
+    "Hash": "{F20B359A-AF0B-7582-00FC-46284F27F151}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Main",
     "ShortName": "Main",
     "Path": "Main.bnk",
@@ -48,14 +48,6 @@
       "CachePath": "0B/{0BF0DDAA-BDC5-DFE2-1A66-843563ACC323}.wem"
      },
      {
-      "Id": "177247442",
-      "Language": "SFX",
-      "Streaming": "false",
-      "Location": "Memory",
-      "ShortName": "InGame.wav",
-      "CachePath": "D7/{D76CD477-7694-6AA7-BDAC-8B25394E096C}.wem"
-     },
-     {
       "Id": "226622669",
       "Language": "SFX",
       "Streaming": "false",
@@ -70,6 +62,14 @@
       "Location": "Memory",
       "ShortName": "SE_UI_Shop_Buy.wav",
       "CachePath": "2F/{2FAA8F2A-4DBB-F24F-C2EA-3CF6419BF58E}.wem"
+     },
+     {
+      "Id": "248145726",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "InGame-Pre.wav",
+      "CachePath": "7F/{7FB306CD-37FE-E3C0-4A8A-2AA163956E3A}.wem"
      },
      {
       "Id": "257182196",
@@ -120,12 +120,28 @@
       "CachePath": "47/{47B8A5E1-2985-8AB1-1BE3-414392517E17}.wem"
      },
      {
+      "Id": "663247200",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "InGame3.wav",
+      "CachePath": "00/{0008F723-916D-D0A6-C85B-2C14C90434AB}.wem"
+     },
+     {
       "Id": "744591510",
       "Language": "SFX",
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "Shop.wav",
       "CachePath": "FE/{FE4CC0CF-C0FB-2475-BC1C-C3D324E1EF60}.wem"
+     },
+     {
+      "Id": "786205999",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Result.wav",
+      "CachePath": "69/{69089944-C3C0-916A-CD1D-1F1376FF2C07}.wem"
      },
      {
       "Id": "968452513",
@@ -217,7 +233,13 @@
       "DurationMax": "0",
       "MediaRefs": [
        {
-        "Id": "177247442"
+        "Id": "248145726"
+       },
+       {
+        "Id": "663247200"
+       },
+       {
+        "Id": "786205999"
        }
       ]
      },
@@ -292,12 +314,16 @@
       "Name": "Play_Music_InGame",
       "ObjectPath": "\\Events\\Default Work Unit\\Music_Event\\Play_Music\\Play_Music_InGame",
       "GUID": "{8E089E5A-8636-4C8D-9A67-A675F99E6494}",
-      "DurationType": "OneShot",
-      "DurationMin": "106.39131",
-      "DurationMax": "106.39131",
+      "DurationType": "Infinite",
       "MediaRefs": [
        {
-        "Id": "177247442"
+        "Id": "248145726"
+       },
+       {
+        "Id": "663247200"
+       },
+       {
+        "Id": "786205999"
        }
       ]
      },
@@ -549,7 +575,13 @@
       "DurationMax": "0",
       "MediaRefs": [
        {
-        "Id": "177247442"
+        "Id": "248145726"
+       },
+       {
+        "Id": "663247200"
+       },
+       {
+        "Id": "786205999"
        }
       ]
      },
@@ -639,7 +671,13 @@
       "DurationMax": "0",
       "MediaRefs": [
        {
-        "Id": "177247442"
+        "Id": "248145726"
+       },
+       {
+        "Id": "663247200"
+       },
+       {
+        "Id": "786205999"
        }
       ]
      },
@@ -676,6 +714,6 @@
     ]
    }
   ],
-  "FileHash": "{E49612DE-42BB-F58A-DCF8-0F8F38C05C41}"
+  "FileHash": "{2AE8A658-6D1D-A0AF-AC3D-E3A8DF859BEC}"
  }
 }
