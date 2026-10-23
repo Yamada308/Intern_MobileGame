@@ -762,11 +762,11 @@ MonoBehaviour:
   bgmVolumeRtpc:
     idInternal: 0
     valueGuidInternal: 
-    WwiseObjectReference: {fileID: 0}
+    WwiseObjectReference: {fileID: 11400000, guid: a9ba4a119480e0c499ebf3d9d4bae46d, type: 2}
   seVolumeRtpc:
     idInternal: 0
     valueGuidInternal: 
-    WwiseObjectReference: {fileID: 0}
+    WwiseObjectReference: {fileID: 11400000, guid: 9d3170f36e66acb468c5dc3d0c5f054e, type: 2}
 --- !u!4 &1495203736
 Transform:
   m_ObjectHideFlags: 0
