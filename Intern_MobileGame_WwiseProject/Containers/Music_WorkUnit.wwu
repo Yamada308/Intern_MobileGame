@@ -522,6 +522,44 @@
 											</MediaIDList>
 										</AudioFileSource>
 									</ChildrenList>
+									<StateInfo>
+										<StateGroupList>
+											<StateGroupInfo>
+												<StateGroupRef Name="InGame_Sequence" ID="{5A197A56-5A48-4CE8-A944-9A5D354BB15E}"/>
+												<StateGroupInfo Name="" ID="{FA747D91-8F89-4FB4-A516-4493BDAD0247}" ShortID="736207256">
+													<PropertyList>
+														<Property Name="MusicSyncType" Type="int32" Value="5"/>
+													</PropertyList>
+												</StateGroupInfo>
+											</StateGroupInfo>
+										</StateGroupList>
+										<CustomStateList>
+											<CustomState>
+												<StateRef Name="Sequence_60" ID="{4FDD3A66-2FC1-4544-9A48-5C71991DE12D}"/>
+												<CustomState Name="" ID="{7C6CD1A3-3CC3-4158-98A5-809DF0173726}" ShortID="279253370">
+													<PropertyList>
+														<Property Name="Volume" Type="Real64" Value="-108"/>
+													</PropertyList>
+												</CustomState>
+											</CustomState>
+											<CustomState>
+												<StateRef Name="Sequence_Normal" ID="{629B0D09-CA84-467A-888B-D058862951D5}"/>
+												<CustomState Name="" ID="{17B9DDD9-D2CB-4C23-8678-3E6D82E74328}" ShortID="754949124"/>
+											</CustomState>
+											<CustomState>
+												<StateRef Name="None" ID="{447BF343-0A20-48EB-9A38-175126E79388}"/>
+												<CustomState Name="" ID="{EBE1CA14-DBE0-4829-B116-A5D2245D52C7}" ShortID="1067278220"/>
+											</CustomState>
+											<CustomState>
+												<StateRef Name="Sequence_30" ID="{EB7A1C30-2B24-4C26-B65E-B0E04E3C8A03}"/>
+												<CustomState Name="" ID="{9E9EC2F2-0AB7-4B17-965D-D994890FDDBF}" ShortID="575157333">
+													<PropertyList>
+														<Property Name="Volume" Type="Real64" Value="-108"/>
+													</PropertyList>
+												</CustomState>
+											</CustomState>
+										</CustomStateList>
+									</StateInfo>
 									<ObjectLists>
 										<ObjectList Name="Sequences">
 											<MusicTrackSequence Name="" ID="{B3C5E482-62D6-434A-928D-2A47025758A8}">
@@ -541,6 +579,180 @@
 										</ObjectList>
 									</ObjectLists>
 								</MusicTrack>
+								<MusicTrack Name="InGame3_30" ID="{B806B3AE-0ECC-4EBE-A2DE-139F7CC3A0FD}" ShortID="795907746">
+									<ReferenceList>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
+										</Reference>
+										<Reference Name="TransitionRoot">
+											<Custom>
+												<MusicTransition Name="Root" ID="{1E7A35E5-86AC-4F43-A9E2-DEF98DE9F1C9}">
+													<PropertyList>
+														<Property Name="IsFolder" Type="bool" Value="True"/>
+													</PropertyList>
+													<TransitionInfo/>
+												</MusicTransition>
+											</Custom>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="InGame3_30" ID="{4F409818-E143-4B8D-A57B-531EE0163E8A}">
+											<Language>SFX</Language>
+											<AudioFile>InGame3_30.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="300365671"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<StateInfo>
+										<StateGroupList>
+											<StateGroupInfo>
+												<StateGroupRef Name="InGame_Sequence" ID="{5A197A56-5A48-4CE8-A944-9A5D354BB15E}"/>
+												<StateGroupInfo Name="" ID="{A905DDC6-CA27-421A-8AA0-CA4A629B3161}" ShortID="542469978">
+													<PropertyList>
+														<Property Name="MusicSyncType" Type="int32" Value="5"/>
+													</PropertyList>
+												</StateGroupInfo>
+											</StateGroupInfo>
+										</StateGroupList>
+										<CustomStateList>
+											<CustomState>
+												<StateRef Name="Sequence_60" ID="{4FDD3A66-2FC1-4544-9A48-5C71991DE12D}"/>
+												<CustomState Name="" ID="{544B5126-CCF4-40EF-AB64-0926C22D468D}" ShortID="730374879">
+													<PropertyList>
+														<Property Name="Volume" Type="Real64" Value="-108"/>
+													</PropertyList>
+												</CustomState>
+											</CustomState>
+											<CustomState>
+												<StateRef Name="Sequence_Normal" ID="{629B0D09-CA84-467A-888B-D058862951D5}"/>
+												<CustomState Name="" ID="{3971720A-B0B8-4B99-B260-62432E9BA176}" ShortID="868869681">
+													<PropertyList>
+														<Property Name="Volume" Type="Real64" Value="-108"/>
+													</PropertyList>
+												</CustomState>
+											</CustomState>
+											<CustomState>
+												<StateRef Name="None" ID="{447BF343-0A20-48EB-9A38-175126E79388}"/>
+												<CustomState Name="" ID="{DD71CC78-B80F-45D9-BF52-604CC5880706}" ShortID="919971255">
+													<PropertyList>
+														<Property Name="Volume" Type="Real64" Value="-108"/>
+													</PropertyList>
+												</CustomState>
+											</CustomState>
+											<CustomState>
+												<StateRef Name="Sequence_30" ID="{EB7A1C30-2B24-4C26-B65E-B0E04E3C8A03}"/>
+												<CustomState Name="" ID="{A79FAB75-9700-4B0C-AEBA-873DD41518E9}" ShortID="415423228"/>
+											</CustomState>
+										</CustomStateList>
+									</StateInfo>
+									<ObjectLists>
+										<ObjectList Name="Sequences">
+											<MusicTrackSequence Name="" ID="{B4938A20-9246-4868-9E9A-6603766AE5F8}">
+												<ObjectLists>
+													<ObjectList Name="Clips">
+														<MusicClip Name="InGame3_30" ID="{4F32AB35-3FE1-477D-BD4E-367C0AA88928}">
+															<PropertyList>
+																<Property Name="EndTrimOffset" Type="Real64" Value="61231.3125"/>
+																<Property Name="FadeInMode" Type="int16" Value="0"/>
+																<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																<Property Name="PlayAt" Type="Real64" Value="31807.2289156627"/>
+															</PropertyList>
+															<AudioSourceRef Name="InGame3_30" ID="{4F409818-E143-4B8D-A57B-531EE0163E8A}"/>
+														</MusicClip>
+													</ObjectList>
+												</ObjectLists>
+											</MusicTrackSequence>
+										</ObjectList>
+									</ObjectLists>
+								</MusicTrack>
+								<MusicTrack Name="InGame3_60" ID="{C9294206-9503-4071-89D4-0EBCB7C272E2}" ShortID="280054632">
+									<ReferenceList>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
+										</Reference>
+										<Reference Name="TransitionRoot">
+											<Custom>
+												<MusicTransition Name="Root" ID="{90B081EA-7358-4CE6-96CA-9EFF7DA5FEB3}">
+													<PropertyList>
+														<Property Name="IsFolder" Type="bool" Value="True"/>
+													</PropertyList>
+													<TransitionInfo/>
+												</MusicTransition>
+											</Custom>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="InGame3_60" ID="{8AFF46FE-A521-423A-8576-6654BCD46654}">
+											<Language>SFX</Language>
+											<AudioFile>InGame3_60.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="169580903"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<StateInfo>
+										<StateGroupList>
+											<StateGroupInfo>
+												<StateGroupRef Name="InGame_Sequence" ID="{5A197A56-5A48-4CE8-A944-9A5D354BB15E}"/>
+												<StateGroupInfo Name="" ID="{CD5D6390-0432-44DB-8B72-D956949FA87A}" ShortID="912438795">
+													<PropertyList>
+														<Property Name="MusicSyncType" Type="int32" Value="5"/>
+													</PropertyList>
+												</StateGroupInfo>
+											</StateGroupInfo>
+										</StateGroupList>
+										<CustomStateList>
+											<CustomState>
+												<StateRef Name="Sequence_60" ID="{4FDD3A66-2FC1-4544-9A48-5C71991DE12D}"/>
+												<CustomState Name="" ID="{7AFD95F7-49B1-4BB5-B010-412C45DA9DAC}" ShortID="934689484"/>
+											</CustomState>
+											<CustomState>
+												<StateRef Name="Sequence_Normal" ID="{629B0D09-CA84-467A-888B-D058862951D5}"/>
+												<CustomState Name="" ID="{65357A75-89D1-4E29-B2C2-3BAEFF207526}" ShortID="293473266">
+													<PropertyList>
+														<Property Name="Volume" Type="Real64" Value="-108"/>
+													</PropertyList>
+												</CustomState>
+											</CustomState>
+											<CustomState>
+												<StateRef Name="None" ID="{447BF343-0A20-48EB-9A38-175126E79388}"/>
+												<CustomState Name="" ID="{8A61EA71-A40E-4B92-A133-FDB3E1FAE321}" ShortID="259578292">
+													<PropertyList>
+														<Property Name="Volume" Type="Real64" Value="-108"/>
+													</PropertyList>
+												</CustomState>
+											</CustomState>
+											<CustomState>
+												<StateRef Name="Sequence_30" ID="{EB7A1C30-2B24-4C26-B65E-B0E04E3C8A03}"/>
+												<CustomState Name="" ID="{C69090ED-98D8-4629-ACBA-2770811BE203}" ShortID="1064633">
+													<PropertyList>
+														<Property Name="Volume" Type="Real64" Value="-108"/>
+													</PropertyList>
+												</CustomState>
+											</CustomState>
+										</CustomStateList>
+									</StateInfo>
+									<ObjectLists>
+										<ObjectList Name="Sequences">
+											<MusicTrackSequence Name="" ID="{C70305FA-5A5E-431F-9B8D-51BA3F434654}">
+												<ObjectLists>
+													<ObjectList Name="Clips">
+														<MusicClip Name="InGame3_60" ID="{4FDB040D-929A-4626-B84E-69B138F5A583}">
+															<PropertyList>
+																<Property Name="EndTrimOffset" Type="Real64" Value="24367.3125"/>
+																<Property Name="FadeInMode" Type="int16" Value="0"/>
+																<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																<Property Name="PlayAt" Type="Real64" Value="68674.6987951807"/>
+															</PropertyList>
+															<AudioSourceRef Name="InGame3_60" ID="{8AFF46FE-A521-423A-8576-6654BCD46654}"/>
+														</MusicClip>
+													</ObjectList>
+												</ObjectLists>
+											</MusicTrackSequence>
+										</ObjectList>
+									</ObjectLists>
+								</MusicTrack>
 							</ChildrenList>
 							<ObjectLists>
 								<ObjectList Name="Cues">
@@ -549,6 +761,23 @@
 										<PropertyList>
 											<Property Name="CueType" Type="int16" Value="1"/>
 											<Property Name="TimeMs" Type="Real64" Value="92530.1204819277"/>
+										</PropertyList>
+									</MusicCue>
+									<MusicCue Name="Ingame3_60Cue" ID="{560868E2-9479-4E50-9EB4-93F1864ED05B}">
+										<PropertyList>
+											<Property Name="CueType" Type="int16" Value="2"/>
+											<Property Name="TimeMs" Type="Real64" Value="68674.6987951807"/>
+										</PropertyList>
+									</MusicCue>
+									<MusicCue Name="Ingame3_30Cue" ID="{06ED6A5C-9D72-4CF2-AF3C-9DBB7C73CBDF}">
+										<PropertyList>
+											<Property Name="CueType" Type="int16" Value="2"/>
+											<Property Name="TimeMs" Type="Real64" Value="31807.2289156627"/>
+										</PropertyList>
+									</MusicCue>
+									<MusicCue Name="InGame3_00Cue" ID="{4588F494-93C5-4AD1-B9C8-CCE59B127A58}">
+										<PropertyList>
+											<Property Name="CueType" Type="int16" Value="2"/>
 										</PropertyList>
 									</MusicCue>
 								</ObjectList>

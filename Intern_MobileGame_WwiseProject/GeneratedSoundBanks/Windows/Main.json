@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{DB5967B5-BD9C-4DCD-985E-16E859B14114}",
     "Language": "SFX",
-    "Hash": "{F20B359A-AF0B-7582-00FC-46284F27F151}",
+    "Hash": "{AFB31E90-55FF-924F-6AB6-C931AE475B4A}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Main",
     "ShortName": "Main",
     "Path": "Main.bnk",
@@ -48,6 +48,14 @@
       "CachePath": "0B/{0BF0DDAA-BDC5-DFE2-1A66-843563ACC323}.wem"
      },
      {
+      "Id": "169580903",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "InGame3_60.wav",
+      "CachePath": "9B/{9BD58AE6-D3B2-074E-520E-F886D1609BC9}.wem"
+     },
+     {
       "Id": "226622669",
       "Language": "SFX",
       "Streaming": "false",
@@ -78,6 +86,14 @@
       "Location": "Memory",
       "ShortName": "SE_Hingle_fade_Fail.wav",
       "CachePath": "0D/{0DF483AF-7A6E-6A0B-F345-B773E94525F1}.wem"
+     },
+     {
+      "Id": "300365671",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "InGame3_30.wav",
+      "CachePath": "76/{76F431F0-6087-E4D6-89D5-9A41E28A0DE8}.wem"
      },
      {
       "Id": "335505970",
@@ -233,7 +249,13 @@
       "DurationMax": "0",
       "MediaRefs": [
        {
+        "Id": "169580903"
+       },
+       {
         "Id": "248145726"
+       },
+       {
+        "Id": "300365671"
        },
        {
         "Id": "663247200"
@@ -317,7 +339,13 @@
       "DurationType": "Infinite",
       "MediaRefs": [
        {
+        "Id": "169580903"
+       },
+       {
         "Id": "248145726"
+       },
+       {
+        "Id": "300365671"
        },
        {
         "Id": "663247200"
@@ -575,7 +603,13 @@
       "DurationMax": "0",
       "MediaRefs": [
        {
+        "Id": "169580903"
+       },
+       {
         "Id": "248145726"
+       },
+       {
+        "Id": "300365671"
        },
        {
         "Id": "663247200"
@@ -671,7 +705,13 @@
       "DurationMax": "0",
       "MediaRefs": [
        {
+        "Id": "169580903"
+       },
+       {
         "Id": "248145726"
+       },
+       {
+        "Id": "300365671"
        },
        {
         "Id": "663247200"
@@ -714,6 +754,6 @@
     ]
    }
   ],
-  "FileHash": "{3842E931-9C51-3B9F-D139-00AA947F6A4C}"
+  "FileHash": "{BB62C7B3-3462-A271-5C2B-A85F1EA5E21F}"
  }
 }

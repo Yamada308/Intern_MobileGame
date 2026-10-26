@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{701ECBBD-9C7B-4030-8CDB-749EE5D1C7B9}",
     "Language": "SFX",
-    "Hash": "{9FE48E0A-4474-C2A5-1545-A91577C043C9}",
+    "Hash": "{9D3CB63E-8A14-9272-BF97-5C535284459F}",
     "ObjectPath": "Init",
     "ShortName": "Init",
     "Path": "Init.bnk",
@@ -67,9 +67,43 @@
       "ObjectPath": "\\Game Parameters\\Default Work Unit\\SEVolume",
       "GUID": "{E43D02E3-5838-410B-AA88-5A09E2934860}"
      }
+    ],
+    "StateGroups": [
+     {
+      "Id": "1928787110",
+      "Name": "InGame_Sequence",
+      "ObjectPath": "\\States\\Default Work Unit\\InGame_Sequence",
+      "GUID": "{5A197A56-5A48-4CE8-A944-9A5D354BB15E}",
+      "States": [
+       {
+        "Id": "748895195",
+        "Name": "None",
+        "ObjectPath": "\\States\\Default Work Unit\\InGame_Sequence\\None",
+        "GUID": "{447BF343-0A20-48EB-9A38-175126E79388}"
+       },
+       {
+        "Id": "1601676008",
+        "Name": "Sequence_30",
+        "ObjectPath": "\\States\\Default Work Unit\\InGame_Sequence\\Sequence_30",
+        "GUID": "{EB7A1C30-2B24-4C26-B65E-B0E04E3C8A03}"
+       },
+       {
+        "Id": "1685564039",
+        "Name": "Sequence_60",
+        "ObjectPath": "\\States\\Default Work Unit\\InGame_Sequence\\Sequence_60",
+        "GUID": "{4FDD3A66-2FC1-4544-9A48-5C71991DE12D}"
+       },
+       {
+        "Id": "4141556140",
+        "Name": "Sequence_Normal",
+        "ObjectPath": "\\States\\Default Work Unit\\InGame_Sequence\\Sequence_Normal",
+        "GUID": "{629B0D09-CA84-467A-888B-D058862951D5}"
+       }
+      ]
+     }
     ]
    }
   ],
-  "FileHash": "{2614CA7B-3645-C1EF-1A28-66F2642961E2}"
+  "FileHash": "{2FF8C371-BDDF-9775-6F91-0CDD9686408F}"
  }
 }
