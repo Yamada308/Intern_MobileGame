@@ -1,3 +1,12 @@
+State Group	ID	Name			Wwise Object Path	Notes
+	1928787110	InGame_Sequence			\Default Work Unit\InGame_Sequence	
+
+State	ID	Name	State Group			Notes
+	748895195	None	InGame_Sequence			
+	1601676008	Sequence_30	InGame_Sequence			
+	1685564039	Sequence_60	InGame_Sequence			
+	4141556140	Sequence_Normal	InGame_Sequence			
+
 Game Parameter	ID	Name			Wwise Object Path	Notes
 	3043206523	BGMVolume			\Default Work Unit\BGMVolume	
 	3362400191	SEVolume			\Default Work Unit\SEVolume	

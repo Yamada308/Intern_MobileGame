@@ -51,6 +51,23 @@ namespace AK
         static const AkUniqueID STOP_MUSIC_TITLE = 3717731566U;
     } // namespace EVENTS
 
+    namespace STATES
+    {
+        namespace INGAME_SEQUENCE
+        {
+            static const AkUniqueID GROUP = 1928787110U;
+
+            namespace STATE
+            {
+                static const AkUniqueID NONE = 748895195U;
+                static const AkUniqueID SEQUENCE_30 = 1601676008U;
+                static const AkUniqueID SEQUENCE_60 = 1685564039U;
+                static const AkUniqueID SEQUENCE_NORMAL = 4141556140U;
+            } // namespace STATE
+        } // namespace INGAME_SEQUENCE
+
+    } // namespace STATES
+
     namespace GAME_PARAMETERS
     {
         static const AkUniqueID BGMVOLUME = 3043206523U;
