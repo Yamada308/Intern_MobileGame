@@ -1336,7 +1336,7 @@ MonoBehaviour:
   clickSE:
     idInternal: 0
     valueGuidInternal: 
-    WwiseObjectReference: {fileID: 11400000, guid: 108dab8037287b449bce23475bb20356, type: 2}
+    WwiseObjectReference: {fileID: 11400000, guid: 5cf0e833c7dc4344099456d06741cc24, type: 2}
 --- !u!1 &2099769979
 GameObject:
   m_ObjectHideFlags: 0

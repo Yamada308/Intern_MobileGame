@@ -42,7 +42,7 @@ public class MoneyText : MonoBehaviour
     {
         if (text != null && MoneyManager.Instance != null)
         {
-            text.text = $"{MoneyManager.Instance.Money:N0}‰~";
+            text.text = $"{MoneyManager.Instance.Money:N0}";
 
         }
 
