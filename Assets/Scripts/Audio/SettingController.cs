@@ -26,8 +26,8 @@ public class SettingController : MonoBehaviour
         if(audio != null)
         {
             //スライダーを今の音量の位置に合わせる
-            BGMSlider.SetValueWithoutNotify(audio.BGMVolume);
-            SESlider.SetValueWithoutNotify(audio.SEVolume);
+            BGMSlider.SetValueWithoutNotify(Mathf.Lerp(BGMSlider.minValue,BGMSlider.maxValue,audio.BGMVolume));
+            SESlider.SetValueWithoutNotify(Mathf.Lerp(SESlider.minValue,SESlider.maxValue,audio.SEVolume));
         }
 
         //スライダーを動かすたびにAudiomanagerに音量を渡す
@@ -35,7 +35,8 @@ public class SettingController : MonoBehaviour
         {
             if (AudioManager.Instance != null)
             {
-                AudioManager.Instance.SetBGMVolume(v);
+                float normalized = Mathf.InverseLerp(BGMSlider.minValue, BGMSlider.maxValue, v);
+                AudioManager.Instance.SetBGMVolume(normalized);
             }
         });
 
@@ -43,7 +44,8 @@ public class SettingController : MonoBehaviour
         {
             if (AudioManager.Instance != null)
             {
-                AudioManager.Instance.SetSEVolume(v);
+                float normalized = Mathf.InverseLerp(SESlider.minValue,SESlider.maxValue, v);
+                AudioManager.Instance.SetSEVolume(normalized);
             }
         });
 
