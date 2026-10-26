@@ -12,6 +12,9 @@ public class BuyItemCount : MonoBehaviour
     [SerializeField][Header("長押しと判定されるまでの待ち時間（秒）")] private float autoRepeatDelay = 0.3f; // 
     [SerializeField][Header("長押し中の増減スピード（秒）")] private float autoRepeatRate = 0.001f;  // 
 
+    [SerializeField] private PlaySE addPlaySE;
+    [SerializeField] private PlaySE minusPlaySE;
+
     // 長押し判定のためのタイマーと状態管理
     private float addTimer = 0.0f;
     private float minusTimer = 0.0f;
@@ -44,6 +47,7 @@ public class BuyItemCount : MonoBehaviour
             if (addTimer >= autoRepeatDelay)
             {
                 AddBuyItemCount();
+                addPlaySE.Play();
                 addTimer = 0.0f;
                 addTimer -= autoRepeatRate - autoRepeatDelay; // 次の移動までの間隔を作る
             }
@@ -56,6 +60,7 @@ public class BuyItemCount : MonoBehaviour
             if (minusTimer >= autoRepeatDelay)
             {
                 MinusBuyItemCount();
+                minusPlaySE.Play();
                 minusTimer = 0.0f;
                 minusTimer -= autoRepeatRate - autoRepeatDelay; // 次の移動までの間隔を作る
             }

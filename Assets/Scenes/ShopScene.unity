@@ -11568,6 +11568,8 @@ MonoBehaviour:
   itemBuyButton: {fileID: 1417694552}
   autoRepeatDelay: 0.3
   autoRepeatRate: 0.001
+  addPlaySE: {fileID: 1471702469}
+  minusPlaySE: {fileID: 906416680}
 --- !u!1 &1870900460
 GameObject:
   m_ObjectHideFlags: 0
