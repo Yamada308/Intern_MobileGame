@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{DB5967B5-BD9C-4DCD-985E-16E859B14114}",
     "Language": "SFX",
-    "Hash": "{AFB31E90-55FF-924F-6AB6-C931AE475B4A}",
+    "Hash": "{9B3BF6DA-7148-9741-906D-0957382D637B}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Main",
     "ShortName": "Main",
     "Path": "Main.bnk",
@@ -54,6 +54,14 @@
       "Location": "Memory",
       "ShortName": "InGame3_60.wav",
       "CachePath": "9B/{9BD58AE6-D3B2-074E-520E-F886D1609BC9}.wem"
+     },
+     {
+      "Id": "169696124",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SE_Shop_Tab.wav",
+      "CachePath": "EB/{EB001117-1FC8-375E-C81A-36F425B49AE4}.wem"
      },
      {
       "Id": "226622669",
@@ -134,6 +142,14 @@
       "Location": "Memory",
       "ShortName": "SE_UI_Comment_Sort_Fail.wav",
       "CachePath": "47/{47B8A5E1-2985-8AB1-1BE3-414392517E17}.wem"
+     },
+     {
+      "Id": "656208715",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SE_InGame_NormalChat.wav",
+      "CachePath": "44/{44F1F386-2C0A-EE0C-F921-D5954D5687D1}.wem"
      },
      {
       "Id": "663247200",
@@ -394,6 +410,20 @@
       ]
      },
      {
+      "Id": "4093580850",
+      "Name": "Play_SE_InGame_NormalChat",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_SE\\Play_SE_InGame_NormalChat",
+      "GUID": "{1F50E32B-A76B-4D06-9586-88CD9DBDFABB}",
+      "DurationType": "OneShot",
+      "DurationMin": "1.2563334",
+      "DurationMax": "1.2563334",
+      "MediaRefs": [
+       {
+        "Id": "656208715"
+       }
+      ]
+     },
+     {
       "Id": "1361527580",
       "Name": "Play_SE_InGame_SuperChat",
       "ObjectPath": "\\Events\\Default Work Unit\\Play_SE\\Play_SE_InGame_SuperChat",
@@ -418,6 +448,20 @@
       "MediaRefs": [
        {
         "Id": "1032628934"
+       }
+      ]
+     },
+     {
+      "Id": "2501608917",
+      "Name": "Play_SE_Shop_Tab",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_SE\\Play_SE_Shop_Tab",
+      "GUID": "{6E819ACC-BBBA-4809-8455-0DECE2969CFD}",
+      "DurationType": "OneShot",
+      "DurationMin": "1.2563334",
+      "DurationMax": "1.2563334",
+      "MediaRefs": [
+       {
+        "Id": "169696124"
        }
       ]
      },
@@ -754,6 +798,6 @@
     ]
    }
   ],
-  "FileHash": "{D44EB16B-450A-47D8-5924-9F1E93938D03}"
+  "FileHash": "{9A105AA4-725C-E955-D548-6A392C2209B4}"
  }
 }
