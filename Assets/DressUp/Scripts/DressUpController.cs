@@ -22,6 +22,7 @@ public class DressUpController : MonoBehaviour
     [Header("デフォルトの配信画面")]
     [SerializeField] string defaultScreenName = "デフォルト";
     [SerializeField] Sprite defaultScreenIcon;
+    [SerializeField] ScrollRect equippedScroll;
 
     //ボタン関連
     [SerializeField] GameObject[] tabNormalObjects;
@@ -121,6 +122,13 @@ public class DressUpController : MonoBehaviour
 
         UpdateTabVisual(tabIndex);
         Refresh();
+
+        //右のリストを右上へ戻す(切り替えた時途中の位置から開始しないよう)
+        if(equippedScroll != null)
+        {
+            LayoutRebuilder.ForceRebuildLayoutImmediate(equippedScroll.content);
+            equippedScroll.verticalNormalizedPosition = 1f;
+        }
     }
 
     void OnChanged()
