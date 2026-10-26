@@ -8641,6 +8641,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 300688669}
     m_Modifications:
+    - target: {fileID: 392263940668251942, guid: 0d01ac0cb3502d044b195a9c51f98a3d, type: 3}
+      propertyPath: m_Name
+      value: BackTitle
+      objectReference: {fileID: 0}
     - target: {fileID: 399283194470694528, guid: 0d01ac0cb3502d044b195a9c51f98a3d, type: 3}
       propertyPath: m_Color.a
       value: 0
@@ -8825,6 +8829,10 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_ObjectArgumentAssemblyTypeName
       value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
+    - target: {fileID: 5076141205525675250, guid: 0d01ac0cb3502d044b195a9c51f98a3d, type: 3}
+      propertyPath: m_Name
+      value: BGM_Txt
+      objectReference: {fileID: 0}
     - target: {fileID: 6597173817525194159, guid: 0d01ac0cb3502d044b195a9c51f98a3d, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -8832,6 +8840,14 @@ PrefabInstance:
     - target: {fileID: 6700446842594929577, guid: 0d01ac0cb3502d044b195a9c51f98a3d, type: 3}
       propertyPath: m_Name
       value: Setting
+      objectReference: {fileID: 0}
+    - target: {fileID: 7336787950532192162, guid: 0d01ac0cb3502d044b195a9c51f98a3d, type: 3}
+      propertyPath: m_Name
+      value: SE_Txt
+      objectReference: {fileID: 0}
+    - target: {fileID: 7536904109288640366, guid: 0d01ac0cb3502d044b195a9c51f98a3d, type: 3}
+      propertyPath: m_Name
+      value: Setting_pinkBar
       objectReference: {fileID: 0}
     - target: {fileID: 8055789705178669082, guid: 0d01ac0cb3502d044b195a9c51f98a3d, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
@@ -8872,6 +8888,10 @@ PrefabInstance:
     - target: {fileID: 8055789705178669082, guid: 0d01ac0cb3502d044b195a9c51f98a3d, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_ObjectArgumentAssemblyTypeName
       value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 8588473216649451665, guid: 0d01ac0cb3502d044b195a9c51f98a3d, type: 3}
+      propertyPath: m_Name
+      value: Setting_Txt
       objectReference: {fileID: 0}
     - target: {fileID: 8950687232044982553, guid: 0d01ac0cb3502d044b195a9c51f98a3d, type: 3}
       propertyPath: m_AnchorMax.y
