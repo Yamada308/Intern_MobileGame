@@ -26,8 +26,10 @@ namespace AK
         static const AkUniqueID PLAY_MUSIC_SHOP = 689815390U;
         static const AkUniqueID PLAY_MUSIC_TITLE = 1121121824U;
         static const AkUniqueID PLAY_SE_HINGLE_FADE_FAIL = 1346180692U;
+        static const AkUniqueID PLAY_SE_INGAME_NORMALCHAT = 4093580850U;
         static const AkUniqueID PLAY_SE_INGAME_SUPERCHAT = 1361527580U;
         static const AkUniqueID PLAY_SE_MEMBERSHIP_BUY = 1151792820U;
+        static const AkUniqueID PLAY_SE_SHOP_TAB = 2501608917U;
         static const AkUniqueID PLAY_SE_UI__BUYCANCEL = 4117880273U;
         static const AkUniqueID PLAY_SE_UI_APP_TAP = 168694649U;
         static const AkUniqueID PLAY_SE_UI_CANCEL = 1260200520U;

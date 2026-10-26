@@ -137,6 +137,28 @@
 								</Action>
 							</ChildrenList>
 						</Event>
+						<Event Name="Play_SE_Shop_Tab" ID="{6E819ACC-BBBA-4809-8455-0DECE2969CFD}">
+							<ChildrenList>
+								<Action Name="" ID="{B2DF9B3E-B575-4C19-BBCE-6E6790A14FA1}" ShortID="136498922">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SE_Shop_Tab" ID="{B95763C4-932D-466A-8B6E-51D190E24793}" WorkUnitID="{55DC8E68-5C55-4D5E-8435-CB1A2A560F5C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_SE_InGame_NormalChat" ID="{1F50E32B-A76B-4D06-9586-88CD9DBDFABB}">
+							<ChildrenList>
+								<Action Name="" ID="{C443BF97-4C42-4039-9ED6-AF48352C2792}" ShortID="196087156">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SE_InGame_NormalChat" ID="{6991B197-12D3-43D0-AB82-2FBB81A6C195}" WorkUnitID="{55DC8E68-5C55-4D5E-8435-CB1A2A560F5C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
 					</ChildrenList>
 				</Folder>
 				<Folder Name="Music_Event" ID="{85BFD17D-EF8B-4129-B102-FAFB019ADD2C}" ShortID="254064332">
