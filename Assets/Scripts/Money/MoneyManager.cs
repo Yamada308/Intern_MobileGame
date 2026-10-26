@@ -103,6 +103,8 @@ public class MoneyManager : MonoBehaviour
         //イベントに登録しているリスナーへ新しい所持金を通知する
         OnMoneyChanged?.Invoke(Money);
 
+        MoneyText.Instance.UpdateMoneyText();
+
         //データを保存する
         PlayerSaveDataManager.Instance.Save();
     }

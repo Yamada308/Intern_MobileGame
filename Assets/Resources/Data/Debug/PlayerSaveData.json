@@ -1,10 +1,7 @@
 {
     "version": 1,
-    "money": 224766804,
+    "money": 4860000,
     "membershipRank": 3,
-    "unlockedRanks": [
-        2,
-        3
-    ],
-    "lastRank": "A"
+    "unlockedRanks": [],
+    "lastRank": ""
 }

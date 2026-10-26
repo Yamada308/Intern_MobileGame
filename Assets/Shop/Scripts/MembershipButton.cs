@@ -13,6 +13,9 @@ public class MembershipButton : MonoBehaviour
     public void OnMembershipButton()
     {
         membershipByButton.SetMembershipRankType(membershipRankType);
+
+
+
         // ポップアップを開く
         popupManager.OpenPopup();
     }
