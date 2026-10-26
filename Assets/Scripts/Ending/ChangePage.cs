@@ -1,5 +1,5 @@
+using System.Collections;
 using UnityEngine;
-using UnityEngine.EventSystems;
 
 public class ChangePage : MonoBehaviour
 {
@@ -11,8 +11,17 @@ public class ChangePage : MonoBehaviour
     int currentPage = 0;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    IEnumerator Start()
     {
+        // P‚Ì‘JˆÚ‚ğ‘Ò‚Â
+        while (SceneTransition.IsBusy)
+        {
+            yield return null;
+        }
+
+        // ˆê”‹ó‚¯‚é
+        yield return new WaitForSeconds(0.7f);
+
         currentPage = 0;
         EndingManager.Instance.UpdateEndingType();
         PageChange();

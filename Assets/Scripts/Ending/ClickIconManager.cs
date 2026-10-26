@@ -14,8 +14,17 @@ public class ClickIconManager : MonoBehaviour
     private Vector2 initialPosition; // Å‰‚ÌˆÊ’u‚ğ‹L‰¯‚·‚é•Ï”
     private Coroutine floatingCoroutine;
 
-    void Start()
+    IEnumerator Start()
     {
+        // P‚Ì‘JˆÚ‚ğ‘Ò‚Â
+        while (SceneTransition.IsBusy)
+        {
+            yield return null;
+        }
+
+        // ˆê”‹ó‚¯‚é
+        yield return new WaitForSeconds(0.8f);
+
         // clickIcon‚ªw’è‚³‚ê‚Ä‚¢‚éê‡‚Í‚»‚ÌRectTransform‚ğæ“¾‚·‚é
         if (clickIcon != null)
         {
