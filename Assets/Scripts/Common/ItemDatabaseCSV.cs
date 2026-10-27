@@ -111,7 +111,7 @@ public class ItemDatabaseCSV : MonoBehaviour
                 iconAssetsPass = values[7], // 服の場合に表示するアイコン画像
                 itemRank = System.Enum.TryParse(values[8], true, out MembershipRankType rankType)   // メンバーシップランクを取得
                            ? rankType : MembershipRankType.NotRank,
-                clothesDownAssetsPass = values.Length > 7 ? values[9] : string.Empty,    // 6番目が存在する場合のみ読み込むほかの項目を追加する場合一番最後に
+                clothesDownAssetsPass = values.Length > 9 ? values[9] : string.Empty,    // 6番目が存在する場合のみ読み込むほかの項目を追加する場合一番最後に
 
             };
             
