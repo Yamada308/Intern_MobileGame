@@ -58,6 +58,10 @@ public class DressUpController : MonoBehaviour
     };
 
 
+    // そのカテゴリのデフォルト衣装(所持リストから探す)
+    ItemData FindDefault(ItemCategory cat) =>
+        owned.Find(x => x.category == cat && OutFitSaveStore.IsDefaultItem(x.id));
+
     bool IsEquipped(ItemData item)
     {
         var worn = state.Get(item.category);
@@ -83,6 +87,7 @@ public class DressUpController : MonoBehaviour
             }
         }
 
+        FillDefaults();
         state.Changed += OnChanged;
 
         //最初はキャラ着せ替え
@@ -171,14 +176,13 @@ public class DressUpController : MonoBehaviour
             // 着ている服を、頭・服・ズボンの固定位置で出す(着ていない場所は空欄)
             var slots = CharacterCategories.Select(cat => state.Get(cat)).ToList();
 
-
-
             equippedList.Show(slots, item =>
             {
-                //脱げるのはアくセのみ
-                if (RemovableCategory.Contains(item.category))
+                if (RemovableCategory.Contains(item.category) && !OutFitSaveStore.IsDefaultItem(item.id))
                 {
-                    state.Unequip(item.category);
+                    var d = FindDefault(item.category);
+                    if (d != null) state.Equip(d);          // デフォルトに戻す
+                    else state.Unequip(item.category);
                 }
             }, equippedFrames);
 
@@ -204,6 +208,18 @@ public class DressUpController : MonoBehaviour
             {
                 tabSelectedObjects[i].SetActive(selected);
             }
+        }
+    }
+
+    // 頭・服・ズボンが空のところに、デフォルトを着せる
+    void FillDefaults()
+    {
+        foreach (var cat in CharacterCategories)
+        {
+            if (state.Get(cat) != null) continue;
+
+            var d = FindDefault(cat);
+            if (d != null) state.Equip(d);
         }
     }
 

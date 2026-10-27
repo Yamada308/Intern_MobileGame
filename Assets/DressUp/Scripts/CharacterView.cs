@@ -1,27 +1,93 @@
+using System.Collections.Generic;
+using System.Linq;
 using UnityEngine;
-using UnityEngine.UI; 
+using UnityEngine.UI;
 
 //キャラクター表示
 public class CharacterView : MonoBehaviour
 {
+    [Header("デフォルト表示(指定カテゴリの画像を全部重ねる)")]
+    [SerializeField] RectTransform defaultLayerRoot;   // キャラ全体にストレッチした空のオブジェクト
+    [SerializeField] ItemCategory defaultCategory = ItemCategory.talk;
+    [SerializeField] bool showOnlyWhenNothingEquipped = true;
+
+    [Header("着せ替え")]
     [SerializeField] Image headpieceImage;
     [SerializeField] Image clothesImage;
     [SerializeField] Image pantsImage;
-
     [SerializeField] Image clothesLayerImage;
+
+    bool defaultBuilt;
+    static bool IsDefault(ItemData item) =>
+        item != null && OutFitSaveStore.IsDefaultItem(item.id);
 
     public void Refresh(EquipState state)
     {
-        Apply(headpieceImage, state.Get(ItemCategory.Headpiece));
-
+        var head = state.Get(ItemCategory.Headpiece);
         var clothes = state.Get(ItemCategory.Clothes);
-        Apply(clothesImage, clothes);
-        ApplyLayer(clothesLayerImage, clothes);
+        var pants = state.Get(ItemCategory.Pants);
 
-        Apply(pantsImage, state.Get(ItemCategory.Pants));
+        // 全部デフォルト(or 未装備)ならtalk画像を出す
+        bool allDefault = (head == null || IsDefault(head))
+                       && (clothes == null || IsDefault(clothes))
+                       && (pants == null || IsDefault(pants));
+        RefreshDefaultLayers(allDefault);
+
+        // デフォルトアイテム自体の画像は貼らない
+        var shownHead = IsDefault(head) ? null : head;
+        var shownClothes = IsDefault(clothes) ? null : clothes;
+        var shownPants = IsDefault(pants) ? null : pants;
+
+        Apply(headpieceImage, shownHead);
+        Apply(clothesImage, shownClothes);
+        ApplyLayer(clothesLayerImage, shownClothes);
+        Apply(pantsImage, shownPants);
     }
 
-    void Apply(Image img, ItemData item)
+    void RefreshDefaultLayers(bool allDefault)
+    {
+        if (defaultLayerRoot == null) return;
+
+        BuildDefaultLayers();
+        defaultLayerRoot.gameObject.SetActive(!showOnlyWhenNothingEquipped || allDefault);
+    }
+
+    // 指定カテゴリの画像を、ID順に全部Imageとして作る(最初の1回だけ)
+    void BuildDefaultLayers()
+    {
+        if (defaultBuilt) return;
+
+        var db = ItemDatabaseCSV.Instance;
+        if (db == null)
+        {
+            Debug.LogWarning("ItemDatabaseCSV がありません");
+            return; // 次のRefreshでまた試す
+        }
+
+        defaultBuilt = true;
+
+        // IDが小さいものが奥、大きいものが手前になる
+        foreach (int id in db.GetItemsByCategory(defaultCategory).OrderBy(x => x))
+        {
+            var sprite = ItemSpriteLoader.Load(db.GetItem(id));
+            if (sprite == null) continue;
+
+            var go = new GameObject($"Default_{id}", typeof(RectTransform), typeof(Image));
+            var rt = (RectTransform)go.transform;
+            rt.SetParent(defaultLayerRoot, false);
+            rt.anchorMin = Vector2.zero;
+            rt.anchorMax = Vector2.one;
+            rt.offsetMin = Vector2.zero;
+            rt.offsetMax = Vector2.zero;
+
+            var img = go.GetComponent<Image>();
+            img.sprite = sprite;
+            img.preserveAspect = true;
+            img.raycastTarget = false;
+        }
+    }
+
+void Apply(Image img, ItemData item)
     {
         // 何も着ていないカテゴリは非表示
         if (item == null)

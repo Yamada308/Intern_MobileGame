@@ -34,7 +34,9 @@ public class OutFitSaveData
 //読み書きを担当する(オブジェクトには就けない！)
 public class OutFitSaveStore
 {
-    public static readonly int[] DefaultItemIDs = { 4, 5, 6 };
+    public static readonly int[] DefaultItemIDs = {  };
+
+    public static bool IsDefaultItem(int id) => Array.IndexOf(DefaultItemIDs, id) >= 0;
 
     // 保存場所
     //  ・エディタ:Assets/Resources/Data/OutFitData.json(手で編集できる)
