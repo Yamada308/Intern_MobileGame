@@ -26,7 +26,9 @@ public class SwipeableRow : MonoBehaviour, IBeginDragHandler, IDragHandler, IEnd
     [SerializeField] Graphic tintTarget;   // 色を変える対象(行の背景Image)
 
     [Header("判定")]
-    [SerializeField, Range(0.1f, 0.9f)] float threshold = 0.3f; // 行の幅の何割動かしたら確定か
+    [SerializeField, Range(0.05f, 0.9f)] float commitRatio = 0.15f;   // 行の幅の何割動かしたら確定か(小さいほど、軽いスワイプで確定する)
+    [SerializeField] bool commitWhileDragging = true;                 // ON: 指を離さなくても、動かした量に届いた瞬間に確定する(リズムゲーは、この瞬間が判定の時刻になる)
+    [SerializeField, Range(1f, 5f)] float horizontalBias = 2f;        // 横スワイプとみなしやすさ。2 = 横の動きが縦の半分以上あれば横(ナナメでも横スワイプになる)
     [SerializeField] float tiltDegrees = 6f;                    // 動かしたときの傾き(最大)
 
     [Header("色")]
@@ -98,7 +100,9 @@ public class SwipeableRow : MonoBehaviour, IBeginDragHandler, IDragHandler, IEnd
 
     public void OnBeginDrag(PointerEventData e)
     {
-        bool horizontal = Mathf.Abs(e.delta.x) > Mathf.Abs(e.delta.y);
+        // 最初の1コマだけでなく、押してからここまでの動きの合計で、横か縦かを決める
+        Vector2 moved = e.position - e.pressPosition;
+        bool horizontal = Mathf.Abs(moved.x) * horizontalBias >= Mathf.Abs(moved.y);
 
         // スワイプできない行・確定済み・縦方向のドラッグは、ScrollRect に任せる
         if (!canSwipe || finished || !horizontal)
@@ -133,6 +137,15 @@ public class SwipeableRow : MonoBehaviour, IBeginDragHandler, IDragHandler, IEnd
         // 画面ピクセル → キャンバス単位
         offset += e.delta.x / rootCanvas.scaleFactor;
         Apply();
+
+        // 指を離すのを待たずに、動かした量に届いたら確定する
+        if (commitWhileDragging && Mathf.Abs(offset) >= Width() * commitRatio)
+        {
+            dragging = false;
+            SwipeDirection dir = SwipeDirection.Left;
+            if (offset > 0f) dir = SwipeDirection.Right;
+            Finish(dir);
+        }
     }
 
     public void OnEndDrag(PointerEventData e)
@@ -146,7 +159,7 @@ public class SwipeableRow : MonoBehaviour, IBeginDragHandler, IDragHandler, IEnd
         if (!dragging) return;
         dragging = false;
 
-        float limit = Width() * threshold;
+        float limit = Width() * commitRatio;
         if (Mathf.Abs(offset) >= limit)
         {
             SwipeDirection dir = SwipeDirection.Left;
@@ -232,7 +245,7 @@ public class SwipeableRow : MonoBehaviour, IBeginDragHandler, IDragHandler, IEnd
 
         if (tintTarget && !finished)
         {
-            float progress = Mathf.Clamp01(Mathf.Abs(offset) / (Width() * threshold));
+            float progress = Mathf.Clamp01(Mathf.Abs(offset) / (Width() * commitRatio));
             Color target = rightTint;
             if (offset < 0f) target = leftTint;
             tintTarget.color = Color.Lerp(originalTint, target, progress);

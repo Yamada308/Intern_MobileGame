@@ -21,6 +21,7 @@ public class GaugeSequenceView : MonoBehaviour
     Sprite[] frames;
     bool active;
     bool reversed;
+    bool laidOut;   // 枠の大きさが決まって、絵の大きさを計算できたか(それまでは、絵を出さない)
     int beats;
     Vector2 laidOutSize = new Vector2(-1f, -1f);
 
@@ -75,7 +76,9 @@ public class GaugeSequenceView : MonoBehaviour
         EnsureImage();
         image.color = style.arrowSeqColor;
         image.sprite = frames[0];
-        image.enabled = true;
+        image.enabled = false;   // 枠の大きさが決まるまで出さない(出すと、一瞬、元の大きさで出てしまう)
+        laidOut = false;
+        laidOutSize = new Vector2(-1f, -1f);
         Layout();
     }
 
@@ -95,11 +98,12 @@ public class GaugeSequenceView : MonoBehaviour
         go.transform.SetParent(transform, false);
         image = go.GetComponent<Image>();
         image.raycastTarget = false;
+        image.enabled = false;
     }
 
     void Update()
     {
-        if (!active || gauge == null || image == null) return;
+        if (!active || gauge == null || image == null || !laidOut) return;
 
         BeatGauge.GaugeState state = gauge.State;
         if (state != BeatGauge.GaugeState.Charging && state != BeatGauge.GaugeState.Filled) return;   // 灰色・スワイプ後は止める
@@ -139,6 +143,13 @@ public class GaugeSequenceView : MonoBehaviour
     void Layout()
     {
         laidOutSize = area.rect.size;
+        if (laidOutSize.x <= 1f || laidOutSize.y <= 1f)
+        {
+            // まだ枠の大きさが決まっていない。決まったら、LateUpdate がもう一度ここへ来る
+            laidOut = false;
+            image.enabled = false;
+            return;
+        }
         if (frames == null || frames.Length == 0 || frames[0] == null) return;
 
         Rect sprite = frames[0].rect;
@@ -184,5 +195,8 @@ public class GaugeSequenceView : MonoBehaviour
             r.localScale = Vector3.one;
             r.anchoredPosition = new Vector2(-artRight * imageWidth, y);
         }
+
+        laidOut = true;
+        image.enabled = true;
     }
 }
