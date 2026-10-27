@@ -7,6 +7,7 @@ public class StageEntry
     public string id;               // ステージID(重複しない名前)
     public string name;             // 表示名
     public float duration = 60f;    // 制限時間(秒)
+    public string songId = "";      // 流す曲のID(SongCatalog に登録した曲。空なら、SongStarter の標準の曲)
     public float commentSpeed = 1f; // コメントの流れる速さの倍率(1 = ふつう、2 = 2倍)
     public float trollRate = 0.2f;  // 悪いコメント(troll)の割合(0〜1)
     public int correctPoint = 100;  // 正解の点数
