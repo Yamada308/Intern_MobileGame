@@ -6,16 +6,16 @@
             "name": "コーデ1",
             "items": [
                 {
-                    "category": "Headpiece",
-                    "itemID": 7
+                    "category": "talkHead",
+                    "itemID": 20
                 },
                 {
-                    "category": "Pants",
-                    "itemID": 9
+                    "category": "talkPants",
+                    "itemID": 21
                 },
                 {
-                    "category": "Clothes",
-                    "itemID": 8
+                    "category": "talkCloth",
+                    "itemID": 22
                 }
             ]
         }
