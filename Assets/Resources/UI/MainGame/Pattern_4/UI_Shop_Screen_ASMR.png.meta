@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 67ce42a211ab4ce4c81ac3219fb5dcf4
+guid: 7c7cd19af34a19444a6d35f684f2691e
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -7220531124257778994
-    second: UI_Shop_Screen_ASMR_0
+      213: 6976267107273128781
+    second: UI_Shop_Screen_ASMR 1_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -46,7 +46,7 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 2
+  spriteMode: 1
   spriteExtrude: 1
   spriteMeshType: 1
   alignment: 0
@@ -113,13 +113,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: UI_Shop_Screen_ASMR_0
+      name: UI_Shop_Screen_ASMR 1_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 272
-        height: 342
+        width: 2160
+        height: 2160
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -128,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: ec296f0d2358bcb90800000000000000
-      internalID: -7220531124257778994
+      spriteID: d4bb143e8fda0d060800000000000000
+      internalID: 6976267107273128781
       vertices: []
       indices: 
       edges: []
@@ -138,7 +138,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 5e97eb03825dee720800000000000000
     internalID: 0
     vertices: []
     indices: 
@@ -148,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      UI_Shop_Screen_ASMR_0: -7220531124257778994
+      UI_Shop_Screen_ASMR 1_0: 6976267107273128781
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
