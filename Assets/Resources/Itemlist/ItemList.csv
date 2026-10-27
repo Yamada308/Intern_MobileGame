@@ -1,14 +1,14 @@
 ﻿id(アイテムID),category(アイテムカテゴリー),name(アイテム名),explanation(アイテム説明),price(アイテムの値段),assets(アイテム画像等のパス。服の場合アップを入れる),itemBuyCountMax(購入できるアイテムの最大数),iconAssets(ショップなどのアイコンになる画像パス),clothesDownAssets(服のダウンを入れる。このカテゴリが一番最後になるようにする)
 0,NoData,No Data,No Data,0,ItemImages/Testpng/NoData,0,ItemImages/Testpng/NoData,ItemImages/Testpng/NoData
-1,headpiece,歌姫リボン,とっても大きな赤いリボン　よく目立つ！,1000000,UI/Character/Song/Song_Accessory,1,,
-2,clothes,歌姫トップス,アイドルみたいに華やかなフリルブラウス,1000000,UI/Character/Song/Song_WearUp,1,,UI/Character/Song/Song_WearDown
-3,pants,歌姫フリル,編み上げロングブーツとフリルなスカート,1000000,UI/Character/Song/Song_Pants,1,,
-4,headpiece,毒うさ人参ピン,毒ウサギの餌「毒ニンジン」を模した髪飾り,1000000,UI/Character/ASMR/ASMR_Accessory,1,,
-5,clothes,毒うさフーディー,毒ウサギの顔つきフーディー　かわいい,1000000,UI/Character/ASMR/ASMR_WearUp,1,,UI/Character/ASMR/ASMR_WearDown
-6,pants,毒うさスリッパ,毒ウサギの顔つきスリッパ　とってもかわいい,1000000,UI/Character/ASMR/ASMR_Pants,1,,
-7,headpiece,ゲームヘッドホン,猫耳キュートなヘッドホン　性能はそこそこ,1000000,UI/Character/Game/Game_Accessory,1,,
-8,clothes,ゲームパーカー,色鮮やかなパーカー　とっても軽い,1000000,UI/Character/Game/Game_WearUp,1,,UI/Character/Game/Game_WearDown
-9,pants,ゲームパンツ,おしゃれ模様のパンツ　履き心地抜群,1000000,UI/Character/Game/Game_Pants,1,UI/Character/Game/Game_Pants,
+1,headpiece,歌姫リボン,とっても大きな赤いリボン　よく目立つ！,1000000,UI/Character/Song/Song_Accessory,1,UI/DressIcon/UI_Shop_Song_Accessory,
+2,clothes,歌姫トップス,アイドルみたいに華やかなフリルブラウス,1000000,UI/Character/Song/Song_WearUp,1,ItemImages/Testpng/NoData,UI/Character/Song/Song_WearDown
+3,pants,歌姫フリル,編み上げロングブーツとフリルなスカート,1000000,UI/Character/Song/Song_Pants,1,ItemImages/Testpng/NoData,
+4,headpiece,毒うさ人参ピン,毒ウサギの餌「毒ニンジン」を模した髪飾り,1000000,UI/Character/ASMR/ASMR_Accessory,1,UI/DressIcon/UI_Shop_ASMR_Accessory,
+5,clothes,毒うさフーディー,毒ウサギの顔つきフーディー　かわいい,1000000,UI/Character/ASMR/ASMR_WearUp,1,ItemImages/Testpng/NoData,UI/Character/ASMR/ASMR_WearDown
+6,pants,毒うさスリッパ,毒ウサギの顔つきスリッパ　とってもかわいい,1000000,UI/Character/ASMR/ASMR_Pants,1,ItemImages/Testpng/NoData,
+7,headpiece,ゲームヘッドホン,猫耳キュートなヘッドホン　性能はそこそこ,1000000,UI/Character/Game/Game_Accessory,1,UI/DressIcon/UI_Shop_Game_Accessory,
+8,clothes,ゲームパーカー,色鮮やかなパーカー　とっても軽い,1000000,UI/Character/Game/Game_WearUp,1,UI/DressIcon/UI_Shop_Game_Wear,UI/Character/Game/Game_WearDown
+9,pants,ゲームパンツ,おしゃれ模様のパンツ　履き心地抜群,1000000,UI/Character/Game/Game_Pants,1,UI/DressIcon/UI_Shop_Game_Pants,
 10,goods,ぬい,夜になると動き出すというウワサが…,1000,UI/Common/Item/UI_Shop_Goods_Nui,999,UI/Common/Item/UI_Shop_Goods_Nui,
 11,goods,Tシャツ,暗闇で、顔が大きくピカッと光る！,10000,UI/Common/Item/UI_Shop_Goods_Tshirt,999,UI/Common/Item/UI_Shop_Goods_Tshirt,
 12,goods,ペンライト,応援にも、敵を倒すための武器にも使える,100000,UI/Common/Item/UI_Shop_Goods_Penlight,999,UI/Common/Item/UI_Shop_Goods_Penlight,
@@ -19,3 +19,6 @@
 17,screencustomization,歌枠っぽい壁紙,歌姫コーデをイメージした配信画面,1000000,UI/MainGame/Pattern_3/UI_Idle_Screen_Game,1,UI/MainGame/Pattern_3/UI_Idle_Screen_Game,
 18,screencustomization,毒うさっぽい壁紙,毒うさコーデをイメージした配信画面,1000000,UI/MainGame/Pattern_4/UI_Shop_Screen_ASMR,1,UI/MainGame/Pattern_4/UI_Shop_Screen_ASMR,
 19,screencustomization,ゲームっぽい壁紙,ゲームコーデをイメージした配信画面,1000000,UI/MainGame/Pattern_2/UI_Shop_Screen_Game,1,UI/MainGame/Pattern_2/UI_Shop_Screen_Game,
+20,talk,雑談の頭,デフォルトの頭,0,UI/Character/Talk/Talk_Accessory,0,UI/DressIcon/UI_Shop_Talk_Accessory,
+21,talk,雑談の服,デフォルトの服,0,UI/Character/Talk/Talk_WearUp,0,UI/DressIcon/UI_Shop_Talk_Wear,
+22,talk,雑談のパンツ,デフォルトのズボン,0,UI/Character/Talk/Talk_Pants,0,UI/DressIcon/UI_Shop_Talk_Pants,

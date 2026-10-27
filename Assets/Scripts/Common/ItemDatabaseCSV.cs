@@ -10,6 +10,7 @@ public enum ItemCategory
     Goods,      // グッズ
     ScreenCustomization,    // 画面着せ替え
     face,
+    talk,
     NonCategory,  // カテゴリなし
 }
 
@@ -107,7 +108,7 @@ public class ItemDatabaseCSV : MonoBehaviour
                 price = int.Parse(values[4]),   // intでアイテムの値段を取得
                 AssetsPass = values[5],     // アイテムの画像などのパスを取得
                 itemBuyCountMax = int.Parse(values[6]),
-                iconAssetsPass = values[5], // 服の場合に表示するアイコン画像
+                iconAssetsPass = values[7], // 服の場合に表示するアイコン画像
                 clothesDownAssetsPass = values.Length > 7 ? values[7] : string.Empty,    // 6番目が存在する場合のみ読み込むほかの項目を追加する場合一番最後に
 
             };

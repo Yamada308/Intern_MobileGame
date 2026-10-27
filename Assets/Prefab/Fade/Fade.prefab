@@ -192,4 +192,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Fade
   barrierPrefab: {fileID: 4953562893326120683}
   circlePrefab: {fileID: 4211889860006724519, guid: f54c11866a860964bba0c1a5fc03c36d, type: 3}
-  fadeTime: 0.5
+  fadeInTime: 0.75
+  fadeOutTime: 0.5
