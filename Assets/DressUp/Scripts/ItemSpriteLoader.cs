@@ -37,6 +37,11 @@ public class ItemSpriteLoader
     //“ñ–‡–Ú‚ÌƒŒƒCƒ„[‰æ‘œ‚ğ“Ç‚Ş
     public static Sprite LoadLayer(ItemData item)
     {
+        if(item == null || item.category != ItemCategory.Clothes)
+        {
+            return null;
+        }
+
         if(item == null || string.IsNullOrEmpty(item.clothesDownAssetsPass))
         {
             return null;
