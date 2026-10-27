@@ -30,7 +30,7 @@ public class CollectionSlot : MonoBehaviour
 
         //CSVのassetsPassをResourcesからの相対パスとして読む。
         // Resources.Loadは拡張子を付けると見つからないので外す
-        string path = Path.ChangeExtension(data.iconAssetsPass, null);
+        string path = Path.ChangeExtension(data.AssetsPass, null);
         Sprite sprite = Resources.Load<Sprite>(path);
 
         if (sprite != null)
@@ -39,7 +39,7 @@ public class CollectionSlot : MonoBehaviour
         }
         else
         {
-            Debug.LogWarning($"[CollectionSlot] 画像が見つかりません: {data.iconAssetsPass}");
+            Debug.LogWarning($"[CollectionSlot] 画像が見つかりません: {data.AssetsPass}");
         }
     }
 }
