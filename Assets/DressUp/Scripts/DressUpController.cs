@@ -1,6 +1,5 @@
 using System.Collections.Generic;
 using System.Linq;
-using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -30,7 +29,7 @@ public class DressUpController : MonoBehaviour
 
     [SerializeField] Sprite[] equippedFrames;
 
-    //モードごとに、リストへ出すカテゴリ
+    //キャラ着せ替えモードで出す枠(上から頭・服・ズボン)
     static readonly ItemCategory[] CharacterCategories =
     {
         ItemCategory.Headpiece,
@@ -51,20 +50,33 @@ public class DressUpController : MonoBehaviour
     List<ItemData> owned;
     readonly EquipState state = new();
 
-    //タップして脱げるカテゴリ
+    //タップして脱げる枠(脱ぐとデフォルトに戻る)
     static readonly ItemCategory[] RemovableCategory =
     {
         ItemCategory.Headpiece,
     };
 
+    // その枠のデフォルト衣装を所持リストから探す
+    ItemData FindDefault(ItemCategory slot) =>
+        owned.Find(x => CategoryUtil.ToSlot(x.category) == slot
+                        && OutFitSaveStore.IsDefaultItem(x.id));
 
-    // そのカテゴリのデフォルト衣装(所持リストから探す)
-    ItemData FindDefault(ItemCategory cat) =>
-        owned.Find(x => x.category == cat && OutFitSaveStore.IsDefaultItem(x.id));
+    // 頭・服・ズボンが空の枠に、デフォルトを着せる
+    void FillDefaults()
+    {
+        foreach (var slot in CharacterCategories)
+        {
+            if (state.Get(slot) != null) continue;
 
+            var d = FindDefault(slot);
+            if (d != null) state.Equip(d);
+        }
+    }
+
+    // そのアイテムを着ているか(枠で比べる)
     bool IsEquipped(ItemData item)
     {
-        var worn = state.Get(item.category);
+        var worn = state.Get(CategoryUtil.ToSlot(item.category));
         return worn != null && worn.id == item.id;
     }
 
@@ -72,7 +84,7 @@ public class DressUpController : MonoBehaviour
     {
         //データの窓口
         source = new CsvClothDataSource();
-        
+
         //所持している衣装を取得し、リストにして持っておく
         owned = source.GetOwnedItems().ToList();
 
@@ -87,7 +99,9 @@ public class DressUpController : MonoBehaviour
             }
         }
 
+        //空いている枠はデフォルトを着せる
         FillDefaults();
+
         state.Changed += OnChanged;
 
         //最初はキャラ着せ替え
@@ -103,24 +117,24 @@ public class DressUpController : MonoBehaviour
     //モードを切り替えて、画面を更新する
     void ApplyMode(int tabIndex)
     {
-       isStreamMode = tabIndex == 1;
+        isStreamMode = tabIndex == 1;
 
-        currentCategories = isStreamMode? StreamCategories : CharacterCategories;
+        currentCategories = isStreamMode ? StreamCategories : CharacterCategories;
 
         //左のプレビューを切り替える
-        if(characterPanel != null)
+        if (characterPanel != null)
         {
             characterPanel.SetActive(!isStreamMode);
         }
 
-        if(steamPanel != null)
+        if (steamPanel != null)
         {
             steamPanel.SetActive(isStreamMode);
         }
 
         //下のリストはキャラ着せ替えと同じ
-        //配信画面の着せ替えの時だけ位画像をかぶせる
-        if(ownedDim != null)
+        //配信画面の着せ替えの時だけ暗い画像をかぶせる
+        if (ownedDim != null)
         {
             ownedDim.SetActive(isStreamMode);
         }
@@ -129,7 +143,7 @@ public class DressUpController : MonoBehaviour
         Refresh();
 
         //右のリストを右上へ戻す(切り替えた時途中の位置から開始しないよう)
-        if(equippedScroll != null)
+        if (equippedScroll != null)
         {
             LayoutRebuilder.ForceRebuildLayoutImmediate(equippedScroll.content);
             equippedScroll.verticalNormalizedPosition = 1f;
@@ -151,13 +165,15 @@ public class DressUpController : MonoBehaviour
         character.Refresh(state);
         if (steamScreen != null) steamScreen.Refresh(state);
 
-        // 下のリストは両着せ替えでも、キャラの衣装を出す(配信画面モードでは暗い画像で使えない)
-        var characterOwned = owned.Where(x => CharacterCategories.Contains(x.category)).ToList();
+        // 下のリストは両モードでキャラの衣装を出す(配信画面モードでは暗い画像で使えない)
+        var characterOwned = owned
+            .Where(x => CharacterCategories.Contains(CategoryUtil.ToSlot(x.category)))
+            .ToList();
         ownedList.Show(characterOwned, item => state.Equip(item), isDimmed: IsEquipped);
 
         if (isStreamMode)
         {
-            //デフォルト
+            //デフォルトの配信画面
             var defaultEntry = new ManualEntry
             {
                 name = defaultScreenName,
@@ -165,27 +181,27 @@ public class DressUpController : MonoBehaviour
                 onClick = () => state.Unequip(ItemCategory.ScreenCustomization)
             };
 
-            Debug.Log("デフォルトの配信画面ボタンを出します");
-
-            //三パターンを出力 
+            //配信画面の一覧
             var ownedInMode = owned.Where(x => currentCategories.Contains(x.category)).ToList();
             equippedList.Show(ownedInMode, item => state.Equip(item), head: defaultEntry);
         }
         else
         {
             // 着ている服を、頭・服・ズボンの固定位置で出す(着ていない場所は空欄)
-            var slots = CharacterCategories.Select(cat => state.Get(cat)).ToList();
+            var slots = CharacterCategories.Select(slot => state.Get(slot)).ToList();
 
             equippedList.Show(slots, item =>
             {
-                if (RemovableCategory.Contains(item.category) && !OutFitSaveStore.IsDefaultItem(item.id))
+                var slot = CategoryUtil.ToSlot(item.category);
+
+                // デフォルト以外の頭だけ脱げる。脱ぐとデフォルトの頭に戻る
+                if (RemovableCategory.Contains(slot) && !OutFitSaveStore.IsDefaultItem(item.id))
                 {
-                    var d = FindDefault(item.category);
-                    if (d != null) state.Equip(d);          // デフォルトに戻す
-                    else state.Unequip(item.category);
+                    var d = FindDefault(slot);
+                    if (d != null) state.Equip(d);
+                    else state.Unequip(slot);
                 }
             }, equippedFrames);
-
         }
     }
 
@@ -210,17 +226,4 @@ public class DressUpController : MonoBehaviour
             }
         }
     }
-
-    // 頭・服・ズボンが空のところに、デフォルトを着せる
-    void FillDefaults()
-    {
-        foreach (var cat in CharacterCategories)
-        {
-            if (state.Get(cat) != null) continue;
-
-            var d = FindDefault(cat);
-            if (d != null) state.Equip(d);
-        }
-    }
-
 }

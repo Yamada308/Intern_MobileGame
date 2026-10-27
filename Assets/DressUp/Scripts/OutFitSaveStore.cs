@@ -34,7 +34,7 @@ public class OutFitSaveData
 //読み書きを担当する(オブジェクトには就けない！)
 public class OutFitSaveStore
 {
-    public static readonly int[] DefaultItemIDs = {  };
+    public static readonly int[] DefaultItemIDs = { 20,21,22 };
 
     public static bool IsDefaultItem(int id) => Array.IndexOf(DefaultItemIDs, id) >= 0;
 

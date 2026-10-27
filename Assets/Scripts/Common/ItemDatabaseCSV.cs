@@ -10,7 +10,9 @@ public enum ItemCategory
     Goods,      // グッズ
     ScreenCustomization,    // 画面着せ替え
     face,
-    talk,
+    talkHead,
+    talkPants,
+    talkCloth,
     NonCategory,  // カテゴリなし
 }
 
