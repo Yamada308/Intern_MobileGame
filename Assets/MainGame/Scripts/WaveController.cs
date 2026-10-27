@@ -119,6 +119,11 @@ public class WaveController : MonoBehaviour
             item.gauge = row.GetComponentInChildren<BeatGauge>(true);
             items.Add(item);
 
+            // 出てくる短いアニメーション(上の行から順に、少しずつ遅れて出る)
+            RowEnter enter = row.GetComponent<RowEnter>();
+            if (enter == null) enter = row.gameObject.AddComponent<RowEnter>();
+            enter.Play(i);
+
             if (item.gauge == null)
             {
                 Debug.LogWarning("WaveController: ChatRow の Prefab に BeatGauge がありません。", row);

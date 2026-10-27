@@ -10,6 +10,7 @@ Library: D:\intern\Intern_MobileGame\Temp\BurstOutput\tempburstlibs\arm64-v8a\li
 --target-framework=NetFramework
 --generate-link-xml=Temp\burst.link.xml
 --temp-folder=D:\intern\Intern_MobileGame\Temp\Burst
+--debug=Full
 --key-folder=D:/intern/6000.3.25f1/Editor/Data/PlaybackEngines/AndroidPlayer
 --decode-folder=D:\intern\Intern_MobileGame\Library\Burst
 --output=D:\intern\Intern_MobileGame\Temp\BurstOutput\tempburstlibs\arm64-v8a\lib_burst_generated
@@ -128,6 +129,7 @@ Library: D:\intern\Intern_MobileGame\Temp\BurstOutput\tempburstlibs\arm64-v8a\li
 --float-mode=Fast
 --generate-link-xml=Temp\burst.link.xml
 --temp-folder=D:\intern\Intern_MobileGame\Temp\Burst
+--debug=Full
 --key-folder=D:/intern/6000.3.25f1/Editor/Data/PlaybackEngines/AndroidPlayer
 --decode-folder=D:\intern\Intern_MobileGame\Library\Burst
 --output=D:\intern\Intern_MobileGame\Temp\BurstOutput\tempburstlibs\arm64-v8a\lib_burst_generated
@@ -146,6 +148,7 @@ Library: D:\intern\Intern_MobileGame\Temp\BurstOutput\tempburstlibs\arm64-v8a\li
 --target-framework=NetFramework
 --generate-link-xml=Temp\burst.link.xml
 --temp-folder=D:\intern\Intern_MobileGame\Temp\Burst
+--debug=Full
 --key-folder=D:/intern/6000.3.25f1/Editor/Data/PlaybackEngines/AndroidPlayer
 --decode-folder=D:\intern\Intern_MobileGame\Library\Burst
 --output=D:\intern\Intern_MobileGame\Temp\BurstOutput\tempburstlibs\arm64-v8a\lib_burst_generated
