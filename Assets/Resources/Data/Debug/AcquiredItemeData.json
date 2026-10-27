@@ -3,6 +3,10 @@
         {
             "itemID": 1,
             "count": 1
+        },
+        {
+            "itemID": 7,
+            "count": 1
         }
     ]
 }

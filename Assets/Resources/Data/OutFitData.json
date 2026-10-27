@@ -7,19 +7,15 @@
             "items": [
                 {
                     "category": "Headpiece",
-                    "itemID": 4
-                },
-                {
-                    "category": "Clothes",
-                    "itemID": 8
+                    "itemID": 1
                 },
                 {
                     "category": "Pants",
                     "itemID": 6
                 },
                 {
-                    "category": "ScreenCustomization",
-                    "itemID": 30
+                    "category": "Clothes",
+                    "itemID": 5
                 }
             ]
         }
