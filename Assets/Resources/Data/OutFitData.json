@@ -10,16 +10,12 @@
                     "itemID": 1
                 },
                 {
-                    "category": "Clothes",
-                    "itemID": 2
-                },
-                {
                     "category": "Pants",
-                    "itemID": 3
+                    "itemID": 6
                 },
                 {
-                    "category": "ScreenCustomization",
-                    "itemID": 30
+                    "category": "Clothes",
+                    "itemID": 5
                 }
             ]
         }
