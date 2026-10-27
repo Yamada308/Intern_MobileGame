@@ -27,6 +27,22 @@ public class ChatTheme : ScriptableObject
     [SerializeField] DigitSet comboDigits;                    // コンボ数の数字 0〜9
     [SerializeField] MultiplierSpriteEntry[] multiplierSprites;   // 倍率ごとの画像(1, 1.5, 2, 3, 4)
 
+    [Header("拍ごとの演出(UI の縮みと波紋)")]
+    [SerializeField] BeatStyle beat = new BeatStyle();
+
+    [Header("スワイプの演出(梅花と風)")]
+    [SerializeField] SwipeEffectStyle swipeEffect = new SwipeEffectStyle();
+
+    public SwipeEffectStyle SwipeEffect
+    {
+        get { return swipeEffect; }
+    }
+
+    public BeatStyle Beat
+    {
+        get { return beat; }
+    }
+
     public DigitSet ScoreDigits
     {
         get { return scoreDigits; }

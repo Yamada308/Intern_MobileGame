@@ -38,18 +38,37 @@ public class CommentSpawner : MonoBehaviour
     /// 指定タグのコメントを1件流す(ゲームの出来事から呼べる)。例: PostComment("fail")
     public bool PostComment(string tag)
     {
+        return PostRow(tag) != null;
+    }
+
+    /// 指定タグのコメントを1件流して、その行を返す(流せなければ null)
+    public ChatRow PostRow(string tag)
+    {
         string text = database.PickText(tag);   // 指定タグのコメントから、直前と違うものを1つ選ぶ
         if (text == null)
         {
-            // 見つからなければfalse(タグの綴り違い・JSONへの追加忘れに気づけるよう警告を出す)
+            // 見つからなければnull(タグの綴り違い・JSONへの追加忘れに気づけるよう警告を出す)
             Debug.LogWarning("タグ「" + tag + "」のコメントが comments.json にありません");
-            return false;
+            return null;
         }
 
         ChatRow row = view.AddMessage(database.RandomUser(), text);
         ApplyStyle(row, tag);   // 今のテーマの見た目にする
         MakeSwipeable(row, tag);
-        return true;
+        return row;
+    }
+
+    /// 今のルール(悪いコメントの割合・雰囲気のタグ)で1件選んで流し、その行を返す(波の部品が、まとめて流すときに使う)
+    public ChatRow PostNext()
+    {
+        if (!database.IsReady) return null;
+
+        if (Random.value < CurrentTrollRate())
+        {
+            ChatRow troll = PostRow(trollTag);
+            if (troll != null) return troll;
+        }
+        return PostRow(mood.Tag);
     }
 
     /// JSONのスパチャから1件流す

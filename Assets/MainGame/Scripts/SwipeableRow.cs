@@ -40,6 +40,15 @@ public class SwipeableRow : MonoBehaviour, IBeginDragHandler, IDragHandler, IEnd
     /// この行のコメントのタグ(Setup で入る)
     public string Tag { get; private set; }
 
+    /// ON: スワイプで飛んで消えたあとも、行の場所をあけたまま残す(下の行が詰まらない)。波の担当が、入れ替えのときにまとめて消す
+    public bool KeepSlot { get; set; }
+
+    /// 今、横にずらしている量(キャンバス単位)。スワイプ前の本来の位置は、今の位置からこの量を引いた場所
+    public float SlideOffset
+    {
+        get { return offset; }
+    }
+
     /// スワイプが確定したときに呼ばれる
     public event Action<SwipeableRow, SwipeDirection> Swiped;
 
@@ -70,6 +79,12 @@ public class SwipeableRow : MonoBehaviour, IBeginDragHandler, IDragHandler, IEnd
     {
         leftTint = left;
         rightTint = right;
+    }
+
+    /// これ以上スワイプできないようにする(ゲージが放置されて、灰色になったときなど)
+    public void Lock()
+    {
+        canSwipe = false;
     }
 
     /// スワイプできる行にする。tag は判定に使う
@@ -171,6 +186,13 @@ public class SwipeableRow : MonoBehaviour, IBeginDragHandler, IDragHandler, IEnd
             group.alpha = 1f - k;
             Apply();
             yield return null;
+        }
+        if (KeepSlot)
+        {
+            // 見えなくするだけ。場所は残るので、他の行はその場から動かない
+            group.alpha = 0f;
+            group.blocksRaycasts = false;
+            yield break;
         }
         Destroy(gameObject); // 消えると、下の行が自動で詰まる
     }
