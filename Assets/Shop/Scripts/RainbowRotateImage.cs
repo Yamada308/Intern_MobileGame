@@ -12,8 +12,12 @@ public class RainbowRotateImage : MonoBehaviour
     public float collisionRadius = 100f;
 
     [Header("レインボーの設定")]
-    [SerializeField][Header("虹色がループするスピード")] private float rainbowSpeed = 0.5f; // ★ここで色変えスピードを調整できます！
-    [SerializeField][Header("一番最初の始まりの色")] private Color startColor = Color.red;    // ★ここで最初の色を選べます！
+    [SerializeField][Header("虹色がループするスピード")] private float rainbowSpeed = 0.5f; // ここで色変えスピードを調整できる
+    [SerializeField][Header("一番最初の始まりの色")] private Color startColor = Color.red;    // ここで最初の色を選べる
+
+    [Header("パステル調の調整")]
+    /*[SerializeField, Range(0f, 1f)][Header("彩度（低いほどパステル調・淡くなる）")]*/ private float pastelSaturation = 0.2f;
+    /*[SerializeField, Range(0f, 1f)][Header("明度（高いほど明るくなる）")]*/ private float pastelBrightness = 0.96f;
 
     private RectTransform rectTransform;
     private RectTransform parentRect;
@@ -51,7 +55,8 @@ public class RainbowRotateImage : MonoBehaviour
         Color.RGBToHSV(startColor, out hueCount, out float S, out float V);
 
         // 初期の位置に色を即座に反映する
-        targetImage.color = Color.HSVToRGB(hueCount, 1.0f, 1.0f);
+        // 彩度を 0.4 に下げてパステル調に、明度を 0.95 にして明るくする
+        targetImage.color = Color.HSVToRGB(hueCount, pastelSaturation, pastelBrightness);
 
         // 初期移動方向をランダムな角度に設定
         float randomAngle = Random.Range(0f, 360f);
@@ -97,7 +102,7 @@ public class RainbowRotateImage : MonoBehaviour
         }
 
         // HSVからRGBに変換してImageに反映
-        targetImage.color = Color.HSVToRGB(hueCount, 1.0f, 1.0f);
+        targetImage.color = Color.HSVToRGB(hueCount, pastelSaturation, pastelBrightness);
     }
 
     /// <summary>

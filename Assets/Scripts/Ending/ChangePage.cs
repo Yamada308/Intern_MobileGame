@@ -23,7 +23,7 @@ public class ChangePage : MonoBehaviour
         yield return new WaitForSeconds(0.7f);
 
         currentPage = 0;
-        EndingManager.Instance.UpdateEndingType();
+        
         PageChange();
     }
 

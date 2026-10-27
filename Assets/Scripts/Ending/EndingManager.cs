@@ -1,7 +1,6 @@
 using System.Collections.Generic;
-using System.Linq;
 using UnityEngine;
-using UnityEngine.Rendering.Universal;
+using UnityEngine.UI;
 
 public enum EndingType
 {
@@ -15,6 +14,11 @@ public class EndingManager : MonoBehaviour
 {
     public static EndingManager Instance { get; private set; }
 
+    [SerializeField][Header("エンディングの画像を表示するイメージ")] private Image itemImage;
+
+    [SerializeField][Header("トゥルーの画像")] private Sprite trueSprite;
+    [SerializeField][Header("ハッピーの画像")] private Sprite happySprite;
+    [SerializeField][Header("バッドの画像")] private Sprite badSprite;
 
     /// <summary>
     /// 現在のエンディングタイプ
@@ -35,7 +39,8 @@ public class EndingManager : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-       
+        EndingManager.Instance.UpdateEndingType();
+
     }
 
     // Update is called once per frame
@@ -71,6 +76,8 @@ public class EndingManager : MonoBehaviour
         {
             currentEndingType = EndingType.Bad;
         }
+
+        UpdateImage();
 
         // 見たエンディングを保存する
         SaveUnlockedEnding();
@@ -131,6 +138,21 @@ public class EndingManager : MonoBehaviour
         }
     }
 
+    private void UpdateImage()
+    {
+        switch (currentEndingType)
+        {
+            case EndingType.True:
+                itemImage.sprite = trueSprite;
+                break;
+            case EndingType.Happy:
+                itemImage.sprite = happySprite;
+                break;
+            case EndingType.Bad:
+                itemImage.sprite = badSprite;
+                break;
+        }
+    }
 
     private string[] truePages = new string[]
     {

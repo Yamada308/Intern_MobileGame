@@ -6,17 +6,17 @@ public class ItemSpriteLoader
     public static Sprite Load(ItemData item)
     {
         //itemがないor 画像のパスが空ならnullを返す
-        if(item == null || string.IsNullOrEmpty(item.iconAssetsPass))
+        if(item == null || string.IsNullOrEmpty(item.AssetsPass))
         {
             return null;
         }
 
         //Resourcesフォルダの中から画像を探して読み込む
-        var sprite = Resources.Load<Sprite>(item.iconAssetsPass);
+        var sprite = Resources.Load<Sprite>(item.AssetsPass);
 
         if(sprite == null)
         {
-            Debug.LogWarning($"アイコンが見つかりません:{item.iconAssetsPass}");
+            Debug.LogWarning($"アイコンが見つかりません:{item.AssetsPass}");
         }
 
         return sprite;
@@ -25,13 +25,13 @@ public class ItemSpriteLoader
     //キャラに重ねる着る用の画像を読む
     public static Sprite LoadWear(ItemData item)
     {
-        if (item == null || string.IsNullOrEmpty(item.iconAssetsPass)) return null;
+        if (item == null || string.IsNullOrEmpty(item.AssetsPass)) return null;
 
-        var sprite = Resources.Load<Sprite>(item.iconAssetsPass + "_wear");
+        var sprite = Resources.Load<Sprite>(item.AssetsPass + "_wear");
         if (sprite != null) return sprite;
 
-        Debug.LogWarning($"着る用の画像が見つかりません: {item.iconAssetsPass}_wear(アイコンで代用)");
-        return Resources.Load<Sprite>(item.iconAssetsPass);   // 開発中だけの代用
+        Debug.LogWarning($"着る用の画像が見つかりません: {item.AssetsPass}_wear(アイコンで代用)");
+        return Resources.Load<Sprite>(item.AssetsPass);   // 開発中だけの代用
     }
 
     //二枚目のレイヤー画像を読む
