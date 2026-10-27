@@ -98,6 +98,7 @@ public class SaveDataDeleteButton : MonoBehaviour
 
         PlayerSaveDataManager.Instance.Clear();
         ItemDataSaveManager.Instance.Clear();
+        OutFitSaveStore.Clear();
 
         if(MoneyText.Instance != null)
         {

@@ -6,7 +6,6 @@ using UnityEngine;
 
 //着せ替えの保存データを持てる形
 
-
 //1つの衣装の装備データ
 [Serializable]
 public class EquippedEntry
@@ -103,6 +102,32 @@ public class OutFitSaveStore
         catch (Exception e)
         {
             Debug.LogError($"着せ替えデータを保存できませんでした: {e.Message}");
+        }
+    }
+
+    // 着せ替えデータを削除する
+    public static void Clear()
+    {
+        try
+        {
+            if (File.Exists(FilePath))
+            {
+                File.Delete(FilePath);
+            }
+
+#if UNITY_EDITOR
+            // エディタではAssets内のjsonなので.metaも一緒に消しておく
+            string meta = FilePath + ".meta";
+            if (File.Exists(meta))
+            {
+                File.Delete(meta);
+            }
+#endif
+            Debug.Log("着せ替えデータを削除しました");
+        }
+        catch (Exception e)
+        {
+            Debug.LogError($"着せ替えデータを削除できませんでした...: {e.Message}");
         }
     }
 
