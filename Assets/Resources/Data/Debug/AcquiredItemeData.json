@@ -59,6 +59,42 @@
         {
             "itemID": 29,
             "count": 1
+        },
+        {
+            "itemID": 25,
+            "count": 22
+        },
+        {
+            "itemID": 26,
+            "count": 1
+        },
+        {
+            "itemID": 27,
+            "count": 1
+        },
+        {
+            "itemID": 33,
+            "count": 1
+        },
+        {
+            "itemID": 28,
+            "count": 1
+        },
+        {
+            "itemID": 7,
+            "count": 1
+        },
+        {
+            "itemID": 10,
+            "count": 1
+        },
+        {
+            "itemID": 11,
+            "count": 1
+        },
+        {
+            "itemID": 32,
+            "count": 1
         }
     ]
 }
