@@ -14,6 +14,7 @@ public class ShopItemIconManager : MonoBehaviour
     [SerializeField][Header("アイテムの詳細ポップアップを表示するscript")] private PopupManager popupManager;
     [SerializeField][Header("自分自身を入れる")] private GameObject ItemIcon;
     [SerializeField][Header("売り切れの場合表示させるポップアップ")] private GameObject urikireImage;
+    [SerializeField][Header("準備中の場合表示させるポップアップ")] private GameObject junbiImage;
 
     // インスペクターから表示したいアイテムのIDを設定(デバッグ機能)
     [SerializeField][Header("表示するアイテムID")] private int itemID = 1;
@@ -105,8 +106,20 @@ public class ShopItemIconManager : MonoBehaviour
         // オブジェクトでデータを取得
         itemData = ItemDatabaseCSV.Instance.GetItem(itemID);
 
+        // 現在のランクより購入したいアイテムが高ければ準備中にする
+        if (itemData.itemRank > MembershipRankManager.Instance.CurrentMembershipRank)
+        {
+            Button btn = ItemIcon.GetComponent<Button>();
+            if (btn != null)
+            {
+                btn.interactable = false;
+            }
+
+            junbiImage.SetActive(true);
+        }
+
         // アイテムの購入可能数-所持個数が0以下の時に詳細欄を無効化する
-        if ((itemData.itemBuyCountMax - ItemDataSaveManager.Instance.GetItemCount(itemID)) <= 0)
+        else if ((itemData.itemBuyCountMax - ItemDataSaveManager.Instance.GetItemCount(itemID)) <= 0)
         {
             Button btn = ItemIcon.GetComponent<Button>();
             if (btn != null)
@@ -124,6 +137,7 @@ public class ShopItemIconManager : MonoBehaviour
                 btn.interactable = true;
             }
 
+            junbiImage.SetActive(false);
             urikireImage.SetActive(false);
         }
     }
