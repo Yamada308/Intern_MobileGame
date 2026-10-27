@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: DefaultStyle
   m_EditorClassIdentifier: Assembly-CSharp::ChatTheme
   themeId: default
-  displayName: "\u6A19\u6E96"
+  displayName: "\u30C7\u30D5\u30A9\u30EB\u30C8"
   normal:
     backgroundSprite: {fileID: -8148052705911320605, guid: 00b20d6f5045c2547957f13c0a511d15, type: 3}
     overrideBackgroundColor: 1

@@ -118,6 +118,51 @@ MonoBehaviour:
     gaugeColorsByBeats: []
     gaugeLeaveTrail: 0
     gaugeMissColor: {r: 0.55, g: 0.55, b: 0.55, a: 0.8}
+    arrowSeqGood4:
+    - {fileID: 21300000, guid: ee42f9c8e278aad428092a8fe60a1086, type: 3}
+    - {fileID: 21300000, guid: 4fc4417df44455e4fa873c5ed57276cc, type: 3}
+    - {fileID: 21300000, guid: 8e3ea982fe9b80a40a5bc4670777486d, type: 3}
+    - {fileID: 21300000, guid: 5e6e423b7e0e9394fbb2b71a7e27373e, type: 3}
+    arrowSeqGood6:
+    - {fileID: 21300000, guid: 3732cafc0c412604dba65d9f51856c82, type: 3}
+    - {fileID: 21300000, guid: f80261b7270cf854a8dd866d0a4cdacd, type: 3}
+    - {fileID: 21300000, guid: 30807e6c5780aea4dbbe34f35fbbdc46, type: 3}
+    - {fileID: 21300000, guid: 94e3b347bb0f7a14984342a44b9e4a3f, type: 3}
+    - {fileID: 21300000, guid: e9dfd7c9345d74043898ef399be7b5bd, type: 3}
+    - {fileID: 21300000, guid: ea655e4c003548b4d8f17e97e192aa23, type: 3}
+    arrowSeqGood8:
+    - {fileID: 21300000, guid: 578176df8966f8047b52aff12047c8f9, type: 3}
+    - {fileID: 21300000, guid: b37017993202657479d28a2ac2a7524e, type: 3}
+    - {fileID: 21300000, guid: 189f6d0cb61dbf84fa25a8186d5f4c1d, type: 3}
+    - {fileID: 21300000, guid: f2c5e5d0826937947a8c59324a146f7b, type: 3}
+    - {fileID: 21300000, guid: 968687d375e5fbb4baf50221a0c8642f, type: 3}
+    - {fileID: 21300000, guid: 6120e8f427ffc494699d66818a29479a, type: 3}
+    - {fileID: 21300000, guid: cc23e831023709d448b110d9577ff93e, type: 3}
+    - {fileID: 21300000, guid: 1ad17ad30fe18af429238729794359bb, type: 3}
+    arrowSeqBad4:
+    - {fileID: 21300000, guid: 17c34774286d2c24c963bfa6487fe9cc, type: 3}
+    - {fileID: 21300000, guid: 7a95fa28ceab67a4d905c5f4ff35dc32, type: 3}
+    - {fileID: 21300000, guid: 6de8ecbcf0e9779418cbe5178537d689, type: 3}
+    - {fileID: 21300000, guid: e0040276ae6eff2449767ef858955c3a, type: 3}
+    arrowSeqBad6:
+    - {fileID: 21300000, guid: 00e7b2e7e2c3a1a4ebe9eb37df83cee4, type: 3}
+    - {fileID: 21300000, guid: ac8d124b7ddffb04688179072463a854, type: 3}
+    - {fileID: 21300000, guid: db231f64d99c1e24b9bfbf794359c752, type: 3}
+    - {fileID: 21300000, guid: 5b0f28175b17f8f408bd0d1713001269, type: 3}
+    - {fileID: 21300000, guid: 8295e9543e556be4e93baffbd0856a71, type: 3}
+    - {fileID: 21300000, guid: fa640617e96aad64d8df59e300249630, type: 3}
+    arrowSeqBad8:
+    - {fileID: 21300000, guid: 1dc8fa06d8c5ff54ebb6a3a43f952630, type: 3}
+    - {fileID: 21300000, guid: 3e929f78154e996408299d9071b9aab9, type: 3}
+    - {fileID: 21300000, guid: ae800c08fe6df494cb54c567d550cd74, type: 3}
+    - {fileID: 21300000, guid: a89d2e4a9cc8f7148b3bf80a5f87c4bd, type: 3}
+    - {fileID: 21300000, guid: fcc3f2794cce20148b13483556340ba9, type: 3}
+    - {fileID: 21300000, guid: 2603a6e11fdc0c942ae376bae429dff3, type: 3}
+    - {fileID: 21300000, guid: bc589ee0e8f18aa45ab4e009a3f1fd71, type: 3}
+    - {fileID: 21300000, guid: 981fd641c5992f442b0798307b263d73, type: 3}
+    arrowSeqColor: {r: 1, g: 1, b: 1, a: 1}
+    arrowSeqWaitAlpha: 0.4
+    arrowSeqScale: 1
   swipeEffect:
     enabled: 1
     petalSprite: {fileID: 0}
