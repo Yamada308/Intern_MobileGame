@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 4f1f813fc8e566543999e61da4e24cfa
+guid: 692cc581299cd704584092f8d380d0c8
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -7695508330305709939
-    second: UI_tips_background_0
+      213: 61841063113451854
+    second: UI_tips_kasumi_2_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -113,13 +113,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: UI_tips_background_0
+      name: UI_tips_kasumi_2_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 1080
-        height: 2160
+        width: 975
+        height: 331
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -128,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: d88911632ff043590800000000000000
-      internalID: -7695508330305709939
+      spriteID: e49e8678e14bbd000800000000000000
+      internalID: 61841063113451854
       vertices: []
       indices: 
       edges: []
@@ -148,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      UI_tips_background_0: -7695508330305709939
+      UI_tips_kasumi_2_0: 61841063113451854
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
