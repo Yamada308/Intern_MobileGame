@@ -32,7 +32,8 @@ public class RowGrayOut : MonoBehaviour
         if (gauge != null) gauge.Missed -= GrayOut;
     }
 
-    void GrayOut()
+    /// 行を灰色にして、スワイプできなくする(ゲージの放置のほか、スーパチャットのタップ失敗でも呼ばれる)
+    public void GrayOut()
     {
         if (swipe != null) swipe.Lock();
         transform.localScale = new Vector3(missScale, missScale, 1f);   // その場で、少し小さく

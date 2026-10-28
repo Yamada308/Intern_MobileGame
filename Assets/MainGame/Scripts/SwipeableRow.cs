@@ -20,7 +20,7 @@ public enum SwipeDirection
 /// 良し悪しの判定は知らない(SwipeJudge の仕事)。
 /// </summary>
 [RequireComponent(typeof(CanvasGroup))]
-public class SwipeableRow : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDragHandler, ILayoutSelfController
+public class SwipeableRow : MonoBehaviour, IPointerDownHandler, IBeginDragHandler, IDragHandler, IEndDragHandler, ILayoutSelfController
 {
     [Header("つなぐもの(任意)")]
     [SerializeField] Graphic tintTarget;   // 色を変える対象(行の背景Image)
@@ -30,6 +30,8 @@ public class SwipeableRow : MonoBehaviour, IBeginDragHandler, IDragHandler, IEnd
     [SerializeField] bool commitWhileDragging = true;                 // ON: 指を離さなくても、動かした量に届いた瞬間に確定する(リズムゲーは、この瞬間が判定の時刻になる)
     [SerializeField, Range(1f, 5f)] float horizontalBias = 2f;        // 横スワイプとみなしやすさ。2 = 横の動きが縦の半分以上あれば横(ナナメでも横スワイプになる)
     [SerializeField] float tiltDegrees = 6f;                    // 動かしたときの傾き(最大)
+    [SerializeField] bool judgeAtPress = true;                        // ON: タイミングの判定を、スワイプが確定した時刻ではなく、指が触れた時刻で見る(確定までの指の動きの分、遅れて判定されるのを防ぐ)
+    [SerializeField] float pressValidSeconds = 0.5f;                  // 触れてから、この秒数より長くかかったときは、触れた時刻は使わない(長く押してから動かした場合)
 
     [Header("色")]
     [SerializeField] Color leftTint = new Color(0.9f, 0.2f, 0.2f, 0.6f);   // 左(NG)
@@ -51,6 +53,19 @@ public class SwipeableRow : MonoBehaviour, IBeginDragHandler, IDragHandler, IEnd
         get { return offset; }
     }
 
+    /// タイミングの判定に使う、「今から何秒前の時刻で見るか」。指が触れた時刻で見る設定のとき、触れてから今までの秒数(使わないときは 0)
+    public double JudgeDelaySeconds
+    {
+        get
+        {
+            if (!judgeAtPress || !pressed) return 0.0;
+
+            double delay = Time.realtimeSinceStartupAsDouble - pressRealtime;
+            if (delay > pressValidSeconds) return 0.0;
+            return delay;
+        }
+    }
+
     /// スワイプが確定したときに呼ばれる
     public event Action<SwipeableRow, SwipeDirection> Swiped;
 
@@ -65,6 +80,8 @@ public class SwipeableRow : MonoBehaviour, IBeginDragHandler, IDragHandler, IEnd
     bool finished;       // 確定済み
     float offset;        // 横にずらしている量(キャンバス単位)
     float baseX;         // レイアウトが決めた本来のX位置
+    bool pressed;        // 指が触れたか
+    double pressRealtime;   // 指が触れた時刻
     Color originalTint;
     Coroutine co;
 
@@ -97,6 +114,12 @@ public class SwipeableRow : MonoBehaviour, IBeginDragHandler, IDragHandler, IEnd
     }
 
     // ---------- ドラッグ ----------
+
+    public void OnPointerDown(PointerEventData e)
+    {
+        pressed = true;
+        pressRealtime = Time.realtimeSinceStartupAsDouble;
+    }
 
     public void OnBeginDrag(PointerEventData e)
     {

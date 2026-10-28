@@ -80,6 +80,16 @@ public class CommentSpawner : MonoBehaviour
         return true;
     }
 
+    /// スパチャを、3回タップで獲得できる行として1件流して、その行を返す(波の部品が使う)。流せなければ null
+    public ChatRow PostSuperRow()
+    {
+        if (!database.IsReady) return null;
+
+        SuperChatEntry s;
+        if (!database.TryPickSuperChat(out s)) return null;
+        return superChats.PostTappable(database.RandomUser(), s.yen, s.text);
+    }
+
     // タグから行の種類(通常 / troll)を決めて、見た目を当てる
     void ApplyStyle(ChatRow row, string tag)
     {
