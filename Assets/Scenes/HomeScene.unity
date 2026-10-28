@@ -917,6 +917,7 @@ GameObject:
   - component: {fileID: 304655405}
   - component: {fileID: 304655407}
   - component: {fileID: 304655406}
+  - component: {fileID: 304655408}
   m_Layer: 5
   m_Name: flower_Mid
   m_TagString: Untagged
@@ -981,6 +982,22 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 304655404}
   m_CullTransparentMesh: 1
+--- !u!114 &304655408
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 304655404}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4f3cf6012441ba440bee021dd287d2ec, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FloatEffect
+  moveSpeed: 50
+  direction: {x: -0.70710677, y: 0.70710677}
+  waveAmplitude: 20
+  waveFrequency: 2
 --- !u!1 &373543944
 GameObject:
   m_ObjectHideFlags: 0
@@ -6982,6 +6999,7 @@ GameObject:
   - component: {fileID: 797720956}
   - component: {fileID: 797720958}
   - component: {fileID: 797720957}
+  - component: {fileID: 797720959}
   m_Layer: 5
   m_Name: flower_Up
   m_TagString: Untagged
@@ -7046,6 +7064,22 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 797720955}
   m_CullTransparentMesh: 1
+--- !u!114 &797720959
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 797720955}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4f3cf6012441ba440bee021dd287d2ec, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FloatEffect
+  moveSpeed: 50
+  direction: {x: -0.70710677, y: 0.70710677}
+  waveAmplitude: 20
+  waveFrequency: 2
 --- !u!1 &842528933
 GameObject:
   m_ObjectHideFlags: 0
@@ -8566,6 +8600,7 @@ GameObject:
   - component: {fileID: 2011984775}
   - component: {fileID: 2011984777}
   - component: {fileID: 2011984776}
+  - component: {fileID: 2011984778}
   m_Layer: 5
   m_Name: flower_Down
   m_TagString: Untagged
@@ -8630,6 +8665,22 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2011984774}
   m_CullTransparentMesh: 1
+--- !u!114 &2011984778
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2011984774}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4f3cf6012441ba440bee021dd287d2ec, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FloatEffect
+  moveSpeed: 50
+  direction: {x: -0.70710677, y: 0.70710677}
+  waveAmplitude: 20
+  waveFrequency: 2
 --- !u!1 &2056676384
 GameObject:
   m_ObjectHideFlags: 0
