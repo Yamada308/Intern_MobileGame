@@ -11,13 +11,21 @@ public class TimingJudge : MonoBehaviour
 {
     [SerializeField] float appareSeconds = 0.15f;   // 天晴の幅(±秒)
     [SerializeField] float joujouSeconds = 0.30f;    // 上々の幅(±秒)。これを超えたら無念
+    [SerializeField] float offsetSeconds = 0f;       // 判定の中心の時刻を、満タンの時刻からずらす(秒)。+ にすると、満タンの少し後(光ったのを見てから押す)が、ぴったりになる。− にすると、少し前になる。BeatGauge の Miss After Seconds は、0.30 + この値にする
 
     /// ゲージの今のずれから、判定を返す。ゲージがなければ(ゲージなしのコメント)天晴
     public TimingGrade Evaluate(BeatGauge gauge)
     {
+        return Evaluate(gauge, 0.0);
+    }
+
+    /// 今から secondsAgo 秒前(指が触れた瞬間など)のずれで、判定を返す
+    public TimingGrade Evaluate(BeatGauge gauge, double secondsAgo)
+    {
         if (gauge == null) return TimingGrade.Appare;
 
-        double error = Math.Abs(gauge.SignedErrorSeconds);
+        double signed = gauge.SignedErrorSeconds - secondsAgo - offsetSeconds;
+        double error = Math.Abs(signed);
         if (error <= appareSeconds) return TimingGrade.Appare;
         if (error <= joujouSeconds) return TimingGrade.Joujou;
         return TimingGrade.Munen;
