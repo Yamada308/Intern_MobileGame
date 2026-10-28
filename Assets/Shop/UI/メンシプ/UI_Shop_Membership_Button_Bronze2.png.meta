@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: f1e1ecc34e116864281ce664724f91f5
+guid: c5fe18d040ae48142b9ca0ec819cc240
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -2626201696515903349
-    second: UI_Shop_Membership_Button_Gold_0
+      213: 5906204310398117974
+    second: UI_Shop_Membership_Button_Bronze2_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -113,7 +113,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: UI_Shop_Membership_Button_Gold_0
+      name: UI_Shop_Membership_Button_Bronze2_0
       rect:
         serializedVersion: 2
         x: 0
@@ -128,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: b8034a2a87bdd8bd0800000000000000
-      internalID: -2626201696515903349
+      spriteID: 6582924278d07f150800000000000000
+      internalID: 5906204310398117974
       vertices: []
       indices: 
       edges: []
@@ -148,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      UI_Shop_Membership_Button_Gold_0: -2626201696515903349
+      UI_Shop_Membership_Button_Bronze2_0: 5906204310398117974
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
