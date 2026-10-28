@@ -20,6 +20,18 @@ public class EndingManager : MonoBehaviour
     [SerializeField][Header("ハッピーの画像")] private Sprite happySprite;
     [SerializeField][Header("バッドの画像")] private Sprite badSprite;
 
+    [SerializeField]
+    [Header("トゥルーBGM")] private AK.Wwise.Event trueBGM;
+
+    [SerializeField]
+    [Header("ハッピーBGM")] private AK.Wwise.Event happyBGM;
+
+    [SerializeField]
+    [Header("バットBGM")] private AK.Wwise.Event badBGM;
+
+    [SerializeField]
+    [Header("BGM切り替えのフェード時間1000 = 1s")] private int BGMFadeMs = 1000;
+
     /// <summary>
     /// 現在のエンディングタイプ
     /// </summary>
@@ -78,6 +90,7 @@ public class EndingManager : MonoBehaviour
         }
 
         UpdateImage();
+        UpdateBGM();
 
         // 見たエンディングを保存する
         SaveUnlockedEnding();
@@ -152,6 +165,26 @@ public class EndingManager : MonoBehaviour
                 itemImage.sprite = badSprite;
                 break;
         }
+    }
+
+    private void UpdateBGM()
+    {
+        //AudioMManagerが存在しないときは何もしない
+        if(AudioManager.Instance == null)
+        {
+            return;
+        }
+
+        //タイプごとに分け、再生するWwise側のイベントを選ぶ
+        AK.Wwise.Event BGM = currentEndingType switch
+        {
+            EndingType.True => trueBGM,
+            EndingType.Happy => happyBGM,
+            EndingType.Bad => badBGM
+        };
+
+        //AudioManager側で処理
+        AudioManager.Instance.PlayBGM(BGM, BGMFadeMs);
     }
 
     private string[] truePages = new string[]

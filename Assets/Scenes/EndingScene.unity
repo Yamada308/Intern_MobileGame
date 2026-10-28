@@ -1068,6 +1068,19 @@ MonoBehaviour:
   trueSprite: {fileID: 21300000, guid: b6d34845f6869ee4e9d2830a0cb7a3bb, type: 3}
   happySprite: {fileID: -6778407047397955269, guid: 832ec6dba1478c848ab1ecaadbafdc3a, type: 3}
   badSprite: {fileID: 6996542783061065286, guid: 260bccc53f6cfc741b1b2f4541cd3981, type: 3}
+  trueBGM:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 45fd2031f499a9a48a54bf893ea0d251, type: 2}
+  happyBGM:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 45fd2031f499a9a48a54bf893ea0d251, type: 2}
+  badBGM:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 4b42579eae2663147858f48bf5bb3b7f, type: 2}
+  BGMFadeMs: 1000
   currentEndingType: 2
 --- !u!4 &1455760397
 Transform:
