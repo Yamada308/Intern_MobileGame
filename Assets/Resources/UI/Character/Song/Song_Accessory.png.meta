@@ -116,10 +116,10 @@ TextureImporter:
       name: Song_Accessory_0
       rect:
         serializedVersion: 2
-        x: 288
-        y: 182
-        width: 1540
-        height: 3773
+        x: 1098
+        y: 2827
+        width: 782
+        height: 1111
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
