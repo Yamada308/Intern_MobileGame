@@ -24,6 +24,8 @@ public class BeatClock : MonoBehaviour
     public event Action<int> BeatPassed;
 
     bool running;
+    bool paused;            // 一時停止中か(ポーズ画面)
+    double pauseStart;      // 一時停止を始めた時刻(realtime)
     double startTime;       // StartClock() を呼んだ時刻(realtime)
     int lastBeat = -1;
 
@@ -48,13 +50,26 @@ public class BeatClock : MonoBehaviour
         get { return running; }
     }
 
+    /// 一時停止中か
+    public bool IsPaused
+    {
+        get { return paused; }
+    }
+
+    // 今の時刻(realtime)。一時停止中は、止めた瞬間のまま
+    double Now()
+    {
+        if (paused) return pauseStart;
+        return Time.realtimeSinceStartupAsDouble;
+    }
+
     /// 曲の頭からの秒数(音の遅れを引いた、聞こえている位置)。止まっているときは 0
     public double SongTime
     {
         get
         {
             if (!running) return 0.0;
-            return Time.realtimeSinceStartupAsDouble - startTime - audioLatencySeconds;
+            return Now() - startTime - audioLatencySeconds;
         }
     }
 
@@ -80,6 +95,7 @@ public class BeatClock : MonoBehaviour
     {
         startTime = Time.realtimeSinceStartupAsDouble;
         lastBeat = -1;
+        paused = false;
         running = true;
     }
 
@@ -87,6 +103,23 @@ public class BeatClock : MonoBehaviour
     public void StopClock()
     {
         running = false;
+        paused = false;
+    }
+
+    /// 一時停止する(ポーズ画面)。拍の位置は、その場で止まる
+    public void Pause()
+    {
+        if (!running || paused) return;
+        paused = true;
+        pauseStart = Time.realtimeSinceStartupAsDouble;
+    }
+
+    /// 一時停止を終える。止まっていた時間のぶん、基準をずらして、続きから数える
+    public void Resume()
+    {
+        if (!paused) return;
+        startTime += Time.realtimeSinceStartupAsDouble - pauseStart;
+        paused = false;
     }
 
     void Update()

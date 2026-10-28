@@ -117,7 +117,7 @@ public class SuperChatRow : MonoBehaviour
 
     void NextTap()
     {
-        if (Time.unscaledTime - lastTapTime > tapWindowSeconds)
+        if (Time.time - lastTapTime > tapWindowSeconds)
         {
             Fail();
             return;
@@ -129,7 +129,7 @@ public class SuperChatRow : MonoBehaviour
     void Accept()
     {
         tapCount++;
-        lastTapTime = Time.unscaledTime;
+        lastTapTime = Time.time;
         if (TapAccepted != null) TapAccepted(tapCount, firstGrade);
 
         if (tapCount < tapsRequired) return;
@@ -159,6 +159,6 @@ public class SuperChatRow : MonoBehaviour
         if (tapCount == 0 || tapCount >= tapsRequired) return;
 
         // 次のタップが受付時間に間に合わなかった
-        if (Time.unscaledTime - lastTapTime > tapWindowSeconds) Fail();
+        if (Time.time - lastTapTime > tapWindowSeconds) Fail();
     }
 }
