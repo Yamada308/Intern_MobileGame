@@ -116,13 +116,13 @@ TextureImporter:
       name: UI_dressUp_Back_0
       rect:
         serializedVersion: 2
-        x: 0
+        x: 354
         y: 0
-        width: 2679
+        width: 2325
         height: 4573
       alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 11, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
@@ -138,7 +138,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 9a957e3d9523c2f45af68cc790d23d7e
     internalID: 0
     vertices: []
     indices: 
