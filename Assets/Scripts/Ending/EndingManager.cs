@@ -70,10 +70,10 @@ public class EndingManager : MonoBehaviour
         string rank = PlayerSaveDataManager.Instance.Data.lastRank;
 
         // ハッピーエンドをすでに解放しているか確認する
-        bool hasUnlockedHappy = PlayerSaveDataManager.Instance.Data.unlockedRanks.Contains(EndingType.Happy);
+        bool hasUnlockedHappy = PlayerSaveDataManager.Instance.Data.unlockedEnding.Contains(EndingType.Happy);
 
         // バッドエンドをすでに解放しているか確認する
-        bool hasUnlockedBad = PlayerSaveDataManager.Instance.Data.unlockedRanks.Contains(EndingType.Bad);
+        bool hasUnlockedBad = PlayerSaveDataManager.Instance.Data.unlockedEnding.Contains(EndingType.Bad);
 
         // ランクによってエンディングが変わる
         if (rank == "S" && hasUnlockedHappy && hasUnlockedBad)
@@ -137,12 +137,12 @@ public class EndingManager : MonoBehaviour
         var saveData = PlayerSaveDataManager.Instance.Data;
 
         // リストが初期化されていない場合の安全対策
-        saveData.unlockedRanks ??= new List<EndingType>();
+        saveData.unlockedEnding ??= new List<EndingType>();
 
         // まだリストに含まれていなければ追加する
-        if (!saveData.unlockedRanks.Contains(currentEndingType))
+        if (!saveData.unlockedEnding.Contains(currentEndingType))
         {
-            saveData.unlockedRanks.Add(currentEndingType);
+            saveData.unlockedEnding.Add(currentEndingType);
 
             // PlayerSaveDataManager の Save() を呼んでファイルに書き出す
             PlayerSaveDataManager.Instance.Save();
