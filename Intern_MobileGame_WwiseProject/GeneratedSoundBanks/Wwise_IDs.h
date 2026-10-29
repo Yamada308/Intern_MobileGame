@@ -27,6 +27,7 @@ namespace AK
         static const AkUniqueID PLAY_MUSIC_ENDING_TRUE = 742597398U;
         static const AkUniqueID PLAY_MUSIC_HOME = 2924111171U;
         static const AkUniqueID PLAY_MUSIC_INGAME = 962944353U;
+        static const AkUniqueID PLAY_MUSIC_INGAME_PAUSE = 2998270202U;
         static const AkUniqueID PLAY_MUSIC_INGAME_RESUME = 2993643437U;
         static const AkUniqueID PLAY_MUSIC_SHOP = 689815390U;
         static const AkUniqueID PLAY_MUSIC_TITLE = 1121121824U;
@@ -58,6 +59,7 @@ namespace AK
         static const AkUniqueID STOP_MUSIC_ENDING_TRUE = 1684014280U;
         static const AkUniqueID STOP_MUSIC_HOME = 1831996345U;
         static const AkUniqueID STOP_MUSIC_INGAME = 555622955U;
+        static const AkUniqueID STOP_MUSIC_INGAME_PAUSE = 2750332596U;
         static const AkUniqueID STOP_MUSIC_INGAME_RESUME = 1219482855U;
         static const AkUniqueID STOP_MUSIC_SHOP = 3951622848U;
         static const AkUniqueID STOP_MUSIC_TITLE = 3717731566U;
