@@ -116,10 +116,10 @@ TextureImporter:
       name: ASMR_WearUp_0
       rect:
         serializedVersion: 2
-        x: 288
-        y: 182
-        width: 1540
-        height: 3773
+        x: 424
+        y: 1697
+        width: 1325
+        height: 2250
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}

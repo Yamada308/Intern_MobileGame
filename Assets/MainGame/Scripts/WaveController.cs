@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using UnityEngine;
+using Random = UnityEngine.Random;
 
 /// <summary>
 /// コメントを「波」(6個のまとまり)で出す担当(ゲームのシーンに置く)。
@@ -24,6 +25,9 @@ public class WaveController : MonoBehaviour
     [Header("区切り")]
     [SerializeField, Min(1)] int blockBeats = 12;      // 1つの波の区切りの長さ(拍)。ここに、波の全部のゲージが収まる長さにする
     [SerializeField, Min(0)] int firstWaveBeat = 2;    // 最初の波が始まる拍(曲の頭から数える)。少し間を置きたいときに
+
+    [Header("スーパーチャット(タップで獲得)")]
+    [SerializeField, Range(0f, 1f)] float superChatRate = 0.2f;   // 波ごとに、この確率で、コメント1つをスーパーチャットにする(1 なら毎回出る。試すとき用)
 
     [Header("並べ方")]
     [SerializeField] bool keepSlotAfterSwipe = false;  // ON: スワイプで消えた場所をあけたままにする(他のコメントが詰まらず、その場に固定される)
@@ -108,10 +112,16 @@ public class WaveController : MonoBehaviour
             Debug.LogWarning("WaveController: 波の最後のゲージが " + lastEnd + " 拍で光りきり、区切り(" + blockBeats + " 拍)に収まりません。Block Beats を大きくするか、長さを短くしてください。", this);
         }
 
+        // この波にスーパーチャットを入れるか、入れるなら何番目か
+        int superIndex = -1;
+        if (Random.value < superChatRate) superIndex = Random.Range(0, lengths.Length);
+
         items.Clear();
         for (int i = 0; i < lengths.Length; i++)
         {
-            ChatRow row = spawner.PostNext();
+            ChatRow row = null;
+            if (i == superIndex) row = spawner.PostSuperRow();
+            if (row == null) row = spawner.PostNext();
             if (row == null) continue;
 
             WaveItem item = new WaveItem();
@@ -156,6 +166,10 @@ public class WaveController : MonoBehaviour
     {
         SwipeableRow swipe = item.row.GetComponent<SwipeableRow>();
         if (swipe != null) swipe.Swiped += (r, d) => Finish(item);
+
+        // スーパーチャットは、3回タップできたか、途中で外したときに片付く
+        SuperChatRow superRow = item.row.GetComponent<SuperChatRow>();
+        if (superRow != null) superRow.Ended += () => Finish(item);
         item.gauge.Missed += () =>
         {
             // 放置は無念と同じ扱い(時間切れのあとは数えない)

@@ -17,6 +17,9 @@ public class SongStarter : MonoBehaviour
     [Header("標準の曲")]
     [SerializeField] SongData defaultSong;      // ステージに曲が決まっていないときの曲
 
+    /// 今鳴らしている曲の Wwise イベント(まだ鳴らしていなければ null)。ポーズ画面が、曲を止めるために使う
+    public AK.Wwise.Event CurrentBgm { get; private set; }
+
     void OnEnable()
     {
         if (countdown != null) countdown.Completed += StartSong;
@@ -65,6 +68,7 @@ public class SongStarter : MonoBehaviour
     void PlaySong(SongData song)
     {
         if (song.bgmEvent == null || !song.bgmEvent.IsValid()) return;
+        CurrentBgm = song.bgmEvent;
 
         if (AudioManager.Instance != null)
         {

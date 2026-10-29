@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5a1603447a9b364481862b828d79588, type: 3}
+  m_Name: 69FA3D15-CDA0-48F5-80E0-237C294351E8
+  m_EditorClassIdentifier: AK.Wwise.Unity.API.WwiseTypes::WwiseEventReference
+  objectName: Play_SE_InGame_SuperChat
+  id: 1361527580
+  guid: 69FA3D15-CDA0-48F5-80E0-237C294351E8
+  IsInUserDefinedSoundBank: 1

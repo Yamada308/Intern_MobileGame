@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{701ECBBD-9C7B-4030-8CDB-749EE5D1C7B9}",
     "Language": "SFX",
-    "Hash": "{8DCB7AC3-8CB2-E97F-55EE-38A6E7588FE9}",
+    "Hash": "{CA73F7A6-4CF9-6580-4ED0-DDE8741BE919}",
     "ObjectPath": "Init",
     "ShortName": "Init",
     "Path": "Init.bnk",
@@ -70,40 +70,52 @@
     ],
     "StateGroups": [
      {
-      "Id": "1928787110",
-      "Name": "InGame_Sequence",
-      "ObjectPath": "\\States\\Default Work Unit\\InGame_Sequence",
+      "Id": "2678566748",
+      "Name": "InGame_State",
+      "ObjectPath": "\\States\\Default Work Unit\\InGame_State",
       "GUID": "{5A197A56-5A48-4CE8-A944-9A5D354BB15E}",
       "States": [
        {
         "Id": "748895195",
         "Name": "None",
-        "ObjectPath": "\\States\\Default Work Unit\\InGame_Sequence\\None",
+        "ObjectPath": "\\States\\Default Work Unit\\InGame_State\\None",
         "GUID": "{447BF343-0A20-48EB-9A38-175126E79388}"
        },
        {
-        "Id": "1601676008",
-        "Name": "Sequence_30",
-        "ObjectPath": "\\States\\Default Work Unit\\InGame_Sequence\\Sequence_30",
-        "GUID": "{EB7A1C30-2B24-4C26-B65E-B0E04E3C8A03}"
+        "Id": "936729721",
+        "Name": "Stage2",
+        "ObjectPath": "\\States\\Default Work Unit\\InGame_State\\Stage2",
+        "GUID": "{A68271C5-FBA9-4095-A075-0CB58B293290}"
        },
        {
-        "Id": "1685564039",
-        "Name": "Sequence_60",
-        "ObjectPath": "\\States\\Default Work Unit\\InGame_Sequence\\Sequence_60",
+        "Id": "936729722",
+        "Name": "Stage1",
+        "ObjectPath": "\\States\\Default Work Unit\\InGame_State\\Stage1",
+        "GUID": "{35301A51-2DF4-4205-86F7-840FC10E7420}"
+       },
+       {
+        "Id": "1654524390",
+        "Name": "Stage3_Sequence_Normal",
+        "ObjectPath": "\\States\\Default Work Unit\\InGame_State\\Stage3_Sequence_Normal",
+        "GUID": "{629B0D09-CA84-467A-888B-D058862951D5}"
+       },
+       {
+        "Id": "2667973881",
+        "Name": "Stage3_Sequence_60",
+        "ObjectPath": "\\States\\Default Work Unit\\InGame_State\\Stage3_Sequence_60",
         "GUID": "{4FDD3A66-2FC1-4544-9A48-5C71991DE12D}"
        },
        {
-        "Id": "4141556140",
-        "Name": "Sequence_Normal",
-        "ObjectPath": "\\States\\Default Work Unit\\InGame_Sequence\\Sequence_Normal",
-        "GUID": "{629B0D09-CA84-467A-888B-D058862951D5}"
+        "Id": "2718306738",
+        "Name": "Stage3_Sequence_30",
+        "ObjectPath": "\\States\\Default Work Unit\\InGame_State\\Stage3_Sequence_30",
+        "GUID": "{EB7A1C30-2B24-4C26-B65E-B0E04E3C8A03}"
        }
       ]
      }
     ]
    }
   ],
-  "FileHash": "{8294A015-D478-ED1A-FC2A-4ECCC5AF0C07}"
+  "FileHash": "{EEE52EDB-2735-2E01-0767-4B7EF2407EAC}"
  }
 }

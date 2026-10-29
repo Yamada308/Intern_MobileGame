@@ -13,9 +13,18 @@ public class UmbrellaTransitionSettings : ScriptableObject
     [Header("傘の画像(上から見た傘。Texture Type は Sprite。複数入れると、傘ごとにランダムで選ばれる)")]
     [SerializeField] Sprite[] umbrellas;
 
+    [Header("効果音(任意。傘が動き出す瞬間に鳴る Wwise のイベント。空なら鳴らさない)")]
+    [SerializeField] AK.Wwise.Event sweepSE;
+
     public Sprite[] Umbrellas
     {
         get { return umbrellas; }
+    }
+
+    /// 傘が動き出す瞬間に鳴らす効果音
+    public AK.Wwise.Event SweepSE
+    {
+        get { return sweepSE; }
     }
 
     /// 使える画像が1つでも入っているか

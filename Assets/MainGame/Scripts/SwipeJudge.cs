@@ -81,6 +81,19 @@ public class SwipeJudge : MonoBehaviour
         if (RowSwiped != null) RowSwiped(row, dir, grade);
     }
 
+    /// スーパーチャットを獲得した。金額がそのまま点数になる(連続成功の倍率はかけない)。連続成功には数える 使ってない
+    public void ReportSuperChat(int yen, TimingGrade grade)
+    {
+        score += yen;
+        correctCount++;
+
+        if (score > MaxScore) score = MaxScore;
+
+        if (Changed != null) Changed(score, correctCount, wrongCount);
+        if (GradeJudged != null) GradeJudged(grade);
+        if (Judged != null) Judged(true);
+    }
+
     /// ゲージが放置されて灰色になった(無念と同じ扱い。連続成功が途切れる)
     public void ReportMiss()
     {
@@ -120,7 +133,7 @@ public class SwipeJudge : MonoBehaviour
         if (timing == null) return TimingGrade.Appare;
 
         BeatGauge gauge = row.GetComponentInChildren<BeatGauge>(true);
-        return timing.Evaluate(gauge);
+        return timing.Evaluate(gauge, row.JudgeDelaySeconds);   // スワイプが確定した時刻ではなく、指が触れた時刻で見る
     }
 
     float RateOf(TimingGrade grade)

@@ -20,6 +20,18 @@ public class EndingManager : MonoBehaviour
     [SerializeField][Header("ハッピーの画像")] private Sprite happySprite;
     [SerializeField][Header("バッドの画像")] private Sprite badSprite;
 
+    [SerializeField]
+    [Header("トゥルーBGM")] private AK.Wwise.Event trueBGM;
+
+    [SerializeField]
+    [Header("ハッピーBGM")] private AK.Wwise.Event happyBGM;
+
+    [SerializeField]
+    [Header("バットBGM")] private AK.Wwise.Event badBGM;
+
+    [SerializeField]
+    [Header("BGM切り替えのフェード時間1000 = 1s")] private int BGMFadeMs = 1000;
+
     /// <summary>
     /// 現在のエンディングタイプ
     /// </summary>
@@ -58,10 +70,10 @@ public class EndingManager : MonoBehaviour
         string rank = PlayerSaveDataManager.Instance.Data.lastRank;
 
         // ハッピーエンドをすでに解放しているか確認する
-        bool hasUnlockedHappy = PlayerSaveDataManager.Instance.Data.unlockedRanks.Contains(EndingType.Happy);
+        bool hasUnlockedHappy = PlayerSaveDataManager.Instance.Data.unlockedEnding.Contains(EndingType.Happy);
 
         // バッドエンドをすでに解放しているか確認する
-        bool hasUnlockedBad = PlayerSaveDataManager.Instance.Data.unlockedRanks.Contains(EndingType.Bad);
+        bool hasUnlockedBad = PlayerSaveDataManager.Instance.Data.unlockedEnding.Contains(EndingType.Bad);
 
         // ランクによってエンディングが変わる
         if (rank == "S" && hasUnlockedHappy && hasUnlockedBad)
@@ -78,6 +90,7 @@ public class EndingManager : MonoBehaviour
         }
 
         UpdateImage();
+        UpdateBGM();
 
         // 見たエンディングを保存する
         SaveUnlockedEnding();
@@ -124,12 +137,12 @@ public class EndingManager : MonoBehaviour
         var saveData = PlayerSaveDataManager.Instance.Data;
 
         // リストが初期化されていない場合の安全対策
-        saveData.unlockedRanks ??= new List<EndingType>();
+        saveData.unlockedEnding ??= new List<EndingType>();
 
         // まだリストに含まれていなければ追加する
-        if (!saveData.unlockedRanks.Contains(currentEndingType))
+        if (!saveData.unlockedEnding.Contains(currentEndingType))
         {
-            saveData.unlockedRanks.Add(currentEndingType);
+            saveData.unlockedEnding.Add(currentEndingType);
 
             // PlayerSaveDataManager の Save() を呼んでファイルに書き出す
             PlayerSaveDataManager.Instance.Save();
@@ -152,6 +165,26 @@ public class EndingManager : MonoBehaviour
                 itemImage.sprite = badSprite;
                 break;
         }
+    }
+
+    private void UpdateBGM()
+    {
+        //AudioMManagerが存在しないときは何もしない
+        if(AudioManager.Instance == null)
+        {
+            return;
+        }
+
+        //タイプごとに分け、再生するWwise側のイベントを選ぶ
+        AK.Wwise.Event BGM = currentEndingType switch
+        {
+            EndingType.True => trueBGM,
+            EndingType.Happy => happyBGM,
+            EndingType.Bad => badBGM
+        };
+
+        //AudioManager側で処理
+        AudioManager.Instance.PlayBGM(BGM, BGMFadeMs);
     }
 
     private string[] truePages = new string[]
