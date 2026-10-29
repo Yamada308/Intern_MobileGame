@@ -2065,7 +2065,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RotateImage
   moveSpeed: 1500
-  rotateSpeed: {x: 0, y: 0, z: -200}
+  rotateSpeed: {x: 0, y: 0, z: -400}
   collisionRadius: 100
   rainbowSpeed: 0.9152
   startColor: {r: 1, g: 0.8132075, b: 0.9267481, a: 1}
@@ -3348,7 +3348,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 13688c883f57d99479c296fb9459cb8b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RotateImage
-  rotateSpeed: {x: 0, y: 0, z: -30}
+  rotateSpeed: {x: 0, y: 0, z: -7.5}
 --- !u!114 &619665485
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6127,7 +6127,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RotateImage
   moveSpeed: 1500
-  rotateSpeed: {x: 0, y: 0, z: -200}
+  rotateSpeed: {x: 0, y: 0, z: -400}
   collisionRadius: 100
   rainbowSpeed: 0.596
   startColor: {r: 0.6924528, g: 1, b: 0.7985867, a: 1}
@@ -6458,7 +6458,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RotateImage
   moveSpeed: 1500
-  rotateSpeed: {x: 0, y: 0, z: -200}
+  rotateSpeed: {x: 0, y: 0, z: -400}
   collisionRadius: 100
   rainbowSpeed: 0.32
   startColor: {r: 1, g: 0.5641509, b: 0.5641509, a: 1}
@@ -6515,7 +6515,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &940293613
 RectTransform:
   m_ObjectHideFlags: 0
@@ -6765,7 +6765,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RotateImage
   moveSpeed: 1500
-  rotateSpeed: {x: 0, y: 0, z: -200}
+  rotateSpeed: {x: 0, y: 0, z: -400}
   collisionRadius: 100
   rainbowSpeed: 0.7423
   startColor: {r: 0.7463781, g: 1, b: 0.7150943, a: 1}
@@ -7736,7 +7736,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 04ec57879e466c943b4dbc06071069f5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KasumiScroll
-  scrollSpeed: 200
+  scrollSpeed: 50
 --- !u!224 &1133742665 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 5737474346770621339, guid: 92df85a879fbeea4eb8a1b840d35e3cd, type: 3}
@@ -9743,7 +9743,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RotateImage
   moveSpeed: 1500
-  rotateSpeed: {x: 0, y: 0, z: -200}
+  rotateSpeed: {x: 0, y: 0, z: -400}
   collisionRadius: 100
   rainbowSpeed: 0.19
   startColor: {r: 0.64716977, g: 0.91559756, b: 1, a: 1}
@@ -10446,7 +10446,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RotateImage
   moveSpeed: 1500
-  rotateSpeed: {x: 0, y: 0, z: -200}
+  rotateSpeed: {x: 0, y: 0, z: -400}
   collisionRadius: 100
   rainbowSpeed: 0.815
   startColor: {r: 1, g: 0.8355161, b: 0.6320754, a: 1}
@@ -10761,7 +10761,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RotateImage
   moveSpeed: 1500
-  rotateSpeed: {x: 0, y: 0, z: -200}
+  rotateSpeed: {x: 0, y: 0, z: -400}
   collisionRadius: 100
   rainbowSpeed: 0.33
   startColor: {r: 0.9988235, g: 1, b: 0.6999999, a: 1}
@@ -13252,7 +13252,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RotateImage
   moveSpeed: 1500
-  rotateSpeed: {x: 0, y: 0, z: -200}
+  rotateSpeed: {x: 0, y: 0, z: -400}
   collisionRadius: 100
   rainbowSpeed: 0.6
   startColor: {r: 1, g: 0.72264147, b: 0.9434407, a: 1}
