@@ -1,8 +1,8 @@
 {
   "accuracyWeight": 70,
   "comboWeight": 30,
-  "sRank": 90,
-  "aRank": 70,
+  "sRank": 80,
+  "aRank": 60,
   "comments": [
     { "rank": "S", "messages": ["神配信すぎる!!", "完璧すぎて草", "今日のコメ欄の守護神だ", "伝説の回きた"] },
     { "rank": "A", "messages": ["いい配信だった!", "安定してるね〜", "また見に来るわ", "なかなかやるじゃん"] },

@@ -274,6 +274,7 @@ GameObject:
   - component: {fileID: 52604642}
   - component: {fileID: 52604643}
   - component: {fileID: 52604644}
+  - component: {fileID: 52604645}
   m_Layer: 0
   m_Name: ChatManager
   m_TagString: Untagged
@@ -405,6 +406,7 @@ MonoBehaviour:
   appareRate: 1
   joujouRate: 0.7
   multiplier: {fileID: 2112691627}
+  goods: {fileID: 0}
 --- !u!114 &52604641
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -443,6 +445,7 @@ MonoBehaviour:
   styler: {fileID: 52604644}
   difficulty: {fileID: 119871338}
   greeting: {fileID: 52604643}
+  goods: {fileID: 0}
   autoComments: 0
   autoSuperChatRate: 0.06
   commentsPerViewerPerSec: 0.0009
@@ -478,6 +481,29 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ChatRowStyler
   themeProvider: {fileID: 433721696}
   distinguishTroll: 1
+--- !u!114 &52604645
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 52604632}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: da39dc322af702a41a722a180f689ceb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OutfitThemeSelector
+  themeProvider: {fileID: 433721696}
+  table:
+  - screenItemId: 16
+    themeId: default
+  - screenItemId: 17
+    themeId: Idle
+  - screenItemId: 18
+    themeId: ASMR
+  - screenItemId: 19
+    themeId: Game
+  fallbackThemeId: default
 --- !u!1 &103169169
 GameObject:
   m_ObjectHideFlags: 0
@@ -1833,6 +1859,7 @@ Transform:
   - {fileID: 866490424}
   - {fileID: 1587431612}
   - {fileID: 1287450088}
+  - {fileID: 730468192}
   m_Father: {fileID: 1614528263}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &385158927
@@ -2025,7 +2052,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76327699ab1ff6a4fb182e5b930a57ce, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ChatThemeProvider
-  currentTheme: {fileID: 11400000, guid: f4808e23d064ae44faca2ff246cef6ae, type: 2}
+  currentTheme: {fileID: 11400000, guid: 341d1be3d19ff964cac3586f8def68b6, type: 2}
   catalog:
   - {fileID: 11400000, guid: 341d1be3d19ff964cac3586f8def68b6, type: 2}
   - {fileID: 11400000, guid: 7fe706498f650b54aa0936ed38461c6f, type: 2}
@@ -3206,6 +3233,65 @@ Transform:
   m_Children: []
   m_Father: {fileID: 2145445276}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &730468191
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 730468192}
+  - component: {fileID: 730468193}
+  m_Layer: 0
+  m_Name: Goods
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &730468192
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 730468191}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 371226163}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &730468193
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 730468191}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b24c2e47578f1fd48ad89a87faf001f2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GoodsEffect
+  revenueGoods:
+  - itemId: 10
+    perItem: 0.005
+  - itemId: 11
+    perItem: 0.02
+  - itemId: 12
+    perItem: 0.05
+  antiGoods:
+  - itemId: 13
+    perItem: 0.05
+  - itemId: 14
+    perItem: 0.1
+  - itemId: 15
+    perItem: 0.15
+  maxAntiReduction: 0.9
 --- !u!1 &745880711
 GameObject:
   m_ObjectHideFlags: 0
@@ -6835,7 +6921,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 2992348714762233351, guid: e593a2a20f2d77a4ebe0d4d8ac1a55da, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 994b516a87d0a534e8eb69e9abf583e7, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1

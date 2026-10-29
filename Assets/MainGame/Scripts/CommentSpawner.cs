@@ -19,6 +19,7 @@ public class CommentSpawner : MonoBehaviour
     [SerializeField] ChatRowStyler styler;         // 行の見た目(任意。今のテーマに合わせて、通常・troll の見た目にする)
     [SerializeField] DifficultyScaler difficulty;  // 難易度(任意。あれば troll の割合とコメントの速さを難易度で決める)
     [SerializeField] GreetingPhase greeting;       // 挨拶フェーズ(任意。あれば挨拶中は自動コメントを流さない)
+    [SerializeField] GoodsEffect goods;            // グッズ(任意。アンチが減るグッズで、troll の割合を下げる。空なら、シーンから自動で探す)
 
     [Header("設定")]
     [SerializeField] bool autoComments = true;     // 自動コメントを流すか
@@ -32,6 +33,7 @@ public class CommentSpawner : MonoBehaviour
 
     void Start()
     {
+        if (goods == null) goods = FindFirstObjectByType<GoodsEffect>();
         if (autoComments) StartCoroutine(AutoCommentLoop());
     }
 
@@ -131,8 +133,10 @@ public class CommentSpawner : MonoBehaviour
     // 悪いコメントの割合。難易度があればそちらを使う
     float CurrentTrollRate()
     {
-        if (difficulty != null) return difficulty.TrollRate;
-        return trollRate;
+        float rate = trollRate;
+        if (difficulty != null) rate = difficulty.TrollRate;
+        if (goods != null) rate *= goods.TrollRateScale;   // アンチが減るグッズ
+        return rate;
     }
 
     // 視聴者数に応じたコメント間隔(視聴者が多いほど短い)
