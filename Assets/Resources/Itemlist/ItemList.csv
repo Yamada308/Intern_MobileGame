@@ -1,10 +1,10 @@
 ﻿id(アイテムID),category(アイテムカテゴリー),name(アイテム名),explanation(アイテム説明),price(アイテムの値段),assets(アイテム画像等のパス。服の場合アップを入れる),itemBuyCountMax(購入できるアイテムの最大数),iconAssets(ショップなどのアイコンになる画像パス),itemRank(アイテムが購入可能なランク),clothesDownAssets(服のダウンを入れる。このカテゴリが一番最後になるようにする)
 0,NoData,No Data,No Data,0,ItemImages/Testpng/NoData,0,ItemImages/Testpng/NoData,NotRank,ItemImages/Testpng/NoData
 1,headpiece,歌姫リボン,とっても大きな赤いリボン　よく目立つ！,1000000,UI/Character/Song/Song_Accessory,1,UI/DressIcon/UI_Shop_Song_Accessory,NotRank,
-2,clothes,歌姫トップス,アイドルみたいに華やかなフリルブラウス,1000000,UI/Character/Song/Song_WearUp,1,ItemImages/Testpng/NoData,NotRank,UI/Character/Song/Song_WearDown
+2,clothes,歌姫トップス,アイドルみたいに華やかなフリルブラウス,1000000,UI/Character/Song/Song_WearUp,1,UI/DressIcon/UI_Shop_Song_Wear,NotRank,UI/Character/Song/Song_WearDown
 3,pants,歌姫フリル,編み上げロングブーツとフリルなスカート,1000000,UI/Character/Song/Song_Pants,1,ItemImages/Testpng/NoData,NotRank,
 4,headpiece,毒うさ人参ピン,毒ウサギの餌「毒ニンジン」を模した髪飾り,1000000,UI/Character/ASMR/ASMR_Accessory,1,UI/DressIcon/UI_Shop_ASMR_Accessory,NotRank,
-5,clothes,毒うさフーディー,毒ウサギの顔つきフーディー　かわいい,1000000,UI/Character/ASMR/ASMR_WearUp,1,ItemImages/Testpng/NoData,NotRank,UI/Character/ASMR/ASMR_WearDown
+5,clothes,毒うさフーディー,毒ウサギの顔つきフーディー　かわいい,1000000,UI/Character/ASMR/ASMR_WearUp,1,UI/DressIcon/UI_Shop_ASMR_Wear,NotRank,UI/Character/ASMR/ASMR_WearDown
 6,pants,毒うさスリッパ,毒ウサギの顔つきスリッパ　とってもかわいい,1000000,UI/Character/ASMR/ASMR_Pants,1,ItemImages/Testpng/NoData,NotRank,
 7,headpiece,ゲームヘッドホン,猫耳キュートなヘッドホン　性能はそこそこ,1000000,UI/Character/Game/Game_Accessory,1,UI/DressIcon/UI_Shop_Game_Accessory,NotRank,
 8,clothes,ゲームパーカー,色鮮やかなパーカー　とっても軽い,1000000,UI/Character/Game/Game_WearUp,1,UI/DressIcon/UI_Shop_Game_Wear,NotRank,UI/Character/Game/Game_WearDown
