@@ -91,6 +91,7 @@ public class SceneTransition : MonoBehaviour
         yield return null;
         yield return null;
 
+        TransitionSound.PlaySweep();   // 傘が動き出す瞬間に、効果音を鳴らす
         yield return sweep.Play();
 
         sweep.Hide();
