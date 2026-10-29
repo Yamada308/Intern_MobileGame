@@ -5,6 +5,54 @@ TextureImporter:
   - first:
       213: -5139023726942564310
     second: ASMR_WearDown_0
+  - first:
+      213: 3110553327991735873
+    second: ASMR_WearDown_1
+  - first:
+      213: 2639260770510759060
+    second: ASMR_WearDown_2
+  - first:
+      213: 4435935547753364750
+    second: ASMR_WearDown_3
+  - first:
+      213: -1922099952250879570
+    second: ASMR_WearDown_4
+  - first:
+      213: -1081383147810048443
+    second: ASMR_WearDown_5
+  - first:
+      213: -7506748001841351713
+    second: ASMR_WearDown_6
+  - first:
+      213: 7650311598485247633
+    second: ASMR_WearDown_7
+  - first:
+      213: -8023017192857268982
+    second: ASMR_WearDown_8
+  - first:
+      213: -3548797020084284544
+    second: ASMR_WearDown_9
+  - first:
+      213: 2525293654601844837
+    second: ASMR_WearDown_10
+  - first:
+      213: 4869994786794821726
+    second: ASMR_WearDown_11
+  - first:
+      213: -6396472889086587492
+    second: ASMR_WearDown_12
+  - first:
+      213: 2473656419690945660
+    second: ASMR_WearDown_13
+  - first:
+      213: 8878371043626380103
+    second: ASMR_WearDown_14
+  - first:
+      213: -872411948732066501
+    second: ASMR_WearDown_15
+  - first:
+      213: 3608977392486717616
+    second: ASMR_WearDown_16
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -116,10 +164,10 @@ TextureImporter:
       name: ASMR_WearDown_0
       rect:
         serializedVersion: 2
-        x: 288
-        y: 182
-        width: 1540
-        height: 3729
+        x: 617
+        y: 3046
+        width: 186
+        height: 467
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -130,6 +178,358 @@ TextureImporter:
       bones: []
       spriteID: a20d847e5258ea8b0800000000000000
       internalID: -5139023726942564310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ASMR_WearDown_1
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 3292
+        width: 83
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1464bd975c7ea2b20800000000000000
+      internalID: 3110553327991735873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ASMR_WearDown_2
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 3343
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 494eae7ffa980a420800000000000000
+      internalID: 2639260770510759060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ASMR_WearDown_3
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 3319
+        width: 9
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0dfd5ac0eb9f8d30800000000000000
+      internalID: 4435935547753364750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ASMR_WearDown_4
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 3141
+        width: 307
+        height: 416
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea18a43f6445355e0800000000000000
+      internalID: -1922099952250879570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ASMR_WearDown_5
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 3327
+        width: 32
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54630b8a1c72ef0f0800000000000000
+      internalID: -1081383147810048443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ASMR_WearDown_6
+      rect:
+        serializedVersion: 2
+        x: 821
+        y: 3317
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd37fdbf67ca2d790800000000000000
+      internalID: -7506748001841351713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ASMR_WearDown_7
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 3222
+        width: 96
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19693c0addd5b2a60800000000000000
+      internalID: 7650311598485247633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ASMR_WearDown_8
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 3201
+        width: 53
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0d04e0fe5488a090800000000000000
+      internalID: -8023017192857268982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ASMR_WearDown_9
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 3029
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08359ed99e320cec0800000000000000
+      internalID: -3548797020084284544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ASMR_WearDown_10
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 3008
+        width: 8
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56847140335ab0320800000000000000
+      internalID: 2525293654601844837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ASMR_WearDown_11
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 2990
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e58d8ecc472b59340800000000000000
+      internalID: 4869994786794821726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ASMR_WearDown_12
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 2958
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9dc39e1cc92b37a0800000000000000
+      internalID: -6396472889086587492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ASMR_WearDown_13
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 2938
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7c1b006861345220800000000000000
+      internalID: 2473656419690945660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ASMR_WearDown_14
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 1891
+        width: 93
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74be67fac6f463b70800000000000000
+      internalID: 8878371043626380103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ASMR_WearDown_15
+      rect:
+        serializedVersion: 2
+        x: 941
+        y: 1864
+        width: 99
+        height: 318
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b35d40274f194e3f0800000000000000
+      internalID: -872411948732066501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ASMR_WearDown_16
+      rect:
+        serializedVersion: 2
+        x: 1263
+        y: 1886
+        width: 124
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b8169931d9a51230800000000000000
+      internalID: 3608977392486717616
       vertices: []
       indices: 
       edges: []
@@ -149,6 +549,22 @@ TextureImporter:
       entries: []
     nameFileIdTable:
       ASMR_WearDown_0: -5139023726942564310
+      ASMR_WearDown_1: 3110553327991735873
+      ASMR_WearDown_10: 2525293654601844837
+      ASMR_WearDown_11: 4869994786794821726
+      ASMR_WearDown_12: -6396472889086587492
+      ASMR_WearDown_13: 2473656419690945660
+      ASMR_WearDown_14: 8878371043626380103
+      ASMR_WearDown_15: -872411948732066501
+      ASMR_WearDown_16: 3608977392486717616
+      ASMR_WearDown_2: 2639260770510759060
+      ASMR_WearDown_3: 4435935547753364750
+      ASMR_WearDown_4: -1922099952250879570
+      ASMR_WearDown_5: -1081383147810048443
+      ASMR_WearDown_6: -7506748001841351713
+      ASMR_WearDown_7: 7650311598485247633
+      ASMR_WearDown_8: -8023017192857268982
+      ASMR_WearDown_9: -3548797020084284544
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
