@@ -8,11 +8,14 @@ Event	ID	Name			Wwise Object Path	Notes
 	555622955	Stop_Music_InGame			\Default Work Unit\Music_Event\Stop_Music\Stop_Music_InGame	
 	565149447	Play_Music_Ending			\Default Work Unit\Music_Event\Play_Music\Play_Music_Ending	
 	689815390	Play_Music_Shop			\Default Work Unit\Music_Event\Play_Music\Play_Music_Shop	
+	742597398	Play_Music_Ending_True			\Default Work Unit\Music_Event\Play_Music\Play_Music_Ending_True	
 	962944353	Play_Music_InGame			\Default Work Unit\Music_Event\Play_Music\Play_Music_InGame	
 	1059710860	Resume_Music_InGame			\Default Work Unit\Music_Event\Pause-Resume_Music\Resume_Music_InGame	
 	1121121824	Play_Music_Title			\Default Work Unit\Music_Event\Play_Music\Play_Music_Title	
 	1151792820	Play_SE_Membership_Buy			\Default Work Unit\Play_SE\Play_SE_Membership_Buy	
+	1160908528	Pause_Music_Ending_True			\Default Work Unit\Music_Event\Pause-Resume_Music\Pause_Music_Ending_True	
 	1189013674	Resume_Music_Home			\Default Work Unit\Music_Event\Pause-Resume_Music\Resume_Music_Home	
+	1219482855	Stop_Music_InGame_Resume			\Default Work Unit\Music_Event\Stop_Music\Stop_Music_InGame_Resume	
 	1260200520	Play_SE_UI_Cancel			\Default Work Unit\Play_SE\Play_SE_UI_Cancel	
 	1346180692	Play_SE_Hingle_fade_Fail			\Default Work Unit\Play_SE\Play_SE_Hingle_fade_Fail	
 	1349091839	Stop_Music_Dress_up			\Default Work Unit\Music_Event\Stop_Music\Stop_Music_Dress_up	
@@ -20,32 +23,41 @@ Event	ID	Name			Wwise Object Path	Notes
 	1379892568	Pause_Music_Shop			\Default Work Unit\Music_Event\Pause-Resume_Music\Pause_Music_Shop	
 	1437232595	Play_SE_UI_Comment_Sort_Fail			\Default Work Unit\Play_SE\Play_SE_UI_Comment_Sort_Fail	
 	1593343107	Resume_Music_Shop			\Default Work Unit\Music_Event\Pause-Resume_Music\Resume_Music_Shop	
+	1684014280	Stop_Music_Ending_True			\Default Work Unit\Music_Event\Stop_Music\Stop_Music_Ending_True	
 	1831996345	Stop_Music_Home			\Default Work Unit\Music_Event\Stop_Music\Stop_Music_Home	
 	2216475119	Play_SE_UI_light_OK			\Default Work Unit\Play_SE\Play_SE_UI_light_OK	
 	2501608917	Play_SE_Shop_Tab			\Default Work Unit\Play_SE\Play_SE_Shop_Tab	
 	2664541043	Play_SE_UI_Shop_Buy			\Default Work Unit\Play_SE\Play_SE_UI_Shop_Buy	
 	2924111171	Play_Music_Home			\Default Work Unit\Music_Event\Play_Music\Play_Music_Home	
+	2993643437	Play_Music_InGame_Resume			\Default Work Unit\Music_Event\Play_Music\Play_Music_InGame_Resume	
 	2997895341	Pause_Music_Ending			\Default Work Unit\Music_Event\Pause-Resume_Music\Pause_Music_Ending	
 	3025838403	Resume_Music_Title			\Default Work Unit\Music_Event\Pause-Resume_Music\Resume_Music_Title	
+	3138408189	Resume_Music_Ending_True			\Default Work Unit\Music_Event\Pause-Resume_Music\Resume_Music_Ending_True	
 	3284458956	Play_SE_UI_Comment_Sort_Success			\Default Work Unit\Play_SE\Play_SE_UI_Comment_Sort_Success	
 	3341297941	Play_SE_UI_Game_Start			\Default Work Unit\Play_SE\Play_SE_UI_Game_Start	
 	3495291992	Resume_Music_Dress_up			\Default Work Unit\Music_Event\Pause-Resume_Music\Resume_Music_Dress_up	
 	3526662893	Play_Music_Dress_up			\Default Work Unit\Music_Event\Play_Music\Play_Music_Dress_up	
+	3567221729	Stop_Music_Ending_Bad			\Default Work Unit\Music_Event\Stop_Music\Stop_Music_Ending_Bad	
 	3717731566	Stop_Music_Title			\Default Work Unit\Music_Event\Stop_Music\Stop_Music_Title	
 	3879594178	Resume_Music_Ending			\Default Work Unit\Music_Event\Pause-Resume_Music\Resume_Music_Ending	
+	3926015227	Play_Music_Ending_Bad			\Default Work Unit\Music_Event\Play_Music\Play_Music_Ending_Bad	
 	3951622848	Stop_Music_Shop			\Default Work Unit\Music_Event\Stop_Music\Stop_Music_Shop	
+	4028432217	Pause_Music_Ending_Bad			\Default Work Unit\Music_Event\Pause-Resume_Music\Pause_Music_Ending_Bad	
 	4093580850	Play_SE_InGame_NormalChat			\Default Work Unit\Play_SE\Play_SE_InGame_NormalChat	
 	4117880273	Play_SE_UI__BuyCancel			\Default Work Unit\Play_SE\Play_SE_UI__BuyCancel	
 	4186588453	Stop_Music_Ending			\Default Work Unit\Music_Event\Stop_Music\Stop_Music_Ending	
+	4252605674	Resume_Music_Ending_Bad			\Default Work Unit\Music_Event\Pause-Resume_Music\Resume_Music_Ending_Bad	
 
 State Group	ID	Name			Wwise Object Path	Notes
-	1928787110	InGame_Sequence			\Default Work Unit\InGame_Sequence	
+	2678566748	InGame_State			\Default Work Unit\InGame_State	
 
 State	ID	Name	State Group			Notes
-	748895195	None	InGame_Sequence			
-	1601676008	Sequence_30	InGame_Sequence			
-	1685564039	Sequence_60	InGame_Sequence			
-	4141556140	Sequence_Normal	InGame_Sequence			
+	748895195	None	InGame_State			
+	936729721	Stage2	InGame_State			
+	936729722	Stage1	InGame_State			
+	1654524390	Stage3_Sequence_Normal	InGame_State			
+	2667973881	Stage3_Sequence_60	InGame_State			
+	2718306738	Stage3_Sequence_30	InGame_State			
 
 In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	88081043	Title	.cache\08\{08E05A41-1BFF-EB92-9DE9-0B1E3FAD0DE0}.wem		\Containers\Default Work Unit\Music_WorkUnit\Music_Title\Music_Title_In\Title		9216256
@@ -56,18 +68,22 @@ In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	169696124	SE_Shop_Tab	.cache\EB\{EB001117-1FC8-375E-C81A-36F425B49AE4}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_Shop_Tab		120768
 	226622669	SE_UI_App_Tap	.cache\46\{46B89068-C83B-5145-7235-5A1366609BF6}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_UI_App_Tap		116064
 	234751331	SE_UI_Shop_Buy	.cache\2F\{2FAA8F2A-4DBB-F24F-C2EA-3CF6419BF58E}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_UI_Shop_Buy		240160
-	248145726	InGame-Pre	.cache\7F\{7FB306CD-37FE-E3C0-4A8A-2AA163956E3A}.wem		\Containers\Default Work Unit\Music_WorkUnit\Music_InGames\Music_InGame-Pre\InGame-Pre		1323484
+	248145726	InGame-Pre	.cache\7F\{7FB306CD-37FE-E3C0-4A8A-2AA163956E3A}.wem		\Containers\Default Work Unit\Music_WorkUnit\Music_InGame-Resume\InGame-Pre		1323484
 	257182196	SE_Hingle_fade_Fail	.cache\0D\{0DF483AF-7A6E-6A0B-F345-B773E94525F1}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_Hingle_fade_Fail		509280
 	300365671	InGame3_30	.cache\76\{76F431F0-6087-E4D6-89D5-9A41E28A0DE8}.wem		\Containers\Default Work Unit\Music_WorkUnit\Music_InGames\Music_InGame\InGame3_30		11756780
+	320378088	InGame1	.cache\E7\{E7641A59-98A7-3538-B59E-4F60DAB1F033}.wem		\Containers\Default Work Unit\Music_WorkUnit\Music_InGames\Music_InGame\InGame1		18103048
 	335505970	Ending	.cache\E0\{E07E259E-5071-FBBD-504B-E39B21AA0F22}.wem		\Containers\Default Work Unit\Music_WorkUnit\Music_Ending\Music_Ending\Ending		17013356
 	343977037	SE_UI_light_OK	.cache\EE\{EECA996B-9264-FC50-E5AC-9C8CFC662912}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_UI_light_OK		144160
 	373811146	SE_UI_Comment_Sort_Success	.cache\A3\{A3C606B3-4CB5-1B93-8126-B7640DFE9FB0}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_UI_Comment_Sort_Success		247136
+	424495547	Ending_True	.cache\BF\{BF25BF66-6A57-2C12-9E13-670E0FF0B2FF}.wem		\Containers\Default Work Unit\Music_WorkUnit\Music_Ending_True\Music_Ending_True\Ending_True		19680240
 	487963818	Dress-up	.cache\6E\{6EB0854B-3F65-3F1A-3263-FEE4602ACA91}.wem		\Containers\Default Work Unit\Music_WorkUnit\Music_Dress-up\Music_Dress-up_In\Dress-up		16422288
 	504822238	SE_UI_Comment_Sort_Fail	.cache\47\{47B8A5E1-2985-8AB1-1BE3-414392517E17}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_UI_Comment_Sort_Fail		116064
 	656208715	SE_InGame_NormalChat	.cache\44\{44F1F386-2C0A-EE0C-F921-D5954D5687D1}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_InGame_NormalChat		120768
-	663247200	InGame	.cache\00\{0008F723-916D-D0A6-C85B-2C14C90434AB}.wem		\Containers\Default Work Unit\Music_WorkUnit\Music_InGames\Music_InGame\InGame		17835516
+	663247200	InGame3	.cache\00\{0008F723-916D-D0A6-C85B-2C14C90434AB}.wem		\Containers\Default Work Unit\Music_WorkUnit\Music_InGames\Music_InGame\InGame3		17835516
 	744591510	Shop	.cache\FE\{FE4CC0CF-C0FB-2475-BC1C-C3D324E1EF60}.wem		\Containers\Default Work Unit\Music_WorkUnit\Music_Shop\Music_Shop_In\Shop		19090444
 	786205999	Result	.cache\69\{69089944-C3C0-916A-CD1D-1F1376FF2C07}.wem		\Containers\Default Work Unit\Music_WorkUnit\Music_InGames\Music_Result\Result		3104908
+	831471060	InGame2	.cache\D2\{D27F912F-47F1-0166-65F1-E52B39F3504B}.wem		\Containers\Default Work Unit\Music_WorkUnit\Music_InGames\Music_InGame\InGame2		18045508
+	923344494	Ending_Bad	.cache\CC\{CC474C43-45A7-8751-7FDF-B5785485DBFD}.wem		\Containers\Default Work Unit\Music_WorkUnit\Music_Ending_Bad\Music_Ending_Bad_In\Ending_Bad		13906056
 	968452513	SE_InGame_SuperChat	.cache\B9\{B9CAE4C6-0CC6-9641-CCA7-67FDB20A934F}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_InGame_SuperChat		247136
 	972730046	SE_UI_ BuyCancel	.cache\2C\{2CD84AFC-00C7-F51E-C31F-A641172A4002}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_UI_ BuyCancel		240160
 	1032628934	SE_Membership_Buy	.cache\5C\{5C0A6268-8478-E056-2FD6-20B136944B90}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_Membership_Buy		247136

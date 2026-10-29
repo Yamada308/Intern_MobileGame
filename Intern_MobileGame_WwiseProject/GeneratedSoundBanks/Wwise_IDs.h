@@ -15,14 +15,19 @@ namespace AK
     {
         static const AkUniqueID PAUSE_MUSIC_DRESS_UP = 33990855U;
         static const AkUniqueID PAUSE_MUSIC_ENDING = 2997895341U;
+        static const AkUniqueID PAUSE_MUSIC_ENDING_BAD = 4028432217U;
+        static const AkUniqueID PAUSE_MUSIC_ENDING_TRUE = 1160908528U;
         static const AkUniqueID PAUSE_MUSIC_HOME = 522805889U;
         static const AkUniqueID PAUSE_MUSIC_INGAME = 21327379U;
         static const AkUniqueID PAUSE_MUSIC_SHOP = 1379892568U;
         static const AkUniqueID PAUSE_MUSIC_TITLE = 386834550U;
         static const AkUniqueID PLAY_MUSIC_DRESS_UP = 3526662893U;
         static const AkUniqueID PLAY_MUSIC_ENDING = 565149447U;
+        static const AkUniqueID PLAY_MUSIC_ENDING_BAD = 3926015227U;
+        static const AkUniqueID PLAY_MUSIC_ENDING_TRUE = 742597398U;
         static const AkUniqueID PLAY_MUSIC_HOME = 2924111171U;
         static const AkUniqueID PLAY_MUSIC_INGAME = 962944353U;
+        static const AkUniqueID PLAY_MUSIC_INGAME_RESUME = 2993643437U;
         static const AkUniqueID PLAY_MUSIC_SHOP = 689815390U;
         static const AkUniqueID PLAY_MUSIC_TITLE = 1121121824U;
         static const AkUniqueID PLAY_SE_HINGLE_FADE_FAIL = 1346180692U;
@@ -41,32 +46,39 @@ namespace AK
         static const AkUniqueID PLAY_SE_UI_SHOP_BUY = 2664541043U;
         static const AkUniqueID RESUME_MUSIC_DRESS_UP = 3495291992U;
         static const AkUniqueID RESUME_MUSIC_ENDING = 3879594178U;
+        static const AkUniqueID RESUME_MUSIC_ENDING_BAD = 4252605674U;
+        static const AkUniqueID RESUME_MUSIC_ENDING_TRUE = 3138408189U;
         static const AkUniqueID RESUME_MUSIC_HOME = 1189013674U;
         static const AkUniqueID RESUME_MUSIC_INGAME = 1059710860U;
         static const AkUniqueID RESUME_MUSIC_SHOP = 1593343107U;
         static const AkUniqueID RESUME_MUSIC_TITLE = 3025838403U;
         static const AkUniqueID STOP_MUSIC_DRESS_UP = 1349091839U;
         static const AkUniqueID STOP_MUSIC_ENDING = 4186588453U;
+        static const AkUniqueID STOP_MUSIC_ENDING_BAD = 3567221729U;
+        static const AkUniqueID STOP_MUSIC_ENDING_TRUE = 1684014280U;
         static const AkUniqueID STOP_MUSIC_HOME = 1831996345U;
         static const AkUniqueID STOP_MUSIC_INGAME = 555622955U;
+        static const AkUniqueID STOP_MUSIC_INGAME_RESUME = 1219482855U;
         static const AkUniqueID STOP_MUSIC_SHOP = 3951622848U;
         static const AkUniqueID STOP_MUSIC_TITLE = 3717731566U;
     } // namespace EVENTS
 
     namespace STATES
     {
-        namespace INGAME_SEQUENCE
+        namespace INGAME_STATE
         {
-            static const AkUniqueID GROUP = 1928787110U;
+            static const AkUniqueID GROUP = 2678566748U;
 
             namespace STATE
             {
                 static const AkUniqueID NONE = 748895195U;
-                static const AkUniqueID SEQUENCE_30 = 1601676008U;
-                static const AkUniqueID SEQUENCE_60 = 1685564039U;
-                static const AkUniqueID SEQUENCE_NORMAL = 4141556140U;
+                static const AkUniqueID STAGE1 = 936729722U;
+                static const AkUniqueID STAGE2 = 936729721U;
+                static const AkUniqueID STAGE3_SEQUENCE_30 = 2718306738U;
+                static const AkUniqueID STAGE3_SEQUENCE_60 = 2667973881U;
+                static const AkUniqueID STAGE3_SEQUENCE_NORMAL = 1654524390U;
             } // namespace STATE
-        } // namespace INGAME_SEQUENCE
+        } // namespace INGAME_STATE
 
     } // namespace STATES
 
