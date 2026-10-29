@@ -23,6 +23,7 @@ public class SwipeJudge : MonoBehaviour
 
     [Header("倍率(任意)")]
     [SerializeField] ComboMultiplier multiplier;   // 未登録なら、いつも1倍
+    [SerializeField] GoodsEffect goods;            // グッズによる収益アップ。空なら、シーンから自動で探す(なければ、いつも1倍)
 
     int score;
     int correctCount;
@@ -65,6 +66,7 @@ public class SwipeJudge : MonoBehaviour
     void Start()
     {
         if (timing == null) timing = FindFirstObjectByType<TimingJudge>();
+        if (goods == null) goods = FindFirstObjectByType<GoodsEffect>();
 
         if (multiplier == null)
             Debug.Log("SwipeJudge: Multiplier が未登録なので、倍率はかかりません(いつも1倍)。", this);
@@ -110,7 +112,9 @@ public class SwipeJudge : MonoBehaviour
             // 正解の点数には、天晴・上々の割合と、今の連続成功の倍率をかける(不正解の減点にはかけない)
             float m = 1f;
             if (multiplier != null) m = multiplier.Current;
-            score += Mathf.RoundToInt(correctPoint * RateOf(grade) * m);
+            float g = 1f;
+            if (goods != null) g = goods.RevenueMultiplier;   // グッズで収益アップ(スーパーチャットには、かけない)
+            score += Mathf.RoundToInt(correctPoint * RateOf(grade) * m * g);
             correctCount++;
         }
         else
