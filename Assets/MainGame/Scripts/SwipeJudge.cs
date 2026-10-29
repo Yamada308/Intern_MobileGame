@@ -81,7 +81,7 @@ public class SwipeJudge : MonoBehaviour
         if (RowSwiped != null) RowSwiped(row, dir, grade);
     }
 
-    /// スーパーチャットを獲得した。金額がそのまま点数になる(連続成功の倍率はかけない)。連続成功には数える
+    /// スーパーチャットを獲得した。金額がそのまま点数になる(連続成功の倍率はかけない)。連続成功には数える 使ってない
     public void ReportSuperChat(int yen, TimingGrade grade)
     {
         score += yen;

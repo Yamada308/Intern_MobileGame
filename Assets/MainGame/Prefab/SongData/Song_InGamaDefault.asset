@@ -17,6 +17,6 @@ MonoBehaviour:
   bgmEvent:
     idInternal: 0
     valueGuidInternal: 
-    WwiseObjectReference: {fileID: 11400000, guid: 32434176f1f08f844bbc1e5fc33c1bd8, type: 2}
+    WwiseObjectReference: {fileID: 11400000, guid: 0029de77432e2a04ca6a36a1ff295230, type: 2}
   bpm: 83
   firstBeatSeconds: 0

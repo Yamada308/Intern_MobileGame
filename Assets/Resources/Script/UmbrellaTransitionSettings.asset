@@ -16,3 +16,7 @@ MonoBehaviour:
   - {fileID: 7103636003490719658, guid: 4ce21ddb053b97b4abedfb06a9011a9e, type: 3}
   - {fileID: 4239933877794409328, guid: 7d03e552268bc4a4a8166f51ea3f23d3, type: 3}
   - {fileID: -1676716559215368464, guid: 6224525d2a6f864439231511733e33bd, type: 3}
+  sweepSE:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: f2723ce79bde6fa4b9441684ff86fea6, type: 2}
