@@ -2,11 +2,10 @@
     "version": 1,
     "money": 4886510,
     "membershipRank": 3,
-  "unlockedEnding": [
-    1,
-    2,
-    3
-  ],
+    "unlockedEnding": [
+        2,
+        3
+    ],
     "lastRank": "B",
-    "isTutorial": false
+    "isTutorial": true
 }

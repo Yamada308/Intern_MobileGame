@@ -36,7 +36,7 @@ public class ChangePage : MonoBehaviour
     public void PageChange()
     {
         // ページが6ページ以内なら
-        if (currentPage < 6)
+        if (currentPage < 7)
         {
             // 現在のページのテキストを表示
             textController.MoveText(EndingManager.Instance.GetText()[currentPage]);
@@ -55,8 +55,8 @@ public class ChangePage : MonoBehaviour
 
             textController.SetIsMoveText(false);
         }
-        // ページが6ページ以上ならホームに戻る
-        else if (currentPage >= 5)
+        // ページが7ページ以上ならホームに戻る
+        else if (currentPage >= 6)
         {
             ChangeScene.Instance.SceneChange("TitleScene");
         }
