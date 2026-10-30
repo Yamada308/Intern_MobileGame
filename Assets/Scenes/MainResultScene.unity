@@ -687,9 +687,9 @@ MonoBehaviour:
   useComma: 1
   commaScale: 0.4
   suffixScale: 1
-  minDigits: 700
+  minDigits: 1
   tint: {r: 1, g: 1, b: 1, a: 1}
-  maxWidth: 0
+  maxWidth: 700
 --- !u!114 &1004590279
 MonoBehaviour:
   m_ObjectHideFlags: 0
