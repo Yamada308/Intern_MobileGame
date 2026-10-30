@@ -1071,7 +1071,7 @@ MonoBehaviour:
   trueBGM:
     idInternal: 0
     valueGuidInternal: 
-    WwiseObjectReference: {fileID: 11400000, guid: 45fd2031f499a9a48a54bf893ea0d251, type: 2}
+    WwiseObjectReference: {fileID: 11400000, guid: 57d172ceba9fd2246a61abfd59d6d4c3, type: 2}
   happyBGM:
     idInternal: 0
     valueGuidInternal: 
@@ -1079,7 +1079,7 @@ MonoBehaviour:
   badBGM:
     idInternal: 0
     valueGuidInternal: 
-    WwiseObjectReference: {fileID: 11400000, guid: 4b42579eae2663147858f48bf5bb3b7f, type: 2}
+    WwiseObjectReference: {fileID: 11400000, guid: a7ae772075b154a43aeb1a37d22e86e6, type: 2}
   BGMFadeMs: 1000
   currentEndingType: 2
 --- !u!4 &1455760397
