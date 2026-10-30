@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 1c24847f4d6b65e46a66ea3216aba2ec
+guid: 1ae55ab546ed6f044b08f4c514c3502e
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -1434162846758053398
-    second: "\u80E1\u6843_0"
+      213: -1873751692608403641
+    second: Shop_Goods_nishiobakery_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -46,7 +46,7 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 2
+  spriteMode: 1
   spriteExtrude: 1
   spriteMeshType: 1
   alignment: 0
@@ -113,13 +113,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: "\u80E1\u6843_0"
+      name: Shop_Goods_nishiobakery_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 1080
-        height: 1080
+        x: 56
+        y: 238
+        width: 1914
+        height: 1530
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -128,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: ae95ce84d74d81ce0800000000000000
-      internalID: -1434162846758053398
+      spriteID: 7470acc53c81ff5e0800000000000000
+      internalID: -1873751692608403641
       vertices: []
       indices: 
       edges: []
@@ -138,7 +138,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 5e97eb03825dee720800000000000000
     internalID: 0
     vertices: []
     indices: 
@@ -148,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      "\u80E1\u6843_0": -1434162846758053398
+      Shop_Goods_nishiobakery_0: -1873751692608403641
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

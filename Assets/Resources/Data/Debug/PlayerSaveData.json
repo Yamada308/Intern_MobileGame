@@ -3,8 +3,10 @@
     "money": 4886510,
     "membershipRank": 3,
     "unlockedEnding": [
+        1,
         2,
         3
     ],
-    "lastRank": "B"
+    "lastRank": "B",
+    "isTutorial": false
 }
