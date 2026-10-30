@@ -28,6 +28,7 @@ public class ItemData
     public int itemBuyCountMax; // アイテムの購入可能最大数
     public string iconAssetsPass;   // アイコンの画像パス
     public MembershipRankType itemRank;
+    public EndingType endingType;
     public string clothesDownAssetsPass;    // 服の後ろレイヤーのパスこれが一番最後になるようにすること
 
 }
@@ -113,7 +114,9 @@ public class ItemDatabaseCSV : MonoBehaviour
                 iconAssetsPass = values[7], // 服の場合に表示するアイコン画像
                 itemRank = System.Enum.TryParse(values[8], true, out MembershipRankType rankType)   // メンバーシップランクを取得
                            ? rankType : MembershipRankType.NotRank,
-                clothesDownAssetsPass = values.Length > 9 ? values[9] : string.Empty,    // 6番目が存在する場合のみ読み込むほかの項目を追加する場合一番最後に
+                endingType = System.Enum.TryParse(values[9], true, out EndingType endType)   // エンドタイプを取得
+                           ? endType : EndingType.None,
+                clothesDownAssetsPass = values.Length > 10 ? values[10] : string.Empty,    // 6番目が存在する場合のみ読み込むほかの項目を追加する場合一番最後に
 
             };
             

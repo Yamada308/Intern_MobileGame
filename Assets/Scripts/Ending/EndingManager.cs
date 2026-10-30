@@ -4,7 +4,8 @@ using UnityEngine.UI;
 
 public enum EndingType
 {
-    True = 1,   // トゥルー
+    None,
+    True,   // トゥルー
     Happy,      // ハッピー
     Bad,        // バッド
 
