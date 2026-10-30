@@ -35,7 +35,7 @@ public class TutorialPage : MonoBehaviour
             pageImage[i].sprite = pageOffSprite;
         }
 
-        pageImage[TutorialManager.Instance.currentPage - 1].sprite = pageOnSprite;
+        pageImage[TutorialManager.Instance.currentPage].sprite = pageOnSprite;
     }
 
 }

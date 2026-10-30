@@ -9,6 +9,8 @@ public class TutorialManager : MonoBehaviour
     [SerializeField][Header("表示するイメージ")] private Image pageImage;
     [SerializeField][Header("それぞれで表示するページのスプライト")] private List<Sprite> pageSprite;
 
+    [SerializeField][Header("trueにすると最後のスワイプでゲームシーンに飛ぶ")] public bool isScene = false;
+
     /// <summary>
     /// 外部からページの色々を取得
     /// </summary>
@@ -34,10 +36,31 @@ public class TutorialManager : MonoBehaviour
 
     public void UpdateTutorialPage()
     {
-        pageImage.sprite = pageSprite[currentPage - 1];
+
+        
+
+        
+        pageImage.sprite = pageSprite[currentPage];
+        
 
     }
 
 
+    /// <summary>
+    /// チュートリアルがまだ見視聴であればセーブデータのリストに見たことを覚えさせる
+    /// </summary>
+    public void SaveUnlockedTutorial()
+    {
+        var saveData = PlayerSaveDataManager.Instance.Data;
+
+        // セーブデータのチュートリアルフラグを更新
+        saveData.isTutorial = true;
+
+        // PlayerSaveDataManager の Save() を呼んでファイルに書き出す
+        PlayerSaveDataManager.Instance.Save();
+
+    }
 
 }
+
+

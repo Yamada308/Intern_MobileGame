@@ -17,6 +17,12 @@ public class TutorialSwipeController : MonoBehaviour, IBeginDragHandler, IDragHa
         OnPageChanged();
     }
 
+    void OnEnable()
+    {
+        TutorialManager.Instance.currentPage = 0;
+        OnPageChanged();
+    }
+
     public void OnBeginDrag(PointerEventData eventData)
     {
         // ドラッグ開始位置を記録
@@ -76,7 +82,21 @@ public class TutorialSwipeController : MonoBehaviour, IBeginDragHandler, IDragHa
 
     private void OnPageChanged()
     {
-        TutorialManager.Instance.UpdateTutorialPage();
-        TutorialPage.Instance.UpdatepafeCount();
+        if (TutorialManager.Instance.isScene && TutorialManager.Instance.currentPage >= TutorialManager.Instance.MaxPageCount)
+        {
+            TutorialManager.Instance.SaveUnlockedTutorial();
+
+            ChangeScene.Instance.SceneChange("MainGameScene");
+        }
+
+        else if (TutorialManager.Instance.currentPage < TutorialManager.Instance.MaxPageCount)
+        {
+            if (TutorialManager.Instance != null && TutorialPage.Instance != null)
+            {
+                TutorialManager.Instance.UpdateTutorialPage();
+                TutorialPage.Instance.UpdatepafeCount();
+            }
+        }
     }
 }
+
