@@ -1,8 +1,10 @@
 {
     "version": 1,
-    "money": 0,
-    "membershipRank": 0,
-    "unlockedEnding": [],
-    "lastRank": "",
-    "isTutorial": true
+    "money": 4886510,
+    "membershipRank": 3,
+    "unlockedEnding": [
+        2,
+        3
+    ],
+    "lastRank": "B"
 }
