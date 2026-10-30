@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{DB5967B5-BD9C-4DCD-985E-16E859B14114}",
     "Language": "SFX",
-    "Hash": "{49CF703A-E6E1-2ACA-9A3C-FC5F5E4B22D1}",
+    "Hash": "{9611ECB3-F3B8-7047-1688-4BE088C78355}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Main",
     "ShortName": "Main",
     "Path": "Main.bnk",
@@ -876,7 +876,8 @@
          "GroupType": "Switch",
          "GroupId": "845998113",
          "Id": "1160234136",
-         "GUID": "{907EE287-D2DF-47E3-9A3A-D9E6FCB7900C}"
+         "GUID": "{907EE287-D2DF-47E3-9A3A-D9E6FCB7900C}",
+         "Default": "true"
         },
         "MediaRefs": [
          {
@@ -928,7 +929,8 @@
          "GroupType": "Switch",
          "GroupId": "845998113",
          "Id": "1160234136",
-         "GUID": "{907EE287-D2DF-47E3-9A3A-D9E6FCB7900C}"
+         "GUID": "{907EE287-D2DF-47E3-9A3A-D9E6FCB7900C}",
+         "Default": "true"
         },
         "MediaRefs": [
          {
@@ -991,7 +993,8 @@
          "GroupType": "Switch",
          "GroupId": "845998113",
          "Id": "1160234136",
-         "GUID": "{907EE287-D2DF-47E3-9A3A-D9E6FCB7900C}"
+         "GUID": "{907EE287-D2DF-47E3-9A3A-D9E6FCB7900C}",
+         "Default": "true"
         },
         "MediaRefs": [
          {
@@ -1043,7 +1046,8 @@
          "GroupType": "Switch",
          "GroupId": "845998113",
          "Id": "1160234136",
-         "GUID": "{907EE287-D2DF-47E3-9A3A-D9E6FCB7900C}"
+         "GUID": "{907EE287-D2DF-47E3-9A3A-D9E6FCB7900C}",
+         "Default": "true"
         },
         "MediaRefs": [
          {
@@ -1106,7 +1110,8 @@
          "GroupType": "Switch",
          "GroupId": "845998113",
          "Id": "1160234136",
-         "GUID": "{907EE287-D2DF-47E3-9A3A-D9E6FCB7900C}"
+         "GUID": "{907EE287-D2DF-47E3-9A3A-D9E6FCB7900C}",
+         "Default": "true"
         },
         "MediaRefs": [
          {
@@ -1158,7 +1163,8 @@
          "GroupType": "Switch",
          "GroupId": "845998113",
          "Id": "1160234136",
-         "GUID": "{907EE287-D2DF-47E3-9A3A-D9E6FCB7900C}"
+         "GUID": "{907EE287-D2DF-47E3-9A3A-D9E6FCB7900C}",
+         "Default": "true"
         },
         "MediaRefs": [
          {
@@ -1221,7 +1227,8 @@
          "GroupType": "Switch",
          "GroupId": "845998113",
          "Id": "1160234136",
-         "GUID": "{907EE287-D2DF-47E3-9A3A-D9E6FCB7900C}"
+         "GUID": "{907EE287-D2DF-47E3-9A3A-D9E6FCB7900C}",
+         "Default": "true"
         },
         "MediaRefs": [
          {
@@ -1273,7 +1280,8 @@
          "GroupType": "Switch",
          "GroupId": "845998113",
          "Id": "1160234136",
-         "GUID": "{907EE287-D2DF-47E3-9A3A-D9E6FCB7900C}"
+         "GUID": "{907EE287-D2DF-47E3-9A3A-D9E6FCB7900C}",
+         "Default": "true"
         },
         "MediaRefs": [
          {
@@ -1462,7 +1470,8 @@
          "GroupType": "Switch",
          "GroupId": "845998113",
          "Id": "1160234136",
-         "GUID": "{907EE287-D2DF-47E3-9A3A-D9E6FCB7900C}"
+         "GUID": "{907EE287-D2DF-47E3-9A3A-D9E6FCB7900C}",
+         "Default": "true"
         },
         "MediaRefs": [
          {
@@ -1514,7 +1523,8 @@
          "GroupType": "Switch",
          "GroupId": "845998113",
          "Id": "1160234136",
-         "GUID": "{907EE287-D2DF-47E3-9A3A-D9E6FCB7900C}"
+         "GUID": "{907EE287-D2DF-47E3-9A3A-D9E6FCB7900C}",
+         "Default": "true"
         },
         "MediaRefs": [
          {
@@ -1577,7 +1587,8 @@
          "GroupType": "Switch",
          "GroupId": "845998113",
          "Id": "1160234136",
-         "GUID": "{907EE287-D2DF-47E3-9A3A-D9E6FCB7900C}"
+         "GUID": "{907EE287-D2DF-47E3-9A3A-D9E6FCB7900C}",
+         "Default": "true"
         },
         "MediaRefs": [
          {
@@ -1629,7 +1640,8 @@
          "GroupType": "Switch",
          "GroupId": "845998113",
          "Id": "1160234136",
-         "GUID": "{907EE287-D2DF-47E3-9A3A-D9E6FCB7900C}"
+         "GUID": "{907EE287-D2DF-47E3-9A3A-D9E6FCB7900C}",
+         "Default": "true"
         },
         "MediaRefs": [
          {
@@ -1692,7 +1704,8 @@
          "GroupType": "Switch",
          "GroupId": "845998113",
          "Id": "1160234136",
-         "GUID": "{907EE287-D2DF-47E3-9A3A-D9E6FCB7900C}"
+         "GUID": "{907EE287-D2DF-47E3-9A3A-D9E6FCB7900C}",
+         "Default": "true"
         },
         "MediaRefs": [
          {
@@ -1744,7 +1757,8 @@
          "GroupType": "Switch",
          "GroupId": "845998113",
          "Id": "1160234136",
-         "GUID": "{907EE287-D2DF-47E3-9A3A-D9E6FCB7900C}"
+         "GUID": "{907EE287-D2DF-47E3-9A3A-D9E6FCB7900C}",
+         "Default": "true"
         },
         "MediaRefs": [
          {
@@ -2300,6 +2314,6 @@
     ]
    }
   ],
-  "FileHash": "{127C9C22-9526-08DD-27AE-1B06B2BE644D}"
+  "FileHash": "{3DEA98C7-2ACD-52A4-2473-C3F07E120219}"
  }
 }
