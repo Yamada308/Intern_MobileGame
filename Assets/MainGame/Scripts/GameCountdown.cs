@@ -22,6 +22,13 @@ public class GameCountdown : MonoBehaviour
     [SerializeField] float fadeSeconds = 0.4f;   // 背景が消えるまでの時間
 
     bool holding;
+    bool finished;   // 「START!」の表示まで、全部終わったか
+
+    /// カウントダウンの演出が、全部終わったか(「START!」が消えたあと)。それまでは、ポーズを押せないようにする目印
+    public bool IsFinished
+    {
+        get { return finished; }
+    }
 
     /// カウントダウンが終わって、ゲームが始まった瞬間に1回呼ばれる
     public event Action Completed;
@@ -31,6 +38,7 @@ public class GameCountdown : MonoBehaviour
     {
         if (view == null)
         {
+            finished = true;   // 演出がなければ、最初から終わっている
             return;
         }
         holding = true;
@@ -86,5 +94,6 @@ public class GameCountdown : MonoBehaviour
 
         yield return new WaitForSecondsRealtime(goSeconds);
         yield return view.FadeOut(fadeSeconds);
+        finished = true;
     }
 }
