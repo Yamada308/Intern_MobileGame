@@ -52,7 +52,7 @@ public class ChatRow : MonoBehaviour
         background.color = bg;                           // 背景色を設定
         header.gameObject.SetActive(true);               // ヘッダーを表示
         header.color = fg;                               // ヘッダーの文字色を設定
-        header.text = user + "  ¥" + yen.ToString("N0"); // ユーザー名と金額を表示
+        header.text = "¥" + yen.ToString("N0") + "  " + user; // 金額を先に出す(名前が長くても、金額が切れないように)
         text.gameObject.SetActive(msg.Length > 0);       // 本文がある場合のみ表示
         text.color = fg;                                 // 本文の文字色を設定
         text.text = msg;                                 // 本文を表示
