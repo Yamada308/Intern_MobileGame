@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{CD972516-E528-45E3-924C-1A92AED52792}" SchemaVersion="133">
 	<Switches>
-		<WorkUnit Name="Default Work Unit" ID="{CD972516-E528-45E3-924C-1A92AED52792}" PersistMode="Standalone"/>
+		<WorkUnit Name="Default Work Unit" ID="{CD972516-E528-45E3-924C-1A92AED52792}" PersistMode="Standalone">
+			<ChildrenList>
+				<SwitchGroup Name="UI_Style" ID="{27B514A4-9B88-4924-9F04-3152157FF125}">
+					<ChildrenList>
+						<Switch Name="Normal" ID="{907EE287-D2DF-47E3-9A3A-D9E6FCB7900C}"/>
+						<Switch Name="Game" ID="{E9CC7AC1-F352-48D0-9323-8915B825D195}"/>
+						<Switch Name="ASMR" ID="{BAD5039C-F02E-45AF-80FC-A7D7DEC40343}"/>
+						<Switch Name="Song" ID="{B1EAC8D4-D989-4809-9516-86D6EC6A4250}"/>
+					</ChildrenList>
+				</SwitchGroup>
+			</ChildrenList>
+		</WorkUnit>
 	</Switches>
 </WwiseDocument>

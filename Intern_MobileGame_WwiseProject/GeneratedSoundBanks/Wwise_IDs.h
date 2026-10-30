@@ -32,19 +32,25 @@ namespace AK
         static const AkUniqueID PLAY_MUSIC_SHOP = 689815390U;
         static const AkUniqueID PLAY_MUSIC_TITLE = 1121121824U;
         static const AkUniqueID PLAY_SE_HINGLE_FADE_FAIL = 1346180692U;
-        static const AkUniqueID PLAY_SE_INGAME_NORMALCHAT = 4093580850U;
+        static const AkUniqueID PLAY_SE_INGAME_CHAT = 3529857139U;
         static const AkUniqueID PLAY_SE_INGAME_SUPERCHAT = 1361527580U;
         static const AkUniqueID PLAY_SE_MEMBERSHIP_BUY = 1151792820U;
         static const AkUniqueID PLAY_SE_SHOP_TAB = 2501608917U;
         static const AkUniqueID PLAY_SE_UI__BUYCANCEL = 4117880273U;
         static const AkUniqueID PLAY_SE_UI_APP_TAP = 168694649U;
         static const AkUniqueID PLAY_SE_UI_CANCEL = 1260200520U;
+        static const AkUniqueID PLAY_SE_UI_COMMENT_SORT_COUNT1 = 2644222345U;
+        static const AkUniqueID PLAY_SE_UI_COMMENT_SORT_COUNT2 = 2644222346U;
+        static const AkUniqueID PLAY_SE_UI_COMMENT_SORT_COUNT3 = 2644222347U;
         static const AkUniqueID PLAY_SE_UI_COMMENT_SORT_FAIL = 1437232595U;
         static const AkUniqueID PLAY_SE_UI_COMMENT_SORT_SUCCESS = 3284458956U;
         static const AkUniqueID PLAY_SE_UI_GAME_START = 3341297941U;
         static const AkUniqueID PLAY_SE_UI_HEAVY_OK = 329688140U;
         static const AkUniqueID PLAY_SE_UI_LIGHT_OK = 2216475119U;
+        static const AkUniqueID PLAY_SE_UI_SCREEN_TAP = 2562197396U;
         static const AkUniqueID PLAY_SE_UI_SHOP_BUY = 2664541043U;
+        static const AkUniqueID PLAY_SE_UI_STAGESTART = 434917848U;
+        static const AkUniqueID PLAY_SE_UI_TAP = 3756964913U;
         static const AkUniqueID RESUME_MUSIC_DRESS_UP = 3495291992U;
         static const AkUniqueID RESUME_MUSIC_ENDING = 3879594178U;
         static const AkUniqueID RESUME_MUSIC_ENDING_BAD = 4252605674U;
@@ -83,6 +89,23 @@ namespace AK
         } // namespace INGAME_STATE
 
     } // namespace STATES
+
+    namespace SWITCHES
+    {
+        namespace UI_STYLE
+        {
+            static const AkUniqueID GROUP = 845998113U;
+
+            namespace SWITCH
+            {
+                static const AkUniqueID ASMR = 3082395488U;
+                static const AkUniqueID GAME = 702482391U;
+                static const AkUniqueID NORMAL = 1160234136U;
+                static const AkUniqueID SONG = 804823466U;
+            } // namespace SWITCH
+        } // namespace UI_STYLE
+
+    } // namespace SWITCHES
 
     namespace GAME_PARAMETERS
     {

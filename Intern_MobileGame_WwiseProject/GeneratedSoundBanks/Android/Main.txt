@@ -4,6 +4,7 @@ Event	ID	Name			Wwise Object Path	Notes
 	168694649	Play_SE_UI_App_Tap			\Default Work Unit\Play_SE\Play_SE_UI_App_Tap	
 	329688140	Play_SE_UI_heavy_OK			\Default Work Unit\Play_SE\Play_SE_UI_heavy_OK	
 	386834550	Pause_Music_Title			\Default Work Unit\Music_Event\Pause-Resume_Music\Pause_Music_Title	
+	434917848	Play_SE_UI_StageStart			\Default Work Unit\Play_SE\Play_SE_UI_StageStart	
 	522805889	Pause_Music_Home			\Default Work Unit\Music_Event\Pause-Resume_Music\Pause_Music_Home	
 	555622955	Stop_Music_InGame			\Default Work Unit\Music_Event\Stop_Music\Stop_Music_InGame	
 	565149447	Play_Music_Ending			\Default Work Unit\Music_Event\Play_Music\Play_Music_Ending	
@@ -27,6 +28,10 @@ Event	ID	Name			Wwise Object Path	Notes
 	1831996345	Stop_Music_Home			\Default Work Unit\Music_Event\Stop_Music\Stop_Music_Home	
 	2216475119	Play_SE_UI_light_OK			\Default Work Unit\Play_SE\Play_SE_UI_light_OK	
 	2501608917	Play_SE_Shop_Tab			\Default Work Unit\Play_SE\Play_SE_Shop_Tab	
+	2562197396	Play_SE_UI_Screen_Tap			\Default Work Unit\Play_SE\Play_SE_UI_Screen_Tap	
+	2644222345	Play_SE_UI_Comment_Sort_Count1			\Default Work Unit\Play_SE\Play_SE_UI_Comment_Sort_Count1	
+	2644222346	Play_SE_UI_Comment_Sort_Count2			\Default Work Unit\Play_SE\Play_SE_UI_Comment_Sort_Count2	
+	2644222347	Play_SE_UI_Comment_Sort_Count3			\Default Work Unit\Play_SE\Play_SE_UI_Comment_Sort_Count3	
 	2664541043	Play_SE_UI_Shop_Buy			\Default Work Unit\Play_SE\Play_SE_UI_Shop_Buy	
 	2750332596	Stop_Music_InGame_Pause			\Default Work Unit\Music_Event\Stop_Music\Stop_Music_InGame_Pause	
 	2924111171	Play_Music_Home			\Default Work Unit\Music_Event\Play_Music\Play_Music_Home	
@@ -39,16 +44,26 @@ Event	ID	Name			Wwise Object Path	Notes
 	3341297941	Play_SE_UI_Game_Start			\Default Work Unit\Play_SE\Play_SE_UI_Game_Start	
 	3495291992	Resume_Music_Dress_up			\Default Work Unit\Music_Event\Pause-Resume_Music\Resume_Music_Dress_up	
 	3526662893	Play_Music_Dress_up			\Default Work Unit\Music_Event\Play_Music\Play_Music_Dress_up	
+	3529857139	Play_SE_InGame_Chat			\Default Work Unit\Play_SE\Play_SE_InGame_Chat	
 	3567221729	Stop_Music_Ending_Bad			\Default Work Unit\Music_Event\Stop_Music\Stop_Music_Ending_Bad	
 	3717731566	Stop_Music_Title			\Default Work Unit\Music_Event\Stop_Music\Stop_Music_Title	
+	3756964913	Play_SE_UI_Tap			\Default Work Unit\Play_SE\Play_SE_UI_Tap	
 	3879594178	Resume_Music_Ending			\Default Work Unit\Music_Event\Pause-Resume_Music\Resume_Music_Ending	
 	3926015227	Play_Music_Ending_Bad			\Default Work Unit\Music_Event\Play_Music\Play_Music_Ending_Bad	
 	3951622848	Stop_Music_Shop			\Default Work Unit\Music_Event\Stop_Music\Stop_Music_Shop	
 	4028432217	Pause_Music_Ending_Bad			\Default Work Unit\Music_Event\Pause-Resume_Music\Pause_Music_Ending_Bad	
-	4093580850	Play_SE_InGame_NormalChat			\Default Work Unit\Play_SE\Play_SE_InGame_NormalChat	
 	4117880273	Play_SE_UI__BuyCancel			\Default Work Unit\Play_SE\Play_SE_UI__BuyCancel	
 	4186588453	Stop_Music_Ending			\Default Work Unit\Music_Event\Stop_Music\Stop_Music_Ending	
 	4252605674	Resume_Music_Ending_Bad			\Default Work Unit\Music_Event\Pause-Resume_Music\Resume_Music_Ending_Bad	
+
+Switch Group	ID	Name			Wwise Object Path	Notes
+	845998113	UI_Style			\Default Work Unit\UI_Style	
+
+Switch	ID	Name	Switch Group			Notes
+	702482391	Game	UI_Style			
+	804823466	Song	UI_Style			
+	1160234136	Normal	UI_Style			
+	3082395488	ASMR	UI_Style			
 
 State Group	ID	Name			Wwise Object Path	Notes
 	2678566748	InGame_State			\Default Work Unit\InGame_State	
@@ -62,32 +77,59 @@ State	ID	Name	State Group			Notes
 	2718306738	Stage3_Sequence_30	InGame_State			
 
 In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
+	39899899	SE_Game_UI_Game_Start	.cache\38\{381DD34F-3332-6590-E379-2732204F2CF8}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_UI_Game_Start\SE_Game_UI_Game_Start		495456
 	88081043	Title	.cache\08\{08E05A41-1BFF-EB92-9DE9-0B1E3FAD0DE0}.wem		\Containers\Default Work Unit\Music_WorkUnit\Music_Title\Music_Title_In\Title		9216256
-	95939637	SE_UI_heavy_OK	.cache\BC\{BC770A05-0136-62C3-01E2-186D796D78DD}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_UI_heavy_OK		247136
-	129021201	SE_UI_Cancel	.cache\3A\{3AEC9DCE-6467-FD8F-8E05-1B4810D7F18B}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_UI_Cancel		240160
+	95939637	SE_UI_heavy_OK	.cache\B4\{B479234C-F6CC-829B-8178-D279BBD62401}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_UI_heavy_OK\SE_UI_heavy_OK		251936
+	98964831	SE_UI_StageStart	.cache\3E\{3EFDC370-9100-C784-5D31-5F9696C5D36E}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_UI_StageStart		120864
+	129021201	SE_UI_Cancel	.cache\8D\{8DA85451-782E-1632-117E-2EEAFBA8033F}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_UI_Cancel		240160
+	147601118	SE_Song_Membership_Buy	.cache\16\{16430E4E-17C8-D4FD-1E21-2030355CB212}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_Membership_Buy\SE_Song_Membership_Buy		247136
 	148723661	Home	.cache\0B\{0BF0DDAA-BDC5-DFE2-1A66-843563ACC323}.wem		\Containers\Default Work Unit\Music_WorkUnit\Music_Home\Music_Home\Home		15163484
 	169580903	InGame3_60	.cache\9B\{9BD58AE6-D3B2-074E-520E-F886D1609BC9}.wem		\Containers\Default Work Unit\Music_WorkUnit\Music_InGames\Music_InGame\InGame3_60		4678812
-	169696124	SE_Shop_Tab	.cache\EB\{EB001117-1FC8-375E-C81A-36F425B49AE4}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_Shop_Tab		120768
-	226622669	SE_UI_App_Tap	.cache\46\{46B89068-C83B-5145-7235-5A1366609BF6}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_UI_App_Tap		116064
-	234751331	SE_UI_Shop_Buy	.cache\2F\{2FAA8F2A-4DBB-F24F-C2EA-3CF6419BF58E}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_UI_Shop_Buy		240160
+	177201767	SE_UI_Comment_Sort_Count1	.cache\11\{1193F817-FB13-223A-88AC-4D0FE3F80127}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_UI_Comment_Sort_Count1		192160
+	203458899	SE_UI_Tap	.cache\3E\{3EBEB322-6359-A7D7-1E91-58C4519BE771}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_UI_Tap		120864
+	210778062	SE_Song_InGame_Chat	.cache\93\{93760B9B-0195-69E6-B8BA-36FBB55327C7}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_InGame_Chat\SE_Song_InGame_Chat		116064
+	226622669	SE_UI_App_Tap	.cache\34\{34DED88A-94C8-1B11-AFEB-3A96F0913065}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_UI_App_Tap		120864
+	230890480	SE_ASMR_UI_light_OK	.cache\D0\{D0A3C640-160B-3D9E-5CB1-DFE76F5D47DB}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_UI_light_OK\SE_ASMR_UI_light_OK		144160
+	234751331	SE_UI_Shop_Buy	.cache\F8\{F84EB0A4-76EF-588D-6F4F-5F0A4C682CB0}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_UI_Shop_Buy		240160
+	236706361	SE_ASMR_InGame_Chat	.cache\06\{06E651F1-BF77-2B1D-997D-66A24AE4A951}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_InGame_Chat\SE_ASMR_InGame_Chat		144160
 	248145726	InGame-Pre	.cache\7F\{7FB306CD-37FE-E3C0-4A8A-2AA163956E3A}.wem		\Containers\Default Work Unit\Music_WorkUnit\Music_InGame-Resume\InGame-Pre		1323484
-	257182196	SE_Hingle_fade_Fail	.cache\0D\{0DF483AF-7A6E-6A0B-F345-B773E94525F1}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_Hingle_fade_Fail		509280
+	256969972	SE_Song_InGame_SuperChat	.cache\74\{747ECCD0-1B78-054B-7091-DDD77A521FDA}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_InGame_SuperChat\SE_Song_InGame_SuperChat		247136
+	257182196	SE_Hingle_fade_Fail	.cache\36\{3688BE25-A2A8-DB9A-967E-322B4C88E743}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_Hingle_fade_Fail\SE_Hingle_fade_Fail		514080
+	268337993	SE_ASMR_UI_heavy_OK	.cache\C3\{C3F71CDF-36BA-CC6D-1EF8-AED70D542ED4}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_UI_heavy_OK\SE_ASMR_UI_heavy_OK		288160
+	294983444	SE_Song_Hingle_fade_Fail	.cache\F6\{F6765D52-114E-74AB-A320-CE58A33F6043}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_Hingle_fade_Fail\SE_Song_Hingle_fade_Fail		432160
 	300365671	InGame3_30	.cache\76\{76F431F0-6087-E4D6-89D5-9A41E28A0DE8}.wem		\Containers\Default Work Unit\Music_WorkUnit\Music_InGames\Music_InGame\InGame3_30		11756780
 	320378088	InGame1	.cache\E7\{E7641A59-98A7-3538-B59E-4F60DAB1F033}.wem		\Containers\Default Work Unit\Music_WorkUnit\Music_InGames\Music_InGame\InGame1		18103048
 	335505970	Ending	.cache\E0\{E07E259E-5071-FBBD-504B-E39B21AA0F22}.wem		\Containers\Default Work Unit\Music_WorkUnit\Music_Ending\Music_Ending\Ending		17013356
-	343977037	SE_UI_light_OK	.cache\EE\{EECA996B-9264-FC50-E5AC-9C8CFC662912}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_UI_light_OK		144160
-	373811146	SE_UI_Comment_Sort_Success	.cache\A3\{A3C606B3-4CB5-1B93-8126-B7640DFE9FB0}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_UI_Comment_Sort_Success		247136
+	343977037	SE_UI_light_OK	.cache\27\{27335BC7-B888-6E5E-6915-518267EC87CD}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_UI_light_OK\SE_UI_light_OK		144160
+	361493124	SE_InGame_Chat	.cache\87\{876DC107-7A85-F570-7A09-622841448785}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_InGame_Chat\SE_InGame_Chat		120864
+	373811146	SE_UI_Comment_Sort_Success	.cache\48\{483B67CA-9635-72F3-4ED7-31F850EB6229}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_UI_Comment_Sort_Success		144160
+	377386755	SE_UI_Comment_Sort_Count2	.cache\19\{199609EF-8062-0660-3B33-9985D748487A}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_UI_Comment_Sort_Count2		192160
+	412744677	SE_UI_Comment_Sort_Count3	.cache\EA\{EA60FAA6-803A-C8F9-9BD5-A31F228380A7}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_UI_Comment_Sort_Count3		192160
+	417066422	SE_Game_InGame_Chat	.cache\A3\{A3306A67-2509-83B6-9B33-C605F601D55C}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_InGame_Chat\SE_Game_InGame_Chat		102240
 	424495547	Ending_True	.cache\BF\{BF25BF66-6A57-2C12-9E13-670E0FF0B2FF}.wem		\Containers\Default Work Unit\Music_WorkUnit\Music_Ending_True\Music_Ending_True\Ending_True		19680240
+	455879938	SE_ASMR_Hingle_fade_Fail	.cache\27\{27C05977-C8F1-F90D-F7FE-0C02569D9C09}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_Hingle_fade_Fail\SE_ASMR_Hingle_fade_Fail		480160
 	487963818	Dress-up	.cache\6E\{6EB0854B-3F65-3F1A-3263-FEE4602ACA91}.wem		\Containers\Default Work Unit\Music_WorkUnit\Music_Dress-up\Music_Dress-up_In\Dress-up		16422288
-	504822238	SE_UI_Comment_Sort_Fail	.cache\47\{47B8A5E1-2985-8AB1-1BE3-414392517E17}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_UI_Comment_Sort_Fail		116064
-	656208715	SE_InGame_NormalChat	.cache\44\{44F1F386-2C0A-EE0C-F921-D5954D5687D1}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_InGame_NormalChat		120768
+	504822238	SE_UI_Comment_Sort_Fail	.cache\A2\{A2E0AB9D-8553-8701-D16A-9003B2EC697B}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_UI_Comment_Sort_Fail		120864
+	529260724	SE_Shop_Tab	.cache\38\{38444347-60D3-A8CD-677A-998713A13709}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_Shop_Tab		120768
+	556349321	SE_Game_Membership_Buy	.cache\16\{16DFE1D0-CAB3-A4BB-DCC2-7E400390E18D}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_Membership_Buy\SE_Game_Membership_Buy		240160
+	585650251	SE_ASMR_UI_Game_Start	.cache\63\{6300E6DC-E82E-8C23-953B-3317633201F4}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_UI_Game_Start\SE_ASMR_UI_Game_Start		480160
+	642758114	SE_ASMR_Membership_Buy	.cache\2A\{2A81CEC9-2D79-6B4F-E006-0ACDEDE5F78E}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_Membership_Buy\SE_ASMR_Membership_Buy		288160
 	663247200	short_InGame3	.cache\00\{0008F723-916D-D0A6-C85B-2C14C90434AB}.wem		\Containers\Default Work Unit\Music_WorkUnit\Music_InGame-Pause\short_InGame3\short_InGame3\short_InGame3		17835516
+	666927495	SE_Game_UI_light_OK	.cache\3E\{3E96C494-AFD4-9479-3A53-365472FE749F}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_UI_light_OK\SE_Game_UI_light_OK		233312
+	708112012	SE_Song_UI_light_OK	.cache\4C\{4CD9052C-683F-4D04-EA7C-623C69723B51}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_UI_light_OK\SE_Song_UI_light_OK		144160
 	744591510	Shop	.cache\FE\{FE4CC0CF-C0FB-2475-BC1C-C3D324E1EF60}.wem		\Containers\Default Work Unit\Music_WorkUnit\Music_Shop\Music_Shop_In\Shop		19090444
 	786205999	Result	.cache\69\{69089944-C3C0-916A-CD1D-1F1376FF2C07}.wem		\Containers\Default Work Unit\Music_WorkUnit\Music_InGames\Music_Result\Result		3104908
+	810093639	SE_Game_UI_heavy_OK	.cache\BB\{BB091267-7A60-1184-6A0A-ABB177715E32}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_UI_heavy_OK\SE_Game_UI_heavy_OK		240160
+	810438898	SE_Song_UI_Game_Start	.cache\39\{3987A0E3-F589-ED43-88B5-82BDE6D4BDDD}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_UI_Game_Start\SE_Song_UI_Game_Start		432160
 	831471060	short_InGame2	.cache\D2\{D27F912F-47F1-0166-65F1-E52B39F3504B}.wem		\Containers\Default Work Unit\Music_WorkUnit\Music_InGame-Pause\short_InGame2\short_InGame2\short_InGame2		18045508
+	916631786	SE_Game_InGame_SuperChat	.cache\52\{521FC570-63AA-DD8A-B655-99D5F1C1665B}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_InGame_SuperChat\SE_Game_InGame_SuperChat		240160
 	923344494	Ending_Bad	.cache\CC\{CC474C43-45A7-8751-7FDF-B5785485DBFD}.wem		\Containers\Default Work Unit\Music_WorkUnit\Music_Ending_Bad\Music_Ending_Bad_In\Ending_Bad		13906056
-	968452513	SE_InGame_SuperChat	.cache\B9\{B9CAE4C6-0CC6-9641-CCA7-67FDB20A934F}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_InGame_SuperChat		247136
-	972730046	SE_UI_ BuyCancel	.cache\2C\{2CD84AFC-00C7-F51E-C31F-A641172A4002}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_UI_ BuyCancel		240160
-	1032628934	SE_Membership_Buy	.cache\5C\{5C0A6268-8478-E056-2FD6-20B136944B90}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_Membership_Buy		247136
-	1063780524	SE_UI_Game_Start	.cache\5B\{5B08F328-FB88-435B-4E05-9F9E7F95F7FB}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_UI_Game_Start		509280
+	943645452	SE_ASMR_InGame_SuperChat	.cache\46\{467F9A4F-BF8C-3DA3-E8C7-A185B351E133}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_InGame_SuperChat\SE_ASMR_InGame_SuperChat		288160
+	946334255	SE_UI_Screen_Tap	.cache\B4\{B4ECD2CD-8DDE-B727-B41F-A48C9928F6ED}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_UI_Screen_Tap		120864
+	968452513	SE_InGame_SuperChat	.cache\9D\{9D4E6F46-B487-3905-0692-C3F12E5A17FB}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_InGame_SuperChat\SE_InGame_SuperChat		251936
+	972730046	SE_UI_ BuyCancel	.cache\AB\{ABEAE7D0-F403-7149-F07F-B95C7C669D2C}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_UI_ BuyCancel		240160
+	988610197	SE_Song_UI_heavy_OK	.cache\CF\{CF722935-3326-B2CC-2CCA-6A37F12539E1}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_UI_heavy_OK\SE_Song_UI_heavy_OK		247136
+	1002405861	SE_Game_Hingle_fade_Fail	.cache\CC\{CC2CA494-AC4B-4742-8D11-92000D456D9A}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_Hingle_fade_Fail\SE_Game_Hingle_fade_Fail		495456
+	1032628934	SE_Membership_Buy	.cache\55\{552DB2E8-4210-91B4-248A-8D3BD9E68C9C}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_Membership_Buy\SE_Membership_Buy		251936
+	1063780524	SE_UI_Game_Start	.cache\2F\{2F9C933B-543C-FA53-E21D-631B8C03FC85}.wem		\Containers\Default Work Unit\SE_WorkUnit\SE_UI_Game_Start\SE_UI_Game_Start		432160
 
