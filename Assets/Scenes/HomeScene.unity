@@ -997,6 +997,8 @@ MonoBehaviour:
   waveAmplitude: 20
   waveFrequency: 2
   waveDirection: {x: -0.70710677, y: 0.70710677}
+  verticalAmplitude: 10
+  verticalFrequency: 3
 --- !u!1 &373543944
 GameObject:
   m_ObjectHideFlags: 0
@@ -7078,6 +7080,8 @@ MonoBehaviour:
   waveAmplitude: 20
   waveFrequency: 2
   waveDirection: {x: -0.70710677, y: 0.70710677}
+  verticalAmplitude: 10
+  verticalFrequency: 3
 --- !u!1 &842528933
 GameObject:
   m_ObjectHideFlags: 0
@@ -8555,7 +8559,7 @@ MonoBehaviour:
   contentRoot: {fileID: 1610222251}
   slotPrefab: {fileID: 6834137543180145330, guid: a8ba6c6f085bc994ea740e8d77cc3be9, type: 3}
   showCategories: 0400000005000000
-  startIndex: 1
+  startIndex: 0
   maxCount: 12
   homePage: {fileID: 300688670}
   myPageIndex: 2
@@ -8666,6 +8670,8 @@ MonoBehaviour:
   waveAmplitude: 20
   waveFrequency: 2
   waveDirection: {x: -0.70710677, y: 0.70710677}
+  verticalAmplitude: 10
+  verticalFrequency: 3
 --- !u!1 &2056676384
 GameObject:
   m_ObjectHideFlags: 0
