@@ -9,7 +9,7 @@
 							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{921D0E90-002E-463C-9367-5E4AE7B95CF3}"/>
 						</Reference>
 						<Reference Name="OutputBus">
-							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
+							<ObjectRef Name="SE_Bus" ID="{C11EF226-DE26-4645-839C-B6AAC7747A63}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
 						</Reference>
 					</ReferenceList>
 					<ChildrenList>
@@ -31,7 +31,7 @@
 							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{921D0E90-002E-463C-9367-5E4AE7B95CF3}"/>
 						</Reference>
 						<Reference Name="OutputBus">
-							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
+							<ObjectRef Name="SE_Bus" ID="{C11EF226-DE26-4645-839C-B6AAC7747A63}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
 						</Reference>
 					</ReferenceList>
 					<ChildrenList>
@@ -53,7 +53,7 @@
 							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{921D0E90-002E-463C-9367-5E4AE7B95CF3}"/>
 						</Reference>
 						<Reference Name="OutputBus">
-							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
+							<ObjectRef Name="SE_Bus" ID="{C11EF226-DE26-4645-839C-B6AAC7747A63}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
 						</Reference>
 					</ReferenceList>
 					<ChildrenList>
@@ -75,7 +75,7 @@
 							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{921D0E90-002E-463C-9367-5E4AE7B95CF3}"/>
 						</Reference>
 						<Reference Name="OutputBus">
-							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
+							<ObjectRef Name="SE_Bus" ID="{C11EF226-DE26-4645-839C-B6AAC7747A63}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
 						</Reference>
 					</ReferenceList>
 					<ChildrenList>
@@ -97,7 +97,7 @@
 							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{921D0E90-002E-463C-9367-5E4AE7B95CF3}"/>
 						</Reference>
 						<Reference Name="OutputBus">
-							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
+							<ObjectRef Name="SE_Bus" ID="{C11EF226-DE26-4645-839C-B6AAC7747A63}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
 						</Reference>
 					</ReferenceList>
 					<ChildrenList>
@@ -119,7 +119,7 @@
 							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{921D0E90-002E-463C-9367-5E4AE7B95CF3}"/>
 						</Reference>
 						<Reference Name="OutputBus">
-							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
+							<ObjectRef Name="SE_Bus" ID="{C11EF226-DE26-4645-839C-B6AAC7747A63}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
 						</Reference>
 					</ReferenceList>
 					<ChildrenList>
@@ -141,7 +141,7 @@
 							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{921D0E90-002E-463C-9367-5E4AE7B95CF3}"/>
 						</Reference>
 						<Reference Name="OutputBus">
-							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
+							<ObjectRef Name="SE_Bus" ID="{C11EF226-DE26-4645-839C-B6AAC7747A63}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
 						</Reference>
 					</ReferenceList>
 					<ChildrenList>
@@ -163,7 +163,7 @@
 							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{921D0E90-002E-463C-9367-5E4AE7B95CF3}"/>
 						</Reference>
 						<Reference Name="OutputBus">
-							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
+							<ObjectRef Name="SE_Bus" ID="{C11EF226-DE26-4645-839C-B6AAC7747A63}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
 						</Reference>
 					</ReferenceList>
 					<ChildrenList>
@@ -185,7 +185,7 @@
 							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{921D0E90-002E-463C-9367-5E4AE7B95CF3}"/>
 						</Reference>
 						<Reference Name="OutputBus">
-							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
+							<ObjectRef Name="SE_Bus" ID="{C11EF226-DE26-4645-839C-B6AAC7747A63}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
 						</Reference>
 					</ReferenceList>
 					<ChildrenList>
@@ -207,7 +207,7 @@
 							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{921D0E90-002E-463C-9367-5E4AE7B95CF3}"/>
 						</Reference>
 						<Reference Name="OutputBus">
-							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
+							<ObjectRef Name="SE_Bus" ID="{C11EF226-DE26-4645-839C-B6AAC7747A63}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
 						</Reference>
 					</ReferenceList>
 					<ChildrenList>
@@ -229,7 +229,7 @@
 							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{921D0E90-002E-463C-9367-5E4AE7B95CF3}"/>
 						</Reference>
 						<Reference Name="OutputBus">
-							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
+							<ObjectRef Name="SE_Bus" ID="{C11EF226-DE26-4645-839C-B6AAC7747A63}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
 						</Reference>
 					</ReferenceList>
 					<ChildrenList>
@@ -251,7 +251,7 @@
 							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{921D0E90-002E-463C-9367-5E4AE7B95CF3}"/>
 						</Reference>
 						<Reference Name="OutputBus">
-							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
+							<ObjectRef Name="SE_Bus" ID="{C11EF226-DE26-4645-839C-B6AAC7747A63}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
 						</Reference>
 					</ReferenceList>
 					<ChildrenList>
@@ -273,7 +273,7 @@
 							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{921D0E90-002E-463C-9367-5E4AE7B95CF3}"/>
 						</Reference>
 						<Reference Name="OutputBus">
-							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
+							<ObjectRef Name="SE_Bus" ID="{C11EF226-DE26-4645-839C-B6AAC7747A63}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
 						</Reference>
 					</ReferenceList>
 					<ChildrenList>
@@ -298,7 +298,7 @@
 							<ObjectRef Name="Normal" ID="{907EE287-D2DF-47E3-9A3A-D9E6FCB7900C}" WorkUnitID="{CD972516-E528-45E3-924C-1A92AED52792}"/>
 						</Reference>
 						<Reference Name="OutputBus">
-							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
+							<ObjectRef Name="SE_Bus" ID="{C11EF226-DE26-4645-839C-B6AAC7747A63}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
 						</Reference>
 						<Reference Name="SwitchGroupOrStateGroup">
 							<ObjectRef Name="UI_Style" ID="{27B514A4-9B88-4924-9F04-3152157FF125}" WorkUnitID="{CD972516-E528-45E3-924C-1A92AED52792}"/>
@@ -446,7 +446,7 @@
 							<ObjectRef Name="Normal" ID="{907EE287-D2DF-47E3-9A3A-D9E6FCB7900C}" WorkUnitID="{CD972516-E528-45E3-924C-1A92AED52792}"/>
 						</Reference>
 						<Reference Name="OutputBus">
-							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
+							<ObjectRef Name="SE_Bus" ID="{C11EF226-DE26-4645-839C-B6AAC7747A63}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
 						</Reference>
 						<Reference Name="SwitchGroupOrStateGroup">
 							<ObjectRef Name="UI_Style" ID="{27B514A4-9B88-4924-9F04-3152157FF125}" WorkUnitID="{CD972516-E528-45E3-924C-1A92AED52792}"/>
@@ -594,7 +594,7 @@
 							<ObjectRef Name="Normal" ID="{907EE287-D2DF-47E3-9A3A-D9E6FCB7900C}" WorkUnitID="{CD972516-E528-45E3-924C-1A92AED52792}"/>
 						</Reference>
 						<Reference Name="OutputBus">
-							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
+							<ObjectRef Name="SE_Bus" ID="{C11EF226-DE26-4645-839C-B6AAC7747A63}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
 						</Reference>
 						<Reference Name="SwitchGroupOrStateGroup">
 							<ObjectRef Name="UI_Style" ID="{27B514A4-9B88-4924-9F04-3152157FF125}" WorkUnitID="{CD972516-E528-45E3-924C-1A92AED52792}"/>
@@ -742,7 +742,7 @@
 							<ObjectRef Name="Normal" ID="{907EE287-D2DF-47E3-9A3A-D9E6FCB7900C}" WorkUnitID="{CD972516-E528-45E3-924C-1A92AED52792}"/>
 						</Reference>
 						<Reference Name="OutputBus">
-							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
+							<ObjectRef Name="SE_Bus" ID="{C11EF226-DE26-4645-839C-B6AAC7747A63}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
 						</Reference>
 						<Reference Name="SwitchGroupOrStateGroup">
 							<ObjectRef Name="UI_Style" ID="{27B514A4-9B88-4924-9F04-3152157FF125}" WorkUnitID="{CD972516-E528-45E3-924C-1A92AED52792}"/>
@@ -890,7 +890,7 @@
 							<ObjectRef Name="Normal" ID="{907EE287-D2DF-47E3-9A3A-D9E6FCB7900C}" WorkUnitID="{CD972516-E528-45E3-924C-1A92AED52792}"/>
 						</Reference>
 						<Reference Name="OutputBus">
-							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
+							<ObjectRef Name="SE_Bus" ID="{C11EF226-DE26-4645-839C-B6AAC7747A63}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
 						</Reference>
 						<Reference Name="SwitchGroupOrStateGroup">
 							<ObjectRef Name="UI_Style" ID="{27B514A4-9B88-4924-9F04-3152157FF125}" WorkUnitID="{CD972516-E528-45E3-924C-1A92AED52792}"/>
@@ -1038,7 +1038,7 @@
 							<ObjectRef Name="Normal" ID="{907EE287-D2DF-47E3-9A3A-D9E6FCB7900C}" WorkUnitID="{CD972516-E528-45E3-924C-1A92AED52792}"/>
 						</Reference>
 						<Reference Name="OutputBus">
-							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
+							<ObjectRef Name="SE_Bus" ID="{C11EF226-DE26-4645-839C-B6AAC7747A63}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
 						</Reference>
 						<Reference Name="SwitchGroupOrStateGroup">
 							<ObjectRef Name="UI_Style" ID="{27B514A4-9B88-4924-9F04-3152157FF125}" WorkUnitID="{CD972516-E528-45E3-924C-1A92AED52792}"/>
@@ -1186,7 +1186,7 @@
 							<ObjectRef Name="Normal" ID="{907EE287-D2DF-47E3-9A3A-D9E6FCB7900C}" WorkUnitID="{CD972516-E528-45E3-924C-1A92AED52792}"/>
 						</Reference>
 						<Reference Name="OutputBus">
-							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
+							<ObjectRef Name="SE_Bus" ID="{C11EF226-DE26-4645-839C-B6AAC7747A63}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
 						</Reference>
 						<Reference Name="SwitchGroupOrStateGroup">
 							<ObjectRef Name="UI_Style" ID="{27B514A4-9B88-4924-9F04-3152157FF125}" WorkUnitID="{CD972516-E528-45E3-924C-1A92AED52792}"/>
