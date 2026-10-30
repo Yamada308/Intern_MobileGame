@@ -32,7 +32,7 @@ public class CollectionSlot : MonoBehaviour
 
         //CSVのassetsPassをResourcesからの相対パスとして読む。
         // Resources.Loadは拡張子を付けると見つからないので外す
-        string path = Path.ChangeExtension(data.AssetsPass, null);
+        string path = Path.ChangeExtension(raw, null);
         Sprite sprite = Resources.Load<Sprite>(path);
 
         if (sprite != null)
