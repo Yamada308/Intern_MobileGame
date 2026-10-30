@@ -21,6 +21,12 @@ public class Fade : MonoBehaviour
     // 外部からフェードアウトの時間を取得できるようにする（ChangeScene等で使用）
     public float FadeTime => fadeOutTime;
 
+    // 最初はフェードイン完了済みにしておく
+    public bool IsFadeInComplete { get; private set; } = true;
+
+    // 現在フェード処理の真っ最中かどうかを取得できるプロパティ ---
+    public bool IsFading { get; private set; } = false;
+
     private void Awake()
     {
         // シングルトンの重複防止と破棄設定
@@ -107,8 +113,12 @@ public class Fade : MonoBehaviour
 
         if (currentRoutine != null) StopCoroutine(currentRoutine);
 
-        // フェードインの時間を渡して実行
-        currentRoutine = StartCoroutine(FadeRoutine(1.0f, 0.0f, fadeInTime));
+        // フェードインが始まった瞬間に未完了にし、フェード中にする
+        IsFadeInComplete = false;
+        IsFading = true;
+
+        // フェードインの時間を渡して実行（isFadeIn = true を渡す）
+        currentRoutine = StartCoroutine(FadeRoutine(1.0f, 0.0f, fadeInTime, true));
     }
 
     /// <summary>
@@ -127,14 +137,18 @@ public class Fade : MonoBehaviour
             barrierPrefab.SetActive(true);
         }
 
-        // フェードアウトの時間を渡して実行
-        currentRoutine = StartCoroutine(FadeRoutine(0.0f, 1.0f, fadeOutTime));
+        // フェードアウトが始まった瞬間に未完了にし、フェード中にする
+        IsFadeInComplete = false;
+        IsFading = true;
+
+        // フェードアウトの時間を渡して実行（isFadeIn = false を渡す）
+        currentRoutine = StartCoroutine(FadeRoutine(0.0f, 1.0f, fadeOutTime, false));
     }
 
     /// <summary>
     /// アニメーションのコルーチン
     /// </summary>
-    private IEnumerator FadeRoutine(float startScale, float endScale, float duration)
+    private IEnumerator FadeRoutine(float startScale, float endScale, float duration, bool isFadeIn)
     {
         float elapsedTime = 0f;
 
@@ -151,5 +165,14 @@ public class Fade : MonoBehaviour
 
         // 最終的な値を確実に適用
         circleRect.localScale = new Vector3(endScale, endScale, 1f);
+
+        // フェード処理が終了したため、フェード中フラグを下ろす
+        IsFading = false;
+
+        // もし今回実行したのが「フェードイン」だったら、完了フラグを true にする
+        if (isFadeIn)
+        {
+            IsFadeInComplete = true;
+        }
     }
 }
