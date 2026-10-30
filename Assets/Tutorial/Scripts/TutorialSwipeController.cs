@@ -19,7 +19,11 @@ public class TutorialSwipeController : MonoBehaviour, IBeginDragHandler, IDragHa
 
     void OnEnable()
     {
-        TutorialManager.Instance.currentPage = 0;
+        if (TutorialManager.Instance != null)
+        {
+            TutorialManager.Instance.currentPage = 0;
+        }
+        
         OnPageChanged();
     }
 
@@ -82,19 +86,22 @@ public class TutorialSwipeController : MonoBehaviour, IBeginDragHandler, IDragHa
 
     private void OnPageChanged()
     {
-        if (TutorialManager.Instance.isScene && TutorialManager.Instance.currentPage >= TutorialManager.Instance.MaxPageCount)
+        if (TutorialManager.Instance != null && TutorialPage.Instance != null)
         {
-            TutorialManager.Instance.SaveUnlockedTutorial();
-
-            ChangeScene.Instance.SceneChange("MainGameScene");
-        }
-
-        else if (TutorialManager.Instance.currentPage < TutorialManager.Instance.MaxPageCount)
-        {
-            if (TutorialManager.Instance != null && TutorialPage.Instance != null)
+            if (TutorialManager.Instance.isScene && TutorialManager.Instance.currentPage >= TutorialManager.Instance.MaxPageCount)
             {
-                TutorialManager.Instance.UpdateTutorialPage();
-                TutorialPage.Instance.UpdatepafeCount();
+                TutorialManager.Instance.SaveUnlockedTutorial();
+
+                ChangeScene.Instance.SceneChange("MainGameScene");
+            }
+
+            else if (TutorialManager.Instance.currentPage < TutorialManager.Instance.MaxPageCount)
+            {
+                if (TutorialManager.Instance != null && TutorialPage.Instance != null)
+                {
+                    TutorialManager.Instance.UpdateTutorialPage();
+                    TutorialPage.Instance.UpdatepafeCount();
+                }
             }
         }
     }

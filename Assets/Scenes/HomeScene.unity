@@ -1067,6 +1067,7 @@ RectTransform:
   - {fileID: 892881086}
   - {fileID: 373543945}
   - {fileID: 558041452}
+  - {fileID: 2056223815}
   - {fileID: 595224023}
   m_Father: {fileID: 842528937}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -1318,7 +1319,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &379846056
 RectTransform:
   m_ObjectHideFlags: 0
@@ -7672,7 +7673,6 @@ RectTransform:
   - {fileID: 300688669}
   - {fileID: 1700593426}
   - {fileID: 560885339}
-  - {fileID: 2056223815}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -9813,14 +9813,14 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2056223814}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1314874705}
   - {fileID: 379846056}
-  m_Father: {fileID: 842528937}
+  m_Father: {fileID: 300688669}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
