@@ -113,9 +113,43 @@
        }
       ]
      }
+    ],
+    "SwitchGroups": [
+     {
+      "Id": "845998113",
+      "Name": "UI_Style",
+      "ObjectPath": "\\Switches\\Default Work Unit\\UI_Style",
+      "GUID": "{27B514A4-9B88-4924-9F04-3152157FF125}",
+      "Switches": [
+       {
+        "Id": "702482391",
+        "Name": "Game",
+        "ObjectPath": "\\Switches\\Default Work Unit\\UI_Style\\Game",
+        "GUID": "{E9CC7AC1-F352-48D0-9323-8915B825D195}"
+       },
+       {
+        "Id": "804823466",
+        "Name": "Song",
+        "ObjectPath": "\\Switches\\Default Work Unit\\UI_Style\\Song",
+        "GUID": "{B1EAC8D4-D989-4809-9516-86D6EC6A4250}"
+       },
+       {
+        "Id": "1160234136",
+        "Name": "Normal",
+        "ObjectPath": "\\Switches\\Default Work Unit\\UI_Style\\Normal",
+        "GUID": "{907EE287-D2DF-47E3-9A3A-D9E6FCB7900C}"
+       },
+       {
+        "Id": "3082395488",
+        "Name": "ASMR",
+        "ObjectPath": "\\Switches\\Default Work Unit\\UI_Style\\ASMR",
+        "GUID": "{BAD5039C-F02E-45AF-80FC-A7D7DEC40343}"
+       }
+      ]
+     }
     ]
    }
   ],
-  "FileHash": "{EEE52EDB-2735-2E01-0767-4B7EF2407EAC}"
+  "FileHash": "{FB32F221-2803-0749-9604-298FFD5367D8}"
  }
 }

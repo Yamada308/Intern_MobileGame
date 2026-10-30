@@ -15,6 +15,7 @@ public class CharacterFullScreen : MonoBehaviour
 
     Vector2 savedAnchorMin, savedAnchorMax, savedOffsetMin, savedOffsetMax;
     int savedSiblingIndex;
+    int savedButtonSiblingIndex;
 
     void Awake()
     {
@@ -43,6 +44,7 @@ public class CharacterFullScreen : MonoBehaviour
             savedOffsetMin = characterArea.offsetMin;
             savedOffsetMax = characterArea.offsetMax;
             savedSiblingIndex = characterArea.GetSiblingIndex();
+            savedButtonSiblingIndex = toggleButton.transform.GetSiblingIndex();
 
             //広げる
             characterArea.anchorMin = Vector2.zero;
@@ -52,6 +54,12 @@ public class CharacterFullScreen : MonoBehaviour
 
             //一番手前に出す   
             characterArea.SetAsLastSibling();
+
+            //ボタンをキャラ領域より手前に出す
+            if(toggleButton.transform.parent == characterArea.parent)
+            {
+                toggleButton.transform.SetAsLastSibling();
+            }
         }
         else
         {
@@ -61,6 +69,11 @@ public class CharacterFullScreen : MonoBehaviour
             characterArea.offsetMin = savedOffsetMin;
             characterArea.offsetMax = savedOffsetMax;
             characterArea.SetSiblingIndex(savedSiblingIndex);
+
+            if (toggleButton.transform.parent == characterArea.parent)
+            {
+                toggleButton.transform.SetSiblingIndex(savedButtonSiblingIndex);
+            }
         }
 
         //他のUIを隠す
