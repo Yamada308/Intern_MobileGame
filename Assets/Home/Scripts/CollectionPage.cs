@@ -83,6 +83,15 @@ public class CollectionPage : MonoBehaviour
             return;
         }
 
+        foreach (var inv in save.saveData.inventory)
+        {
+            var m = ItemDatabaseCSV.Instance.GetItem(inv.itemID);
+            if (inv.count <= 0) Debug.Log($"除外(count0): {inv.itemID}");
+            else if (m == null) Debug.Log($"除外(CSVに無い): {inv.itemID}");
+            else if (m.id == NoDataId) Debug.Log($"除外(ダミー行): {inv.itemID}");
+            else if (!showCategories.Contains(m.category)) Debug.Log($"除外(カテゴリ外): {m.name} / {m.category}");
+        }
+
         //所持データとCSVのデータを突き合わせこのページに出すものだけに絞る
         var entries = save.saveData.inventory
             .Where(inv => inv.count > 0)                       // 個数0は持っていない

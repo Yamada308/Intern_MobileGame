@@ -13,6 +13,7 @@ public class PauseController : MonoBehaviour
 {
     [Header("つなぐもの")]
     [SerializeField] GameTimeLimit timeLimit;    // 時間切れのあとは、止められなくする
+    [SerializeField] GameCountdown countdown;    // 任意。つなぐと、「START!」が消えるまでは、止められなくする(曲・拍の時計が動き出す途中で止めないため)
 
     [Header("設定")]
     [SerializeField] bool pauseOnAppPause = true;   // アプリが裏に回ったとき(ホームボタン・着信など)に、自動で止める
@@ -70,6 +71,7 @@ public class PauseController : MonoBehaviour
     {
         if (paused || locked) return;
         if (SceneTransition.IsBusy) return;
+        if (countdown != null && !countdown.IsFinished) return;   // 「START!」が消えるまでは、止めない
         if (Time.timeScale <= 0f) return;   // カウントダウン中など、すでに時間が止まっているときは、何もしない
 
         paused = true;
