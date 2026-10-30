@@ -1,3 +1,4 @@
+using System.IO;
 using UnityEngine;
 
 public class ItemSpriteLoader
@@ -55,5 +56,26 @@ public class ItemSpriteLoader
             Debug.LogWarning($"レイヤー画像が見つかりません:{item.clothesDownAssetsPass}");
         }
         return sprite;
+    }
+
+    //アイコン用の画像を読む
+    public static Sprite LoadIcon(ItemData item)
+    {
+        if (item == null) return null;
+
+        if (!string.IsNullOrEmpty(item.iconAssetsPass))
+        {
+            string path = Path.ChangeExtension(item.iconAssetsPass.Trim(), null);
+            var sprite = Resources.Load<Sprite>(path);
+
+            if (sprite != null) 
+            {
+                return sprite; 
+            }
+
+            Debug.LogWarning($"アイコン画像が見つかりません: {item.iconAssetsPass}(AssetsPassで代用)");
+        }
+
+        return Load(item);
     }
 }

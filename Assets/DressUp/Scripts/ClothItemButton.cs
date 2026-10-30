@@ -43,7 +43,7 @@ public class ClothItemButton : MonoBehaviour
         icon.preserveAspect = true;
 
         //‰æ‘œ‚ğ“Ç‚İ‚ñ‚Å•\¦
-        icon.sprite = ItemSpriteLoader.Load(item);
+        icon.sprite = ItemSpriteLoader.LoadIcon(item);
 
         //‰æ‘œ‚ª‚È‚¢‚Æ‚«‚ÍImage‚ğ”ñ•\¦‚É‚·‚é
         icon.enabled = icon.sprite != null;
