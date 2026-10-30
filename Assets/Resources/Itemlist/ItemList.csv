@@ -22,6 +22,6 @@
 20,talkHead,雑談の頭,デフォルトの頭,0,UI/Character/Talk/Talk_Accessory,0,UI/DressIcon/UI_Shop_Talk_Accessory,NotRank,None,
 21,talkPants,雑談のパンツ,デフォルトのズボン,0,UI/Character/Talk/Talk_Pants,0,UI/DressIcon/UI_Shop_Talk_Pants,NotRank,None,
 22,talkCloth,雑談の服,デフォルトの服,0,UI/Character/Talk/Talk_WearUp,0,UI/DressIcon/UI_Shop_Talk_Wear,NotRank,None,
-23,goods,盾,身を守るのに使える…\nかも？,100000000,ItemImages/Testpng/NoData,1,ItemImages/Testpng/NoData,NotRank,TRUE,
+23,goods,盾,身を守るのに使える…\nかも？,100000000,UI/Common/Item/UI_Shop_Goods_GoldenShield,1,UI/Common/Item/UI_Shop_Goods_GoldenShield,NotRank,TRUE,
 24,goods,エンゲージリング,ず～っと一緒♡,800000000,ItemImages/Testpng/NoData,1,ItemImages/Testpng/NoData,NotRank,TRUE,
 25,goods,ニシオベーカリー,梅宮めいの実家らしい,240240240,UI/Common/Item/Shop_Goods_nishiobakery,1,UI/Common/Item/Shop_Goods_nishiobakery,NotRank,TRUE,
