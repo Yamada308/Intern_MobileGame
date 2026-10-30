@@ -1561,6 +1561,8 @@ GameObject:
   m_Component:
   - component: {fileID: 304352751}
   - component: {fileID: 304352752}
+  - component: {fileID: 304352753}
+  - component: {fileID: 304352754}
   m_Layer: 0
   m_Name: SongStarter
   m_TagString: Untagged
@@ -1599,7 +1601,67 @@ MonoBehaviour:
   clock: {fileID: 531999897}
   stage: {fileID: 282648443}
   catalog: {fileID: 622730152}
+  rankSongs: {fileID: 304352753}
   defaultSong: {fileID: 11400000, guid: 81e49b612ea2e6b4cb757cbf14388f9b, type: 2}
+--- !u!114 &304352753
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 304352750}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2d907da97ef2b7843ba003cb8f0523e4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MembershipSongSelector
+  songs:
+  - rank: 0
+    song: {fileID: 11400000, guid: dcbb4d3a74a188f4cb91d85c9286ba53, type: 2}
+  - rank: 1
+    song: {fileID: 11400000, guid: dcbb4d3a74a188f4cb91d85c9286ba53, type: 2}
+  - rank: 2
+    song: {fileID: 11400000, guid: 714233167b2fdd54ca653c7ac72a8d68, type: 2}
+  - rank: 3
+    song: {fileID: 11400000, guid: 81e49b612ea2e6b4cb757cbf14388f9b, type: 2}
+--- !u!114 &304352754
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 304352750}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f5e70c00cc2c9d246babbc0df212c48e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ComboMusicBranch
+  timeLimit: {fileID: 1640967074}
+  combo: {fileID: 2112691625}
+  songStarter: {fileID: 304352752}
+  activeSongs:
+  - {fileID: 11400000, guid: 81e49b612ea2e6b4cb757cbf14388f9b, type: 2}
+  checkpoints:
+  - atSeconds: 30
+    minCombo: 15
+    state:
+      idInternal: 0
+      valueGuidInternal: 
+      groupIdInternal: 0
+      groupGuidInternal: 
+      WwiseObjectReference: {fileID: 11400000, guid: e6fe46ff7161edd41a0dddd10743eed5, type: 2}
+    requirePrevious: 0
+    applyDelaySeconds: 4.3
+  - atSeconds: 60
+    minCombo: 25
+    state:
+      idInternal: 0
+      valueGuidInternal: 
+      groupIdInternal: 0
+      groupGuidInternal: 
+      WwiseObjectReference: {fileID: 11400000, guid: cc0c20cd4a7be2b408a83b3a79efc03f, type: 2}
+    requirePrevious: 0
+    applyDelaySeconds: 11
 --- !u!1 &336291755
 GameObject:
   m_ObjectHideFlags: 0
@@ -6591,7 +6653,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1855910217
 RectTransform:
   m_ObjectHideFlags: 0
