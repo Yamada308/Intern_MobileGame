@@ -666,7 +666,7 @@ MonoBehaviour:
   showCategories: 010000000200000003000000
   startIndex: 0
   maxCount: 12
-  homePage: {fileID: 300688670}
+  homePage: {fileID: 0}
   myPageIndex: 1
 --- !u!1 &184671934
 GameObject:
@@ -1041,7 +1041,7 @@ GameObject:
   - component: {fileID: 300688669}
   - component: {fileID: 300688672}
   - component: {fileID: 300688671}
-  - component: {fileID: 300688670}
+  - component: {fileID: 300688673}
   m_Layer: 5
   m_Name: HomeScreen
   m_TagString: Untagged
@@ -1076,24 +1076,6 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &300688670
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 300688668}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9dd584f3729464a478b266f487e7e7d2, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::HomePage
-  pagesRoot: {fileID: 1049133481}
-  pageCount: 3
-  swipeThreshold: 0.2
-  snapDuration: 0.25
-  overScroll: 0.1
-  dots: {fileID: 1936286238}
 --- !u!114 &300688671
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1132,6 +1114,24 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 300688668}
   m_CullTransparentMesh: 1
+--- !u!114 &300688673
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 300688668}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bc8239cb0f9e3dc479ac157be6c1f8a8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HomePage
+  pagesRoot: {fileID: 1049133481}
+  pageCount: 3
+  swipeThreshold: 0.2
+  snapDuration: 0.25
+  overScroll: 0.1
+  dots: {fileID: 1936286238}
 --- !u!1 &304655404
 GameObject:
   m_ObjectHideFlags: 0
@@ -1338,7 +1338,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 980, y: 2060}
+  m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &379846057
 MonoBehaviour:
@@ -9711,7 +9711,7 @@ MonoBehaviour:
   showCategories: 0400000005000000
   startIndex: 0
   maxCount: 12
-  homePage: {fileID: 300688670}
+  homePage: {fileID: 0}
   myPageIndex: 2
 --- !u!1 &2011984774
 GameObject:
