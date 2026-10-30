@@ -1,18 +1,20 @@
 using UnityEngine;
 using UnityEngine.EventSystems;
 
-public class TutorialSwipeController : MonoBehaviour
+public class TutorialSwipeController : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDragHandler
 {
 
     [SerializeField][Header("スワイプに必要な最小移動量")] private float swipeThreshold = 50f;
 
     private Vector2 dragStartPosition;
-    private int currentPage = 1;    // デフォルトのページ数
-    private int totalPages = 5;
+
+    private int totalPages;
 
     void Start()
     {
-        
+        totalPages = TutorialManager.Instance.MaxPageCount;
+
+        OnPageChanged();
     }
 
     public void OnBeginDrag(PointerEventData eventData)
@@ -53,9 +55,9 @@ public class TutorialSwipeController : MonoBehaviour
     /// </summary>
     private void NextPage()
     {
-        if (currentPage < totalPages)
+        if (TutorialManager.Instance.currentPage < totalPages)
         {
-            currentPage++;
+            TutorialManager.Instance.currentPage++;
             OnPageChanged();
         }
     }
@@ -65,15 +67,16 @@ public class TutorialSwipeController : MonoBehaviour
     /// </summary>
     private void PrevPage()
     {
-        if (currentPage > 1)
+        if (TutorialManager.Instance.currentPage > 0)
         {
-            currentPage--;
+            TutorialManager.Instance.currentPage--;
             OnPageChanged();
         }
     }
 
     private void OnPageChanged()
     {
-        
+        TutorialManager.Instance.UpdateTutorialPage();
+        TutorialPage.Instance.UpdatepafeCount();
     }
 }
