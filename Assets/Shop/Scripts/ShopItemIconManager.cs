@@ -1,3 +1,4 @@
+using System.Drawing;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
@@ -14,7 +15,9 @@ public class ShopItemIconManager : MonoBehaviour
     [SerializeField][Header("アイテムの詳細ポップアップを表示するscript")] private PopupManager popupManager;
     [SerializeField][Header("自分自身を入れる")] private GameObject ItemIcon;
     [SerializeField][Header("売り切れの場合表示させるポップアップ")] private GameObject urikireImage;
-    [SerializeField][Header("準備中の場合表示させるポップアップ")] private GameObject junbiImage;
+    [SerializeField][Header("色々買えない理由表示させるポップアップ")] private Image notBuyImage;
+    [SerializeField][Header("準備中スプライト")] private Sprite junbiSprite;
+    [SerializeField][Header("トゥルーエンドスプライト")] private Sprite trueSprite;
 
     // インスペクターから表示したいアイテムのIDを設定(デバッグ機能)
     [SerializeField][Header("表示するアイテムID")] private int itemID = 1;
@@ -77,7 +80,7 @@ public class ShopItemIconManager : MonoBehaviour
 
         if (itemSprite != null)
         {
-            itemImageUI.color = Color.white; // 画像がある場合は白色に
+            itemImageUI.color = UnityEngine.Color.white; // 画像がある場合は白色に
             itemImageUI.sprite = itemSprite;
             itemImageUI.enabled = true;
             //.preserveAspect = true;
@@ -106,39 +109,51 @@ public class ShopItemIconManager : MonoBehaviour
         // オブジェクトでデータを取得
         itemData = ItemDatabaseCSV.Instance.GetItem(itemID);
 
+        Button btn = ItemIcon.GetComponent<Button>();
+
         // 現在のランクより購入したいアイテムが高ければ準備中にする
         if (itemData.itemRank > MembershipRankManager.Instance.CurrentMembershipRank)
         {
-            Button btn = ItemIcon.GetComponent<Button>();
-            if (btn != null)
+            if (btn != null) { btn.interactable = false; }
+            if (notBuyImage != null)
             {
-                btn.interactable = false;
+                notBuyImage.color = UnityEngine.Color.white;
+                notBuyImage.sprite = junbiSprite;
+                notBuyImage.gameObject.SetActive(true);
             }
-
-            junbiImage.SetActive(true);
+            if (urikireImage != null) { urikireImage.SetActive(false); }
         }
-
-        // アイテムの購入可能数-所持個数が0以下の時に詳細欄を無効化する
+        // セーブデータにエンディングがなく、トゥルーの場合
+        else if (!PlayerSaveDataManager.Instance.Data.unlockedEnding.Contains(itemData.endingType) && itemData.endingType == EndingType.True)
+        {
+            if (btn != null) { btn.interactable = false; }
+            if (notBuyImage != null)
+            {
+                notBuyImage.color = UnityEngine.Color.white;
+                notBuyImage.sprite = trueSprite;
+                notBuyImage.gameObject.SetActive(true);
+            }
+            if (urikireImage != null) { urikireImage.SetActive(false); }
+        }
+        // アイテムの購入可能数 - 所持個数が0以下の時（売り切れ）
         else if ((itemData.itemBuyCountMax - ItemDataSaveManager.Instance.GetItemCount(itemID)) <= 0)
         {
-            Button btn = ItemIcon.GetComponent<Button>();
-            if (btn != null)
+            if (btn != null) { btn.interactable = false; }
+            if (notBuyImage != null)
             {
-                btn.interactable = false;
+                notBuyImage.color = UnityEngine.Color.clear; // 売り切れのときはnotBuyImageは透明にする
             }
-
-            urikireImage.SetActive(true);
+            if (urikireImage != null) { urikireImage.SetActive(true); }
         }
+        // すべての条件をクリアしている場合（通常時）
         else
         {
-            Button btn = ItemIcon.GetComponent<Button>();
-            if (btn != null)
+            if (btn != null) { btn.interactable = true; }
+            if (notBuyImage != null)
             {
-                btn.interactable = true;
+                notBuyImage.color = UnityEngine.Color.clear;
             }
-
-            junbiImage.SetActive(false);
-            urikireImage.SetActive(false);
+            if (urikireImage != null) { urikireImage.SetActive(false); }
         }
     }
 
