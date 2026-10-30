@@ -1354,15 +1354,15 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TutorialManager
   pageImage: {fileID: 419806251}
   pageSprite:
-  - {fileID: 629183229164222971, guid: bce783b674d24f243971301bcc9f103d, type: 3}
-  - {fileID: 3060788045905973149, guid: 84a578e8af0b83748b05a1362f0c9aa4, type: 3}
-  - {fileID: 3961290348449419729, guid: c033bf87db1b47741819b8f27de9fb46, type: 3}
-  - {fileID: 5602937768441573943, guid: 9e92bd3fb58b5294fa6c93de0a40bdb7, type: 3}
-  - {fileID: -421459303955396684, guid: c37c96903f245404fbec1135479b2dab, type: 3}
-  - {fileID: -421459303955396684, guid: c37c96903f245404fbec1135479b2dab, type: 3}
-  - {fileID: -421459303955396684, guid: c37c96903f245404fbec1135479b2dab, type: 3}
-  - {fileID: -421459303955396684, guid: c37c96903f245404fbec1135479b2dab, type: 3}
-  - {fileID: -421459303955396684, guid: c37c96903f245404fbec1135479b2dab, type: 3}
+  - {fileID: 21300000, guid: 8f0cbc9ee91e75e4e9cb7075f6ca5207, type: 3}
+  - {fileID: 21300000, guid: aa4545a35c323cc49add93d0f11a8f3a, type: 3}
+  - {fileID: 21300000, guid: 7cf488f726017454ca904de2089f411d, type: 3}
+  - {fileID: 21300000, guid: cebebba8f75ad8c4fa7fe58db3f77850, type: 3}
+  - {fileID: 21300000, guid: e3d1a7fb405a43d4bad43114a23692cc, type: 3}
+  - {fileID: 21300000, guid: 90f68bfc0361e114689a0d11a5c107e8, type: 3}
+  - {fileID: 21300000, guid: d62fdfa373db9ad488c0135f25fc647e, type: 3}
+  - {fileID: 21300000, guid: 631c8ade018b357438c5e59b6c9830dd, type: 3}
+  - {fileID: 21300000, guid: 90363c91fe65fc94cae800a40fef0c31, type: 3}
   isScene: 0
   currentPage: 0
 --- !u!114 &379846058
