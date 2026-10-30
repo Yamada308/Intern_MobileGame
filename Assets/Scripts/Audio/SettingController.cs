@@ -1,10 +1,11 @@
 using UnityEngine;
-using UnityEngine.Rendering;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
 public class SettingController : MonoBehaviour
 {
+    public static SettingController Instance { get; private set; }
+
     [Header("パネル")]
     //設定ウィンドウ全体と閉開オブジェクト
     [SerializeField] private GameObject settingsPanel;
@@ -18,6 +19,18 @@ public class SettingController : MonoBehaviour
     [Header("タイトル画面へ")]
     //戻り先のシーン名を記入
     [SerializeField] private string titleSceneName = "TitleScene";
+
+    private void Awake()
+    {
+        if (Instance != null)
+        {
+            Destroy(gameObject);
+        }
+
+        //シングルトンインスタンスを設定
+        Instance = this;
+
+    }
 
     private void Start()
     {
