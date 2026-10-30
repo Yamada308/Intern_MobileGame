@@ -1,3 +1,28 @@
 {
-    "inventory": []
+    "inventory": [
+        {
+            "itemID": 10,
+            "count": 2
+        },
+        {
+            "itemID": 11,
+            "count": 1
+        },
+        {
+            "itemID": 12,
+            "count": 1
+        },
+        {
+            "itemID": 13,
+            "count": 1
+        },
+        {
+            "itemID": 14,
+            "count": 1
+        },
+        {
+            "itemID": 15,
+            "count": 1
+        }
+    ]
 }
