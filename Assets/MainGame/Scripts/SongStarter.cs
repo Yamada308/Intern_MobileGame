@@ -70,6 +70,9 @@ public class SongStarter : MonoBehaviour
         if (song.bgmEvent == null || !song.bgmEvent.IsValid()) return;
         CurrentBgm = song.bgmEvent;
 
+        // 曲の State(ステージごとの音の切り替え)は、鳴らす前に選ぶ
+        if (song.bgmState != null && song.bgmState.IsValid()) song.bgmState.SetValue();
+
         if (AudioManager.Instance != null)
         {
             AudioManager.Instance.PlayBGM(song.bgmEvent);

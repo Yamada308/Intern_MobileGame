@@ -10,7 +10,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 6c000b3dff4020848a86a1f9121224f8, type: 3}
-  m_Name: Song_InGamaDefault
+  m_Name: Song_InGamaDefault3
   m_EditorClassIdentifier: Assembly-CSharp::SongData
   id: ingame
   displayName: Play_Music_InGame
@@ -18,5 +18,11 @@ MonoBehaviour:
     idInternal: 0
     valueGuidInternal: 
     WwiseObjectReference: {fileID: 11400000, guid: 0029de77432e2a04ca6a36a1ff295230, type: 2}
+  bgmState:
+    idInternal: 0
+    valueGuidInternal: 
+    groupIdInternal: 0
+    groupGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 61535d4ec3a06af48849c140e654fc6e, type: 2}
   bpm: 83
   firstBeatSeconds: 0
