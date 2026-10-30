@@ -3,5 +3,6 @@
     "money": 0,
     "membershipRank": 0,
     "unlockedEnding": [],
-    "lastRank": ""
+    "lastRank": "",
+    "isTutorial": true
 }

@@ -11,6 +11,7 @@ public class PlayerSaveData
     public MembershipRankType membershipRank = MembershipRankType.NotRank;
     public List<EndingType> unlockedEnding = new List<EndingType>();
     public string lastRank = "";   // rank of the last play ("S" / "A" / "B"). written by RankRecorder in the result scene
+    public bool isTutorial = false;
 
 }
 
