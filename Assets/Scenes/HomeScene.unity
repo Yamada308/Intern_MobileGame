@@ -1085,6 +1085,7 @@ RectTransform:
   - {fileID: 892881086}
   - {fileID: 373543945}
   - {fileID: 558041452}
+  - {fileID: 2056223815}
   - {fileID: 595224023}
   m_Father: {fileID: 842528937}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -7687,7 +7688,6 @@ RectTransform:
   - {fileID: 643707349}
   - {fileID: 3714572}
   - {fileID: 300688669}
-  - {fileID: 2056223815}
   - {fileID: 1700593426}
   - {fileID: 560885339}
   m_Father: {fileID: 0}
@@ -9837,7 +9837,7 @@ RectTransform:
   m_Children:
   - {fileID: 1314874705}
   - {fileID: 379846056}
-  m_Father: {fileID: 842528937}
+  m_Father: {fileID: 300688669}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
