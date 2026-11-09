@@ -999,7 +999,7 @@ MonoBehaviour:
     m_Left: 1
     m_Right: 1
     m_Top: 1
-    m_Bottom: 1
+    m_Bottom: 80
   m_ChildAlignment: 1
   m_Spacing: 80
   m_ChildForceExpandWidth: 0
