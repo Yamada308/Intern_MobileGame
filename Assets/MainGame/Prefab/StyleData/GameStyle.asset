@@ -15,7 +15,7 @@ MonoBehaviour:
   themeId: Game
   displayName: "\u30B2\u30FC\u30E0"
   normal:
-    backgroundSprite: {fileID: -815354154871397094, guid: 8583770fd970eed4fae0e5289edfd87e, type: 3}
+    backgroundSprite: {fileID: 21300000, guid: 8583770fd970eed4fae0e5289edfd87e, type: 3}
     overrideBackgroundColor: 1
     backgroundColor: {r: 1, g: 1, b: 1, a: 1}
     overrideTextColors: 1
@@ -32,7 +32,7 @@ MonoBehaviour:
     frameSprites: []
     frameColor: {r: 1, g: 1, b: 1, a: 1}
   superChat:
-    backgroundSprite: {fileID: -688355014114207401, guid: ed3486e2f1b24674997b82c90c3f0bde, type: 3}
+    backgroundSprite: {fileID: 21300000, guid: ed3486e2f1b24674997b82c90c3f0bde, type: 3}
     overrideBackgroundColor: 1
     backgroundColor: {r: 1, g: 1, b: 1, a: 1}
     overrideTextColors: 1
