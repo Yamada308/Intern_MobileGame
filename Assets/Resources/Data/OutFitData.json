@@ -1,0 +1,27 @@
+{
+    "version": 2,
+    "currentIndex": 0,
+    "outfits": [
+        {
+            "name": "コーデ1",
+            "items": [
+                {
+                    "category": "talkHead",
+                    "itemID": 20
+                },
+                {
+                    "category": "talkPants",
+                    "itemID": 21
+                },
+                {
+                    "category": "talkCloth",
+                    "itemID": 22
+                },
+                {
+                    "category": "ScreenCustomization",
+                    "itemID": 19
+                }
+            ]
+        }
+    ]
+}
