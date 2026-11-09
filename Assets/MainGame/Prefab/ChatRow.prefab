@@ -1178,7 +1178,7 @@ MonoBehaviour:
   gauge: {fileID: 5531204675716626714}
   timing: {fileID: 0}
   grayOut: {fileID: 5052792981334902228}
-  tapsRequired: 3
+  tapsRequired: 1
   tapWindowSeconds: 0.2
 --- !u!114 &6098676621058053067
 MonoBehaviour:

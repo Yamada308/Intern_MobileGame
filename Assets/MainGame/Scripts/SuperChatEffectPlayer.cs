@@ -50,6 +50,8 @@ public class SuperChatEffectPlayer : MonoBehaviour
         if (effectLayer == null || row == null) return;
 
         int i = index - 1;
+        // 獲得できた最後のタップは、必要回数が何回でも「大」(最後の番号)を使う
+        if (index >= row.TapsRequired) i = effects.Length - 1;
         if (i < 0 || i >= effects.Length) return;
 
         TapEffect fx = effects[i];

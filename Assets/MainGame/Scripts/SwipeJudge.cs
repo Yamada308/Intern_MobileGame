@@ -125,6 +125,8 @@ public class SwipeJudge : MonoBehaviour
 
         // 上限を超えないようにする
         if (score > MaxScore) score = MaxScore;
+        // 0より下にならないようにする
+        if (score < 0) score = 0;
 
         if (Changed != null) Changed(score, correctCount, wrongCount);
         if (GradeJudged != null) GradeJudged(grade);
