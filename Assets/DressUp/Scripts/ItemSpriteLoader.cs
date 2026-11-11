@@ -1,3 +1,4 @@
+using System.IO;
 using UnityEngine;
 
 public class ItemSpriteLoader
@@ -5,49 +6,76 @@ public class ItemSpriteLoader
     //itemの画像を読み込んで返す
     public static Sprite Load(ItemData item)
     {
-        //itemがないor 画像のパスが空ならnullを返す
-        if(item == null || string.IsNullOrEmpty(item.assetsPass))
+        //itemが無い or 画像のパスが空ならnullを返す
+        if (item == null || string.IsNullOrEmpty(item.AssetsPass))
         {
             return null;
         }
 
         //Resourcesフォルダの中から画像を探して読み込む
-        var sprite = Resources.Load<Sprite>(item.assetsPass);
+        var sprite = Resources.Load<Sprite>(item.AssetsPass);
 
-        if(sprite == null)
+        if (sprite == null)
         {
-            Debug.LogWarning($"アイコンが見つかりません:{item.assetsPass}");
+            Debug.LogWarning($"アイコンが見つかりません:{item.AssetsPass}");
         }
 
         return sprite;
     }
 
-    //キャラに重ねる着る用の画像を読む
+    //キャラに重ねる着用用の画像を読む
     public static Sprite LoadWear(ItemData item)
     {
-        if (item == null || string.IsNullOrEmpty(item.assetsPass)) return null;
+        if (item == null || string.IsNullOrEmpty(item.AssetsPass)) return null;
 
-        var sprite = Resources.Load<Sprite>(item.assetsPass + "_wear");
+        var sprite = Resources.Load<Sprite>(item.AssetsPass + "_wear");
         if (sprite != null) return sprite;
 
-        Debug.LogWarning($"着る用の画像が見つかりません: {item.assetsPass}_wear(アイコンで代用)");
-        return Resources.Load<Sprite>(item.assetsPass);   // 開発中だけの代用
+        Debug.LogWarning($"着用用の画像が見つかりません: {item.AssetsPass}_wear(アイコンで代用)");
+        return Resources.Load<Sprite>(item.AssetsPass);   // 開発中だけの代用
     }
 
     //二枚目のレイヤー画像を読む
     public static Sprite LoadLayer(ItemData item)
     {
-        if(item == null || string.IsNullOrEmpty(item.clothesDownassetsPass))
+        // 服の枠(Clothes と talkCloth)だけ対応
+        if (item == null || CategoryUtil.ToSlot(item.category) != ItemCategory.Clothes)
         {
             return null;
         }
 
-        var sprite = Resources.Load<Sprite>(item.clothesDownassetsPass);
-
-        if(sprite != null)
+        if (string.IsNullOrEmpty(item.clothesDownAssetsPass))
         {
-            Debug.LogWarning($"レイヤー画像が見つかりません:{item.clothesDownassetsPass}");
+            return null;
+        }
+
+        var sprite = Resources.Load<Sprite>(item.clothesDownAssetsPass);
+
+        if (sprite == null)
+        {
+            Debug.LogWarning($"レイヤー画像が見つかりません:{item.clothesDownAssetsPass}");
         }
         return sprite;
+    }
+
+    //アイコン用の画像を読む
+    public static Sprite LoadIcon(ItemData item)
+    {
+        if (item == null) return null;
+
+        if (!string.IsNullOrEmpty(item.iconAssetsPass))
+        {
+            string path = Path.ChangeExtension(item.iconAssetsPass.Trim(), null);
+            var sprite = Resources.Load<Sprite>(path);
+
+            if (sprite != null) 
+            {
+                return sprite; 
+            }
+
+            Debug.LogWarning($"アイコン画像が見つかりません: {item.iconAssetsPass}(AssetsPassで代用)");
+        }
+
+        return Load(item);
     }
 }

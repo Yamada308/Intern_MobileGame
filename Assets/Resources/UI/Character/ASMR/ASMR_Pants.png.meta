@@ -5,6 +5,12 @@ TextureImporter:
   - first:
       213: -5236941574085601954
     second: ASMR_Pants_0
+  - first:
+      213: 8859212272185628874
+    second: ASMR_Pants_1
+  - first:
+      213: -6864230578725678003
+    second: ASMR_Pants_2
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -116,10 +122,10 @@ TextureImporter:
       name: ASMR_Pants_0
       rect:
         serializedVersion: 2
-        x: 288
-        y: 178
-        width: 1540
-        height: 3733
+        x: 675
+        y: 1995
+        width: 647
+        height: 693
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -130,6 +136,50 @@ TextureImporter:
       bones: []
       spriteID: e5517278265a257b0800000000000000
       internalID: -5236941574085601954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ASMR_Pants_1
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 110
+        width: 369
+        height: 1024
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac8d7699f9e32fa70800000000000000
+      internalID: 8859212272185628874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ASMR_Pants_2
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 152
+        width: 583
+        height: 1537
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d449eaa28aa5db0a0800000000000000
+      internalID: -6864230578725678003
       vertices: []
       indices: 
       edges: []
@@ -149,6 +199,8 @@ TextureImporter:
       entries: []
     nameFileIdTable:
       ASMR_Pants_0: -5236941574085601954
+      ASMR_Pants_1: 8859212272185628874
+      ASMR_Pants_2: -6864230578725678003
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

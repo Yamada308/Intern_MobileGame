@@ -27,6 +27,9 @@ public class SpriteNumber : MonoBehaviour
     [SerializeField] int minDigits = 1;            // 最低の桁数(3 にすると、5 が 005 になる)
     [SerializeField] Color tint = Color.white;
 
+    [Header("はみ出し対策")]
+    [SerializeField, Min(0f)] float maxWidth = 0f;   // 0 以外なら、全体の横幅がこの値を超えたとき、数字・「,」・単位をまとめて縮める(0 なら縮めない)。リザルトなど、枠に収めたい所で使う
+
     readonly List<Image> cells = new List<Image>();
     HorizontalLayoutGroup layout;
     bool hasValue;
@@ -119,6 +122,7 @@ public class SpriteNumber : MonoBehaviour
         if (digits.Suffix != null) sprites.Add(digits.Suffix);
 
         float uniform = digits.MaxAspect();
+        float scale = FitScale(sprites, uniform);
 
         for (int i = 0; i < sprites.Count; i++)
         {
@@ -135,14 +139,15 @@ public class SpriteNumber : MonoBehaviour
             bool isSuffix = s == digits.Suffix;
             if (uniformWidth && !isComma && !isSuffix) aspect = uniform;
 
-            float h = digitHeight;
-            if (isComma) h = digitHeight * commaScale;
-            if (isSuffix) h = digitHeight * suffixScale;
+            float baseHeight = digitHeight * scale;   // 枠に収めるときの縮み(縮まないなら 1)
+            float h = baseHeight;
+            if (isComma) h = baseHeight * commaScale;
+            if (isSuffix) h = baseHeight * suffixScale;
 
             if (isComma)
             {
                 // 「,」は、入れ物の高さを数字と同じにして、画像は下にそろえる(数字の下の線に合わせる)
-                root.sizeDelta = new Vector2(h * aspect, digitHeight);
+                root.sizeDelta = new Vector2(h * aspect, baseHeight);
                 RectTransform r = cell.rectTransform;
                 r.anchorMin = new Vector2(0.5f, 0f);
                 r.anchorMax = new Vector2(0.5f, 0f);
@@ -168,6 +173,43 @@ public class SpriteNumber : MonoBehaviour
         {
             RootOf(cells[i]).gameObject.SetActive(false);
         }
+    }
+
+    // 全体が Max Width を超えるときの縮み具合(1 = 縮めない)。幅は、縮めない大きさで一度測って決める
+    float FitScale(List<Sprite> sprites, float uniform)
+    {
+        if (maxWidth <= 0f) return 1f;
+
+        float sum = 0f;
+        int count = 0;
+        for (int i = 0; i < sprites.Count; i++)
+        {
+            Sprite s = sprites[i];
+            if (s == null) continue;
+
+            float aspect = s.rect.width / s.rect.height;
+            bool isComma = s == digits.Comma;
+            bool isSuffix = s == digits.Suffix;
+            if (uniformWidth && !isComma && !isSuffix) aspect = uniform;
+
+            float h = digitHeight;
+            if (isComma) h = digitHeight * commaScale;
+            if (isSuffix) h = digitHeight * suffixScale;
+
+            sum += h * aspect;
+            count++;
+        }
+        if (count == 0 || sum <= 0f) return 1f;
+
+        // 桁のあいだの隙間と余白は縮まないので、先に引く
+        float fixedWidth = layout.padding.left + layout.padding.right;
+        if (count > 1) fixedWidth += layout.spacing * (count - 1);
+
+        float available = maxWidth - fixedWidth;
+        if (available <= 0f) return 0.1f;
+        if (sum <= available) return 1f;
+
+        return Mathf.Max(0.1f, available / sum);
     }
 
     // 桁の入れ物(Image の親)を返す

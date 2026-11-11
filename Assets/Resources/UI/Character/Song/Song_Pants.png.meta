@@ -5,6 +5,12 @@ TextureImporter:
   - first:
       213: -4008381035058235610
     second: Song_Pants_0
+  - first:
+      213: 2845333769829292644
+    second: Song_Pants_1
+  - first:
+      213: 6918744320936126654
+    second: Song_Pants_2
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -116,10 +122,10 @@ TextureImporter:
       name: Song_Pants_0
       rect:
         serializedVersion: 2
-        x: 263
-        y: 12
-        width: 1587
-        height: 3899
+        x: 226
+        y: 1385
+        width: 1507
+        height: 1364
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -130,6 +136,50 @@ TextureImporter:
       bones: []
       spriteID: 627f0f89fae5f58c0800000000000000
       internalID: -4008381035058235610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Song_Pants_1
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 53
+        width: 421
+        height: 1265
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46a191a0df7ac7720800000000000000
+      internalID: 2845333769829292644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Song_Pants_2
+      rect:
+        serializedVersion: 2
+        x: 1081
+        y: 82
+        width: 511
+        height: 1278
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb826258d41540060800000000000000
+      internalID: 6918744320936126654
       vertices: []
       indices: 
       edges: []
@@ -149,6 +199,8 @@ TextureImporter:
       entries: []
     nameFileIdTable:
       Song_Pants_0: -4008381035058235610
+      Song_Pants_1: 2845333769829292644
+      Song_Pants_2: 6918744320936126654
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

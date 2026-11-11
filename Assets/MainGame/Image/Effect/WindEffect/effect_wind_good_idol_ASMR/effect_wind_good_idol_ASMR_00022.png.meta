@@ -1,0 +1,468 @@
+fileFormatVersion: 2
+guid: 543a762795faf1142b9597dc3f8d091f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8008718106486435070
+    second: effect_wind_good_idol_ASMR_00022_0
+  - first:
+      213: 4807542965713431584
+    second: effect_wind_good_idol_ASMR_00022_1
+  - first:
+      213: -7808168543252390349
+    second: effect_wind_good_idol_ASMR_00022_2
+  - first:
+      213: -8588211407059662977
+    second: effect_wind_good_idol_ASMR_00022_3
+  - first:
+      213: 5931207425645572530
+    second: effect_wind_good_idol_ASMR_00022_4
+  - first:
+      213: -8520534093550497070
+    second: effect_wind_good_idol_ASMR_00022_5
+  - first:
+      213: -1892121450359392171
+    second: effect_wind_good_idol_ASMR_00022_6
+  - first:
+      213: 1530731184110182971
+    second: effect_wind_good_idol_ASMR_00022_7
+  - first:
+      213: 5256938428360540464
+    second: effect_wind_good_idol_ASMR_00022_8
+  - first:
+      213: -1171957938644554291
+    second: effect_wind_good_idol_ASMR_00022_9
+  - first:
+      213: -6515277543113203094
+    second: effect_wind_good_idol_ASMR_00022_10
+  - first:
+      213: 5799293369308942254
+    second: effect_wind_good_idol_ASMR_00022_11
+  - first:
+      213: 6150968808338789890
+    second: effect_wind_good_idol_ASMR_00022_12
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: effect_wind_good_idol_ASMR_00022_0
+      rect:
+        serializedVersion: 2
+        x: 1798
+        y: 730
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efcec539faea42f60800000000000000
+      internalID: 8008718106486435070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_wind_good_idol_ASMR_00022_1
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 648
+        width: 65
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02ce6c91bd2d7b240800000000000000
+      internalID: 4807542965713431584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_wind_good_idol_ASMR_00022_2
+      rect:
+        serializedVersion: 2
+        x: 1782
+        y: 684
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33edf015410d3a390800000000000000
+      internalID: -7808168543252390349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_wind_good_idol_ASMR_00022_3
+      rect:
+        serializedVersion: 2
+        x: 757
+        y: 602
+        width: 73
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7740424a3b80d880800000000000000
+      internalID: -8588211407059662977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_wind_good_idol_ASMR_00022_4
+      rect:
+        serializedVersion: 2
+        x: 1547
+        y: 628
+        width: 248
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b173ce8ab1ef4250800000000000000
+      internalID: 5931207425645572530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_wind_good_idol_ASMR_00022_5
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 409
+        width: 167
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d25159b26bf0c980800000000000000
+      internalID: -8520534093550497070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_wind_good_idol_ASMR_00022_6
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 349
+        width: 253
+        height: 206
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5587e67d095ddb5e0800000000000000
+      internalID: -1892121450359392171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_wind_good_idol_ASMR_00022_7
+      rect:
+        serializedVersion: 2
+        x: 1497
+        y: 554
+        width: 235
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b32208bd6ef3e3510800000000000000
+      internalID: 1530731184110182971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_wind_good_idol_ASMR_00022_8
+      rect:
+        serializedVersion: 2
+        x: 1831
+        y: 411
+        width: 38
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 031c78ce5a564f840800000000000000
+      internalID: 5256938428360540464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_wind_good_idol_ASMR_00022_9
+      rect:
+        serializedVersion: 2
+        x: 1815
+        y: 365
+        width: 38
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcd646fc67e5cbfe0800000000000000
+      internalID: -1171957938644554291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_wind_good_idol_ASMR_00022_10
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 149
+        width: 117
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6268ad08951595a0800000000000000
+      internalID: -6515277543113203094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_wind_good_idol_ASMR_00022_11
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 142
+        width: 82
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaf00f9e79a3b7050800000000000000
+      internalID: 5799293369308942254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_wind_good_idol_ASMR_00022_12
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 93
+        width: 70
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2069a8dba81ac5550800000000000000
+      internalID: 6150968808338789890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      effect_wind_good_idol_ASMR_00022_0: 8008718106486435070
+      effect_wind_good_idol_ASMR_00022_1: 4807542965713431584
+      effect_wind_good_idol_ASMR_00022_10: -6515277543113203094
+      effect_wind_good_idol_ASMR_00022_11: 5799293369308942254
+      effect_wind_good_idol_ASMR_00022_12: 6150968808338789890
+      effect_wind_good_idol_ASMR_00022_2: -7808168543252390349
+      effect_wind_good_idol_ASMR_00022_3: -8588211407059662977
+      effect_wind_good_idol_ASMR_00022_4: 5931207425645572530
+      effect_wind_good_idol_ASMR_00022_5: -8520534093550497070
+      effect_wind_good_idol_ASMR_00022_6: -1892121450359392171
+      effect_wind_good_idol_ASMR_00022_7: 1530731184110182971
+      effect_wind_good_idol_ASMR_00022_8: 5256938428360540464
+      effect_wind_good_idol_ASMR_00022_9: -1171957938644554291
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

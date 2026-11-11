@@ -7,7 +7,7 @@ public class SwipeController : MonoBehaviour, IBeginDragHandler, IDragHandler, I
      private PageCountManager pageCountManager;
 
     
-    [SerializeField][Header("スワイプに必要な最小移動量")] private float swipeThreshold = 100f;
+    [SerializeField][Header("スワイプに必要な最小移動量")] private float swipeThreshold = 50f;
 
     private Vector2 dragStartPosition;
     private int currentPage = 1;    // デフォルトのページ数

@@ -1,0 +1,266 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aa541c8723fb3f24884f8dae1838446b, type: 3}
+  m_Name: DefaultStyle
+  m_EditorClassIdentifier: Assembly-CSharp::ChatTheme
+  themeId: default
+  displayName: "\u30C7\u30D5\u30A9\u30EB\u30C8"
+  normal:
+    backgroundSprite: {fileID: -8148052705911320605, guid: 00b20d6f5045c2547957f13c0a511d15, type: 3}
+    overrideBackgroundColor: 1
+    backgroundColor: {r: 1, g: 1, b: 1, a: 1}
+    overrideTextColors: 1
+    headerColor: {r: 1, g: 1, b: 1, a: 1}
+    textColor: {r: 1, g: 1, b: 1, a: 1}
+    boldText: 1
+    overrideSwipeColors: 1
+    swipeLeftColor: {r: 0.9, g: 0.2, b: 0.2, a: 0.6}
+    swipeRightColor: {r: 0.2, g: 0.8, b: 0.4, a: 0.6}
+    minHeight: 190
+    showAvatar: 0
+    keepAvatarSpace: 1
+    avatarSprite: {fileID: 0}
+    frameSprites: []
+    frameColor: {r: 1, g: 1, b: 1, a: 1}
+  superChat:
+    backgroundSprite: {fileID: -6767228328221430477, guid: 023174685b526e646bc31a5c9a5bf877, type: 3}
+    overrideBackgroundColor: 1
+    backgroundColor: {r: 1, g: 1, b: 1, a: 1}
+    overrideTextColors: 1
+    headerColor: {r: 1, g: 1, b: 1, a: 1}
+    textColor: {r: 1, g: 1, b: 1, a: 1}
+    boldText: 1
+    overrideSwipeColors: 0
+    swipeLeftColor: {r: 0.9, g: 0.2, b: 0.2, a: 0.6}
+    swipeRightColor: {r: 0.2, g: 0.8, b: 0.4, a: 0.6}
+    minHeight: 190
+    showAvatar: 0
+    keepAvatarSpace: 1
+    avatarSprite: {fileID: 0}
+    frameSprites: []
+    frameColor: {r: 1, g: 1, b: 1, a: 1}
+  troll:
+    backgroundSprite: {fileID: 8309564426230347130, guid: 1dfd280729cf4ad4ab7ecd1deb8b52d1, type: 3}
+    overrideBackgroundColor: 1
+    backgroundColor: {r: 1, g: 1, b: 1, a: 1}
+    overrideTextColors: 1
+    headerColor: {r: 1, g: 1, b: 1, a: 1}
+    textColor: {r: 1, g: 1, b: 1, a: 1}
+    boldText: 1
+    overrideSwipeColors: 1
+    swipeLeftColor: {r: 0.9, g: 0.2, b: 0.2, a: 0.6}
+    swipeRightColor: {r: 0.2, g: 0.8, b: 0.4, a: 0.6}
+    minHeight: 190
+    showAvatar: 0
+    keepAvatarSpace: 1
+    avatarSprite: {fileID: 0}
+    frameSprites: []
+    frameColor: {r: 1, g: 1, b: 1, a: 1}
+  slots:
+  - slot: 0
+    sprite: {fileID: -8574136616130361364, guid: 02130710b7788c047a9956f9733d6e75, type: 3}
+    overrideColor: 0
+    color: {r: 0, g: 0, b: 0, a: 0}
+  - slot: 1
+    sprite: {fileID: -758055057293348450, guid: 7afafc2d0b44f544587967ef5a8bcf47, type: 3}
+    overrideColor: 0
+    color: {r: 0, g: 0, b: 0, a: 0}
+  - slot: 4
+    sprite: {fileID: 4847286273761877, guid: 2e3ddc87b7dd5ed40947eb749b7ae3d8, type: 3}
+    overrideColor: 0
+    color: {r: 0, g: 0, b: 0, a: 0}
+  - slot: 3
+    sprite: {fileID: 1534724860929903190, guid: 9eb838e09a223aa409c53b9768010f6a, type: 3}
+    overrideColor: 0
+    color: {r: 0, g: 0, b: 0, a: 0}
+  scoreDigits: {fileID: 11400000, guid: 9f281b2eb3fe2444d83437acd9a1c78e, type: 2}
+  comboDigits: {fileID: 11400000, guid: 7097edc518eab574780cf4735778672a, type: 2}
+  multiplierSprites:
+  - multiplier: 1
+    sprite: {fileID: 21300000, guid: 9be6532188ea6dc418fe8e2f980c9f87, type: 3}
+  - multiplier: 1.5
+    sprite: {fileID: 21300000, guid: c1fbfb55c6ab87d4eb184d1808f0381c, type: 3}
+  - multiplier: 2
+    sprite: {fileID: 21300000, guid: 03a9d4660a228b84faa533673ae9df61, type: 3}
+  - multiplier: 2.5
+    sprite: {fileID: 21300000, guid: 49d2563240329584d9412011943ad170, type: 3}
+  - multiplier: 3
+    sprite: {fileID: 21300000, guid: 1edc5fa869bc92749bd3100faec1031f, type: 3}
+  - multiplier: 3
+    sprite: {fileID: 21300000, guid: 2ce5ada57004f7146a90f6e95b629ca4, type: 3}
+  - multiplier: 4.5
+    sprite: {fileID: 21300000, guid: 23520d8326092b14aab4d487e7a808e8, type: 3}
+  beat:
+    pulse: 1
+    pulseShrink: 0.06
+    pulseSeconds: 0.25
+    pulseEveryBeats: 1
+    rippleSprite: {fileID: 0}
+    rippleColor: {r: 1, g: 1, b: 1, a: 0.6}
+    rippleSize: 400
+    rippleStartScale: 0.3
+    rippleEndScale: 2.2
+    rippleSeconds: 0.6
+    rippleEveryBeats: 1
+    gaugeArrowSprite: {fileID: 0}
+    gaugeArrowMaxSize: 48
+    gaugeOffColor: {r: 1, g: 1, b: 1, a: 0.25}
+    gaugeLitColor: {r: 1, g: 0.85, b: 0.3, a: 1}
+    gaugeColorsByBeats: []
+    gaugeLeaveTrail: 0
+    gaugeMissColor: {r: 0.55, g: 0.55, b: 0.55, a: 0.8}
+    arrowSeqGood4:
+    - {fileID: 21300000, guid: ee42f9c8e278aad428092a8fe60a1086, type: 3}
+    - {fileID: 21300000, guid: 4fc4417df44455e4fa873c5ed57276cc, type: 3}
+    - {fileID: 21300000, guid: 8e3ea982fe9b80a40a5bc4670777486d, type: 3}
+    - {fileID: 21300000, guid: 5e6e423b7e0e9394fbb2b71a7e27373e, type: 3}
+    arrowSeqGood6:
+    - {fileID: 21300000, guid: 3732cafc0c412604dba65d9f51856c82, type: 3}
+    - {fileID: 21300000, guid: f80261b7270cf854a8dd866d0a4cdacd, type: 3}
+    - {fileID: 21300000, guid: 30807e6c5780aea4dbbe34f35fbbdc46, type: 3}
+    - {fileID: 21300000, guid: 94e3b347bb0f7a14984342a44b9e4a3f, type: 3}
+    - {fileID: 21300000, guid: e9dfd7c9345d74043898ef399be7b5bd, type: 3}
+    - {fileID: 21300000, guid: ea655e4c003548b4d8f17e97e192aa23, type: 3}
+    arrowSeqGood8:
+    - {fileID: 21300000, guid: 578176df8966f8047b52aff12047c8f9, type: 3}
+    - {fileID: 21300000, guid: b37017993202657479d28a2ac2a7524e, type: 3}
+    - {fileID: 21300000, guid: 189f6d0cb61dbf84fa25a8186d5f4c1d, type: 3}
+    - {fileID: 21300000, guid: f2c5e5d0826937947a8c59324a146f7b, type: 3}
+    - {fileID: 21300000, guid: 968687d375e5fbb4baf50221a0c8642f, type: 3}
+    - {fileID: 21300000, guid: 6120e8f427ffc494699d66818a29479a, type: 3}
+    - {fileID: 21300000, guid: cc23e831023709d448b110d9577ff93e, type: 3}
+    - {fileID: 21300000, guid: 1ad17ad30fe18af429238729794359bb, type: 3}
+    arrowSeqBad4:
+    - {fileID: 21300000, guid: 17c34774286d2c24c963bfa6487fe9cc, type: 3}
+    - {fileID: 21300000, guid: 7a95fa28ceab67a4d905c5f4ff35dc32, type: 3}
+    - {fileID: 21300000, guid: 6de8ecbcf0e9779418cbe5178537d689, type: 3}
+    - {fileID: 21300000, guid: e0040276ae6eff2449767ef858955c3a, type: 3}
+    arrowSeqBad6:
+    - {fileID: 21300000, guid: 00e7b2e7e2c3a1a4ebe9eb37df83cee4, type: 3}
+    - {fileID: 21300000, guid: ac8d124b7ddffb04688179072463a854, type: 3}
+    - {fileID: 21300000, guid: db231f64d99c1e24b9bfbf794359c752, type: 3}
+    - {fileID: 21300000, guid: 5b0f28175b17f8f408bd0d1713001269, type: 3}
+    - {fileID: 21300000, guid: 8295e9543e556be4e93baffbd0856a71, type: 3}
+    - {fileID: 21300000, guid: fa640617e96aad64d8df59e300249630, type: 3}
+    arrowSeqBad8:
+    - {fileID: 21300000, guid: 1dc8fa06d8c5ff54ebb6a3a43f952630, type: 3}
+    - {fileID: 21300000, guid: 3e929f78154e996408299d9071b9aab9, type: 3}
+    - {fileID: 21300000, guid: ae800c08fe6df494cb54c567d550cd74, type: 3}
+    - {fileID: 21300000, guid: a89d2e4a9cc8f7148b3bf80a5f87c4bd, type: 3}
+    - {fileID: 21300000, guid: fcc3f2794cce20148b13483556340ba9, type: 3}
+    - {fileID: 21300000, guid: 2603a6e11fdc0c942ae376bae429dff3, type: 3}
+    - {fileID: 21300000, guid: bc589ee0e8f18aa45ab4e009a3f1fd71, type: 3}
+    - {fileID: 21300000, guid: 981fd641c5992f442b0798307b263d73, type: 3}
+    arrowSeqColor: {r: 1, g: 1, b: 1, a: 1}
+    arrowSeqWaitAlpha: 0.4
+    arrowSeqScale: 1
+  swipeEffect:
+    enabled: 1
+    petalSprite: {fileID: 0}
+    petalColors: []
+    petalCount: 14
+    petalStartSize: 30
+    petalEndSize: 70
+    petalSpinDegrees: 240
+    frames:
+    - {fileID: 21300000, guid: 62eedae4fff9bf440a8165325e22aff0, type: 3}
+    - {fileID: 21300000, guid: 27e6cd2931a1b8f40a966821f7425781, type: 3}
+    - {fileID: 21300000, guid: b6c39bdad24c71d49b281996673a4f9d, type: 3}
+    - {fileID: 21300000, guid: d859ab8abf927a64dafedd6f5b9065d4, type: 3}
+    - {fileID: 21300000, guid: a5ae40b7cc721b948ba58af0a4e89a0c, type: 3}
+    - {fileID: 21300000, guid: 4fba4042e96420046ac111fc723f476e, type: 3}
+    - {fileID: 21300000, guid: 7e087e68bae18cd4e81eb68ae0358a07, type: 3}
+    - {fileID: 21300000, guid: 62327b967bf6c5b4690ae02f38902c31, type: 3}
+    - {fileID: 21300000, guid: e44c50792d7fc894ba4b1c79267ad0f3, type: 3}
+    - {fileID: 21300000, guid: 18043d85d3e50704a9d6e568f2793cde, type: 3}
+    - {fileID: 21300000, guid: c7031d09ebd5fe845b3a0de7c73e35f3, type: 3}
+    - {fileID: 21300000, guid: b181426d0f2f3984980999ecc645e696, type: 3}
+    - {fileID: 21300000, guid: dd43282207eafa94982464c001a70bca, type: 3}
+    - {fileID: 21300000, guid: 1ab8bab3a944100448c6d12e1b906663, type: 3}
+    - {fileID: 21300000, guid: f9fdb95933c934748acb256799bc871b, type: 3}
+    - {fileID: 21300000, guid: e14a3f4a23bcef24992bda2f59d5a565, type: 3}
+    - {fileID: 21300000, guid: 82edb85443a70ae48829e13d807fde17, type: 3}
+    - {fileID: 21300000, guid: 9a3be56b26356c446887d238987e6d10, type: 3}
+    - {fileID: 21300000, guid: 466afa6ba52a92c40bb7c233bb6531a6, type: 3}
+    - {fileID: 21300000, guid: b2883b9c2984cda41a26d3e5955fb95b, type: 3}
+    - {fileID: 21300000, guid: f068cd09182998f4eb56ce4ebe822266, type: 3}
+    - {fileID: 21300000, guid: bb69085904f3454479be24502d87c7a0, type: 3}
+    - {fileID: 21300000, guid: 74d3601e08cc401469916e5e4dab30b0, type: 3}
+    - {fileID: 21300000, guid: cde27a0e55a5fd142b2d378b1e0125e5, type: 3}
+    - {fileID: 21300000, guid: 474cabb9fbd50584787e7b7c8e619a4f, type: 3}
+    - {fileID: 21300000, guid: ba3f0cb1d75a70d4db57f0d5c0b96b5e, type: 3}
+    - {fileID: 21300000, guid: eaeb975906b01ff4697788cbff7f3aa8, type: 3}
+    - {fileID: 21300000, guid: 2c76b6faa208f234493b556c93ff9299, type: 3}
+    - {fileID: 21300000, guid: 48f744db28d08ce40b1318025a949ca1, type: 3}
+    - {fileID: 21300000, guid: 5cc4c3113f5fce04488f135af34f2f11, type: 3}
+    - {fileID: 21300000, guid: 024ef05ca267da147bbf8e33ac4281cb, type: 3}
+    - {fileID: 21300000, guid: 03f0c6d702fd2b848b0f27b4f9ffc142, type: 3}
+    - {fileID: 21300000, guid: 83dc7764a02280f4b9e53cc77a3df197, type: 3}
+    - {fileID: 21300000, guid: f02a3029a2faa834d8bf4559535e1bc7, type: 3}
+    framesBad:
+    - {fileID: 21300000, guid: 679a5fa87e2b7b7448527960af08c146, type: 3}
+    - {fileID: 21300000, guid: 3bac1b6162ab0214b9f730f46d827e4a, type: 3}
+    - {fileID: 21300000, guid: eac53382ef417104ea2317173d290526, type: 3}
+    - {fileID: 21300000, guid: 34fbaaada390a5442aa373c71cacefe6, type: 3}
+    - {fileID: 21300000, guid: 6996449a00676f840abb0674f72fb289, type: 3}
+    - {fileID: 21300000, guid: 388accbb5ae445e4aa018d589f9e9075, type: 3}
+    - {fileID: 21300000, guid: ce373ea530412ee469822d9b073e904b, type: 3}
+    - {fileID: 21300000, guid: 2b7bb656b1f906e4b9c6daa5e7c743df, type: 3}
+    - {fileID: 21300000, guid: 1d8bed16c1bc43640be75fc381d9e241, type: 3}
+    - {fileID: 21300000, guid: ffa1a05059ba9244c854c53ce8433422, type: 3}
+    - {fileID: 21300000, guid: 4b0e1eb5aaf55b244852bd477eecca77, type: 3}
+    - {fileID: 21300000, guid: f1beb484e850e6b4f851fc81d60e859d, type: 3}
+    - {fileID: 21300000, guid: cc7f7c8ec3514ea42a393acd206a9060, type: 3}
+    - {fileID: 21300000, guid: 6dfb938672719474fb2e52cbc81a8330, type: 3}
+    - {fileID: 21300000, guid: ba5fb6a8083ea7d4dbe3e1aefdad623c, type: 3}
+    - {fileID: 21300000, guid: 7bf7b9303f5c3054e904a442ed029d1b, type: 3}
+    - {fileID: 21300000, guid: 718b54d296c3c61448840a086eaac371, type: 3}
+    - {fileID: 21300000, guid: d68acad8dbdca7948b9a0432ebab277a, type: 3}
+    - {fileID: 21300000, guid: 9ad8c7603ac1cb544863b3fdd702454e, type: 3}
+    - {fileID: 21300000, guid: 569551aee030c524c9ce4d6149f1f5d8, type: 3}
+    - {fileID: 21300000, guid: 20b3e5eec59eff94eb74157d850867c2, type: 3}
+    - {fileID: 21300000, guid: ed2d175c961dbdd428ffc82f5171e171, type: 3}
+    - {fileID: 21300000, guid: 7473746b003c87b42854e82813f95a08, type: 3}
+    - {fileID: 21300000, guid: 13c3283b0f078df47bb77bac292329e0, type: 3}
+    - {fileID: 21300000, guid: a1710503614ba86458fb5ca9e819bd99, type: 3}
+    - {fileID: 21300000, guid: 7584fee414167954eb7efb09da101636, type: 3}
+    - {fileID: 21300000, guid: b3001a39d59ee194aa374a7e0423e925, type: 3}
+    - {fileID: 21300000, guid: c77370df9574bd6469bb6ea36641a740, type: 3}
+    - {fileID: 21300000, guid: ede91183d7ac39f4d92ac6ddf2b01859, type: 3}
+    - {fileID: 21300000, guid: fd7840430b1b32341820056e4645aaa4, type: 3}
+    - {fileID: 21300000, guid: 15ed5a5d0a11f4a4092a5143a64f90f4, type: 3}
+    - {fileID: 21300000, guid: 2caa3ab8e99076c4f953b68e213ae511, type: 3}
+    - {fileID: 21300000, guid: 4188496e0aab8854bb99d4bd04d486be, type: 3}
+    - {fileID: 21300000, guid: c15dbaf5c32df0a40aa433dfa1ca76dc, type: 3}
+    framesSeconds: 1.2
+    framesColor: {r: 1, g: 1, b: 1, a: 1}
+    framesArtArea:
+      serializedVersion: 2
+      x: 0.05
+      y: 0.1
+      width: 0.9
+      height: 0.65
+    framesScale: 1
+    framesAlignToStart: 1
+    framesFlip: 0
+    framesBadFlip: 1
+    framesDriftRows: 0.6
+    framesOffsetY: 0
+    petalsWithFrames: 0
+    windSprite: {fileID: 0}
+    windColor: {r: 1, g: 1, b: 1, a: 0.55}
+    windCount: 3
+    windLength: 420
+    minSeconds: 1
+    maxSeconds: 1.4
+    travel: 700
+    spreadY: 140

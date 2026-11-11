@@ -3,139 +3,745 @@
 	<Events>
 		<WorkUnit Name="Default Work Unit" ID="{94247A9A-06A2-41E7-873A-3F5E74524C6C}" PersistMode="Standalone">
 			<ChildrenList>
-				<Folder Name="Play_SE" ID="{D58DEBE0-6467-4E19-881E-5ABCC023D710}" ShortID="741250317"/>
-				<Event Name="Play_SE_UI_App_Tap" ID="{311580D4-63C2-4439-8584-AF6718B26FA5}">
+				<Folder Name="Play_SE" ID="{D58DEBE0-6467-4E19-881E-5ABCC023D710}" ShortID="741250317">
 					<ChildrenList>
-						<Action Name="" ID="{89B249E0-1B60-4565-8E79-C1698D20EC74}" ShortID="388868010">
-							<ReferenceList>
-								<Reference Name="Target">
-									<ObjectRef Name="SE_UI_App_Tap" ID="{1E57E18F-AE48-4866-A81D-3FCA0E1DFC0B}" WorkUnitID="{55DC8E68-5C55-4D5E-8435-CB1A2A560F5C}"/>
-								</Reference>
-							</ReferenceList>
-						</Action>
+						<Event Name="Play_SE_UI_Shop_Buy" ID="{5440FCC0-AB37-4DFF-9D94-87479FCA23C7}">
+							<ChildrenList>
+								<Action Name="" ID="{17E70D3F-BE32-4C9F-B7FB-0CB3B8DDB68B}" ShortID="896055244">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SE_UI_Shop_Buy" ID="{7898E50B-71E0-4436-992D-4F881371A970}" WorkUnitID="{55DC8E68-5C55-4D5E-8435-CB1A2A560F5C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_SE_UI__BuyCancel" ID="{00666B09-7A5F-49CE-94A6-459B70476F85}">
+							<ChildrenList>
+								<Action Name="" ID="{0524E8F0-64B1-4BAB-89A3-FAB05E27C0C9}" ShortID="1051976249">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SE_UI_ BuyCancel" ID="{EB892BF7-48F3-4CC4-85BB-D11BFC8A3605}" WorkUnitID="{55DC8E68-5C55-4D5E-8435-CB1A2A560F5C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_SE_InGame_Chat" ID="{14CDBBAB-FFB5-4D04-BB04-644DF40451F5}">
+							<ChildrenList>
+								<Action Name="" ID="{A0AE148D-4E27-4E55-935F-94D5A684280F}" ShortID="544673845">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SE_InGame_Chat" ID="{49B4299F-F162-4E4A-85B0-047CC4D0838D}" WorkUnitID="{55DC8E68-5C55-4D5E-8435-CB1A2A560F5C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_SE_UI_heavy_OK" ID="{70642499-4B49-406C-8F54-7E82BE061245}">
+							<ChildrenList>
+								<Action Name="" ID="{DDCAF5FB-CE39-4D2F-A089-C06D071B75DF}" ShortID="758412082">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SE_UI_heavy_OK" ID="{64D4079A-E8E2-4135-BE1D-5A62D0657D6A}" WorkUnitID="{55DC8E68-5C55-4D5E-8435-CB1A2A560F5C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_SE_UI_Comment_Sort_Count3" ID="{8D21C7B2-9EA7-4850-9BB3-E83E976CEB64}">
+							<ChildrenList>
+								<Action Name="" ID="{B7F4647F-80F1-440B-9FFC-973E74D5F62D}" ShortID="108856989">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SE_UI_Comment_Sort_Count3" ID="{972C6C09-4A42-432E-BD9B-70B09940BEE8}" WorkUnitID="{55DC8E68-5C55-4D5E-8435-CB1A2A560F5C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_SE_UI_Tap" ID="{8FE1CAEB-092C-4BA9-AA45-AAF7844239A7}">
+							<ChildrenList>
+								<Action Name="" ID="{EB6062E9-B059-41AB-B65D-3190930CC0D6}" ShortID="661883780">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SE_UI_Tap" ID="{75250EA2-AF14-4093-8243-5670F5F95374}" WorkUnitID="{55DC8E68-5C55-4D5E-8435-CB1A2A560F5C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_SE_UI_StageStart" ID="{F07C0B47-3AFB-4AEE-A6F8-1117A0AF9ACF}">
+							<ChildrenList>
+								<Action Name="" ID="{CEF7FD7A-71ED-49B6-87F2-A65EE5FC153B}" ShortID="212131152">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SE_UI_StageStart" ID="{E638C83C-FFFA-4B40-B708-E906A769CA6C}" WorkUnitID="{55DC8E68-5C55-4D5E-8435-CB1A2A560F5C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_SE_UI_App_Tap" ID="{53256143-3CA3-4693-9A2F-224C6C334CDD}">
+							<ChildrenList>
+								<Action Name="" ID="{3D559C6D-2360-4A76-826E-EC2C21945D70}" ShortID="1044536078">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SE_UI_App_Tap" ID="{AB6A2241-E665-4669-BD4E-567114DDF734}" WorkUnitID="{55DC8E68-5C55-4D5E-8435-CB1A2A560F5C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_SE_Shop_Tab" ID="{636F6680-476B-43B9-8826-C06014F92108}">
+							<ChildrenList>
+								<Action Name="" ID="{AE6A168C-D816-4D31-8ECE-6C24E7B13F76}" ShortID="494409698">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SE_Shop_Tab" ID="{FFE72302-6D46-415F-9440-CDFC8B1E60DA}" WorkUnitID="{55DC8E68-5C55-4D5E-8435-CB1A2A560F5C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_SE_Hingle_fade_Fail" ID="{7C0AF7A4-5DB0-411E-8755-F9E0C7C62BD8}">
+							<ChildrenList>
+								<Action Name="" ID="{F428DFD9-C048-476F-898C-C7F6BD971A1D}" ShortID="919333449">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SE_Hingle_fade_Fail" ID="{EA247A71-55BC-43EB-9FEC-16C4BD4F8D91}" WorkUnitID="{55DC8E68-5C55-4D5E-8435-CB1A2A560F5C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_SE_UI_light_OK" ID="{6AED4940-EBFA-4870-B69A-85450235F0F1}">
+							<ChildrenList>
+								<Action Name="" ID="{6A4B73C8-A467-49A6-B57E-95CF7782F887}" ShortID="856425010">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SE_UI_light_OK" ID="{ED74820D-69D6-4491-A21A-A9596E416D7B}" WorkUnitID="{55DC8E68-5C55-4D5E-8435-CB1A2A560F5C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_SE_UI_Screen_Tap" ID="{950645BD-45BA-480D-B03A-4E547B6D6AE2}">
+							<ChildrenList>
+								<Action Name="" ID="{FDC28E45-8511-4A11-9AEA-F01691317F6D}" ShortID="888164183">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SE_UI_Screen_Tap" ID="{BF1B99FF-E444-4F5B-B7AA-907BAD22314A}" WorkUnitID="{55DC8E68-5C55-4D5E-8435-CB1A2A560F5C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_SE_UI_Game_Start" ID="{106D9CD2-EB8C-4873-973B-81B41ECEBF6B}">
+							<ChildrenList>
+								<Action Name="" ID="{F28EDFB2-6E16-4D36-BD64-ABBFADACDB93}" ShortID="659010754">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SE_UI_Game_Start" ID="{C41A9BC2-9AA4-4729-9FCC-C2D717FF5CDE}" WorkUnitID="{55DC8E68-5C55-4D5E-8435-CB1A2A560F5C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_SE_UI_Comment_Sort_Fail" ID="{586DFE43-B052-489B-A297-1C65B2EA434A}">
+							<ChildrenList>
+								<Action Name="" ID="{61B79908-0A6B-48A3-9D9F-7556D061F807}" ShortID="325924539">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SE_UI_Comment_Sort_Fail" ID="{80242030-6D86-42FE-94A0-EB6313226F49}" WorkUnitID="{55DC8E68-5C55-4D5E-8435-CB1A2A560F5C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_SE_UI_Comment_Sort_Success" ID="{CD6BC7F6-A4CC-403F-9B21-99465A460D49}">
+							<ChildrenList>
+								<Action Name="" ID="{10D2E42B-C1AB-405A-8C0D-20FB1326F672}" ShortID="153738880">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SE_UI_Comment_Sort_Success" ID="{6ED43211-5227-4DA1-B401-F431AAE00F21}" WorkUnitID="{55DC8E68-5C55-4D5E-8435-CB1A2A560F5C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_SE_UI_Comment_Sort_Count2" ID="{BA88AB09-DD00-4124-9FEE-6B0389B50FE9}">
+							<ChildrenList>
+								<Action Name="" ID="{84F41EC1-EE84-489D-8747-1847E1A56C0F}" ShortID="3429477">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SE_UI_Comment_Sort_Count2" ID="{343ADEDF-2557-431F-8A6E-BDE8CE85C42E}" WorkUnitID="{55DC8E68-5C55-4D5E-8435-CB1A2A560F5C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_SE_Membership_Buy" ID="{3B734A6E-D86F-490D-A9C4-EBF7265F2035}">
+							<ChildrenList>
+								<Action Name="" ID="{1A47A93A-D460-4272-BABD-9BD0DC108BD1}" ShortID="72666387">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SE_Membership_Buy" ID="{31D30F33-939F-441C-B882-5AEF0EC68AFE}" WorkUnitID="{55DC8E68-5C55-4D5E-8435-CB1A2A560F5C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_SE_InGame_SuperChat" ID="{65165C2A-577E-442A-8F98-C4931D066B42}">
+							<ChildrenList>
+								<Action Name="" ID="{10DDE307-3196-4181-8311-35FA1781B5DD}" ShortID="542042243">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SE_InGame_SuperChat" ID="{03C704FF-73A3-4024-AF11-AE93F48763B1}" WorkUnitID="{55DC8E68-5C55-4D5E-8435-CB1A2A560F5C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_SE_UI_Comment_Sort_Count1" ID="{E8EB16C9-AA32-440B-9145-1A9C4D18A1D8}">
+							<ChildrenList>
+								<Action Name="" ID="{2F40F2B7-71AC-48C6-8EEA-922CC769CCD9}" ShortID="925085584">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SE_UI_Comment_Sort_Count1" ID="{B1F92F83-A951-40C6-AD9C-0EF9F2BD0F69}" WorkUnitID="{55DC8E68-5C55-4D5E-8435-CB1A2A560F5C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_SE_UI_Cancel" ID="{699D4E90-36B9-41FD-B88F-CF9EF2507F17}">
+							<ChildrenList>
+								<Action Name="" ID="{3181DDC4-2A43-4DE4-9717-1F8E42B37810}" ShortID="213325220">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SE_UI_Cancel" ID="{B5378CAC-3B16-4C20-B6C3-83CF849ABA6B}" WorkUnitID="{55DC8E68-5C55-4D5E-8435-CB1A2A560F5C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
 					</ChildrenList>
-				</Event>
-				<Event Name="Play_SE_Hingle_fade_Fail" ID="{BF0AF763-D9EF-40AD-8D32-A7E06DB7CE6D}">
+				</Folder>
+				<Folder Name="Music_Event" ID="{85BFD17D-EF8B-4129-B102-FAFB019ADD2C}" ShortID="254064332">
 					<ChildrenList>
-						<Action Name="" ID="{973AD6EA-356B-4921-BB08-99885A923014}" ShortID="393983982">
-							<ReferenceList>
-								<Reference Name="Target">
-									<ObjectRef Name="SE_Hingle_fade_Fail" ID="{6A266D33-952A-47FE-9D49-CDB02E208A70}" WorkUnitID="{55DC8E68-5C55-4D5E-8435-CB1A2A560F5C}"/>
-								</Reference>
-							</ReferenceList>
-						</Action>
+						<Folder Name="Pause-Resume_Music" ID="{28E96CAB-F504-4911-9FCC-7E734403FB67}" ShortID="786062767">
+							<ChildrenList>
+								<Event Name="Pause_Music_Dress_up" ID="{9BEA5B69-CD7E-40A6-98DB-B827FCEF79FF}">
+									<ChildrenList>
+										<Action Name="" ID="{48CBDA28-4B3C-4119-8C22-E4AD4581E032}" ShortID="846953265">
+											<PropertyList>
+												<Property Name="ActionType" Type="int16" Value="7"/>
+												<Property Name="FadeTime" Type="Real64" Value="0.1"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Music_Dress-up" ID="{E6B4A3DF-6202-4EF1-83E1-5446887CF239}" WorkUnitID="{236AA59B-F561-429A-AB7E-B07E86B235CB}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="Pause_Music_Ending" ID="{3AFBE20C-2229-4D99-8644-F0559AA095AC}">
+									<ChildrenList>
+										<Action Name="" ID="{EE67E385-03F9-47C5-B039-B0301F388FDB}" ShortID="827345933">
+											<PropertyList>
+												<Property Name="ActionType" Type="int16" Value="7"/>
+												<Property Name="FadeTime" Type="Real64" Value="0.1"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Music_Ending" ID="{EBD9882F-5E5D-4A01-BE27-BEF2A76B4B10}" WorkUnitID="{236AA59B-F561-429A-AB7E-B07E86B235CB}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="Pause_Music_Home" ID="{2810FC6D-43D0-4413-89F9-15B9C4831647}">
+									<ChildrenList>
+										<Action Name="" ID="{C822E4F9-CB25-4E86-9A7B-1EDA968FB720}" ShortID="398292772">
+											<PropertyList>
+												<Property Name="ActionType" Type="int16" Value="7"/>
+												<Property Name="FadeTime" Type="Real64" Value="0.1"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Music_Home" ID="{F87C6D54-91E0-4098-AFAB-06A50845EE8F}" WorkUnitID="{236AA59B-F561-429A-AB7E-B07E86B235CB}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="Pause_Music_InGame" ID="{1ECBF1A2-44EE-466C-9F95-1D5853B3EEA0}">
+									<ChildrenList>
+										<Action Name="" ID="{BDD8AC84-C728-41FC-8F93-831B8EF8BAF5}" ShortID="113119731">
+											<PropertyList>
+												<Property Name="ActionType" Type="int16" Value="7"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Music_InGames" ID="{8DDF6A8A-0BBC-4574-94D4-2E6B960721EF}" WorkUnitID="{236AA59B-F561-429A-AB7E-B07E86B235CB}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="Pause_Music_Shop" ID="{2888A459-DBDE-4B24-8C99-4CE24833A79E}">
+									<ChildrenList>
+										<Action Name="" ID="{4B0213C7-225D-4E6D-AE8D-580B27E8FA58}" ShortID="95291741">
+											<PropertyList>
+												<Property Name="ActionType" Type="int16" Value="7"/>
+												<Property Name="FadeTime" Type="Real64" Value="0.1"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Music_Shop" ID="{01F34CA7-1F95-4FE5-BE70-DF38AD710231}" WorkUnitID="{236AA59B-F561-429A-AB7E-B07E86B235CB}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="Pause_Music_Title" ID="{BD9371F3-4578-4795-830F-21BB5C102ADA}">
+									<ChildrenList>
+										<Action Name="" ID="{5D7379D6-4AF1-4CEE-BF36-A4438E2DA4AD}" ShortID="829911490">
+											<PropertyList>
+												<Property Name="ActionType" Type="int16" Value="7"/>
+												<Property Name="FadeTime" Type="Real64" Value="0.1"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Music_Title" ID="{BCA1CBA4-091F-4461-BAA4-6E4A9720A554}" WorkUnitID="{236AA59B-F561-429A-AB7E-B07E86B235CB}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="Resume_Music_Dress_up" ID="{B320F09E-936B-4AB8-8F7A-16A34BDA42CF}">
+									<ChildrenList>
+										<Action Name="" ID="{8FB40302-1355-4837-804D-6D35E7D6966F}" ShortID="129535098">
+											<PropertyList>
+												<Property Name="ActionType" Type="int16" Value="9"/>
+												<Property Name="FadeTime" Type="Real64" Value="0.1"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Music_Dress-up" ID="{E6B4A3DF-6202-4EF1-83E1-5446887CF239}" WorkUnitID="{236AA59B-F561-429A-AB7E-B07E86B235CB}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="Resume_Music_Ending" ID="{7A8E7784-4073-4BF2-BB73-EF6330AEEB34}">
+									<ChildrenList>
+										<Action Name="" ID="{D409CF99-C164-480F-B7BF-7892B77882BE}" ShortID="934655689">
+											<PropertyList>
+												<Property Name="ActionType" Type="int16" Value="9"/>
+												<Property Name="FadeTime" Type="Real64" Value="0.1"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Music_Ending" ID="{EBD9882F-5E5D-4A01-BE27-BEF2A76B4B10}" WorkUnitID="{236AA59B-F561-429A-AB7E-B07E86B235CB}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="Resume_Music_Home" ID="{6477E323-C62E-4390-9564-1474E90041CA}">
+									<ChildrenList>
+										<Action Name="" ID="{5A718D2B-D4A3-436A-940A-51B101109546}" ShortID="130635953">
+											<PropertyList>
+												<Property Name="ActionType" Type="int16" Value="9"/>
+												<Property Name="FadeTime" Type="Real64" Value="0.1"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Music_Home" ID="{F87C6D54-91E0-4098-AFAB-06A50845EE8F}" WorkUnitID="{236AA59B-F561-429A-AB7E-B07E86B235CB}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="Resume_Music_InGame" ID="{D0E30C5D-2A10-4724-A24E-7C5035F31718}">
+									<ChildrenList>
+										<Action Name="" ID="{3C765400-4A8F-448F-96E3-32ACC516336F}" ShortID="915615936">
+											<PropertyList>
+												<Property Name="ActionType" Type="int16" Value="9"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Music_InGames" ID="{8DDF6A8A-0BBC-4574-94D4-2E6B960721EF}" WorkUnitID="{236AA59B-F561-429A-AB7E-B07E86B235CB}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="Resume_Music_Shop" ID="{3B99F542-A6B5-4FA6-BDF3-6DEF67994C99}">
+									<ChildrenList>
+										<Action Name="" ID="{70649500-DE6D-4183-8603-9484BB68F93B}" ShortID="157718406">
+											<PropertyList>
+												<Property Name="ActionType" Type="int16" Value="9"/>
+												<Property Name="FadeTime" Type="Real64" Value="0.1"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Music_Shop" ID="{01F34CA7-1F95-4FE5-BE70-DF38AD710231}" WorkUnitID="{236AA59B-F561-429A-AB7E-B07E86B235CB}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="Resume_Music_Title" ID="{90B63467-AE19-4581-BECA-25614B4E4E6A}">
+									<ChildrenList>
+										<Action Name="" ID="{C514704F-9FF8-4C31-966D-B87FDDD762C6}" ShortID="905863688">
+											<PropertyList>
+												<Property Name="ActionType" Type="int16" Value="9"/>
+												<Property Name="FadeTime" Type="Real64" Value="0.1"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Music_Title" ID="{BCA1CBA4-091F-4461-BAA4-6E4A9720A554}" WorkUnitID="{236AA59B-F561-429A-AB7E-B07E86B235CB}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="Resume_Music_Ending_True" ID="{E0F095C6-B219-44A0-A43B-4021204EDEDC}">
+									<ChildrenList>
+										<Action Name="" ID="{C46E041B-279C-4936-B7DC-63AED866986F}" ShortID="1057163734">
+											<PropertyList>
+												<Property Name="ActionType" Type="int16" Value="9"/>
+												<Property Name="FadeTime" Type="Real64" Value="0.1"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Music_Ending_True" ID="{FAE8A43A-8D4D-4E42-8A0C-F947CAB0BB89}" WorkUnitID="{236AA59B-F561-429A-AB7E-B07E86B235CB}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="Resume_Music_Ending_Bad" ID="{0FA661B8-DD6A-4BBF-99FD-B9B1BE56DE78}">
+									<ChildrenList>
+										<Action Name="" ID="{EFD9B0E6-0F2D-41CC-BD9C-FAE5854F22B3}" ShortID="700661688">
+											<PropertyList>
+												<Property Name="ActionType" Type="int16" Value="9"/>
+												<Property Name="FadeTime" Type="Real64" Value="0.1"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Music_Ending_Bad" ID="{8C557890-032E-4C7B-B722-779F397B0812}" WorkUnitID="{236AA59B-F561-429A-AB7E-B07E86B235CB}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="Pause_Music_Ending_True" ID="{09B28193-6347-42B0-A8A8-505952870496}">
+									<ChildrenList>
+										<Action Name="" ID="{D04A5269-488A-471A-8154-2801DC248254}" ShortID="256716694">
+											<PropertyList>
+												<Property Name="ActionType" Type="int16" Value="7"/>
+												<Property Name="FadeTime" Type="Real64" Value="0.1"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Music_Ending_True" ID="{FAE8A43A-8D4D-4E42-8A0C-F947CAB0BB89}" WorkUnitID="{236AA59B-F561-429A-AB7E-B07E86B235CB}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="Pause_Music_Ending_Bad" ID="{EE0AB6FF-0F13-4023-8062-3850FF960620}">
+									<ChildrenList>
+										<Action Name="" ID="{F6EA3D33-E17F-4AEC-89DA-E710CFB2AE53}" ShortID="74756332">
+											<PropertyList>
+												<Property Name="ActionType" Type="int16" Value="7"/>
+												<Property Name="FadeTime" Type="Real64" Value="0.1"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Music_Ending_Bad" ID="{8C557890-032E-4C7B-B722-779F397B0812}" WorkUnitID="{236AA59B-F561-429A-AB7E-B07E86B235CB}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+							</ChildrenList>
+						</Folder>
+						<Folder Name="Play_Music" ID="{0E7D0F41-873E-4409-A252-E790E9E97A3F}" ShortID="136688719">
+							<ChildrenList>
+								<Event Name="Play_Music_Dress_up" ID="{A69E8357-CAFB-4301-AE85-60A9BFBDF7EF}">
+									<ChildrenList>
+										<Action Name="" ID="{3EEB4EE4-AF94-469B-BC7E-9301F31B1E00}" ShortID="553709583">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Music_Dress-up" ID="{E6B4A3DF-6202-4EF1-83E1-5446887CF239}" WorkUnitID="{236AA59B-F561-429A-AB7E-B07E86B235CB}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="Play_Music_Ending" ID="{E6EA8AA6-4B22-411D-878A-E64E1B6CB2A8}">
+									<ChildrenList>
+										<Action Name="" ID="{569A1F76-7CE9-47F6-8366-DAA7338C198A}" ShortID="550857311">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Music_Ending" ID="{EBD9882F-5E5D-4A01-BE27-BEF2A76B4B10}" WorkUnitID="{236AA59B-F561-429A-AB7E-B07E86B235CB}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="Play_Music_Home" ID="{7D223BD3-0BF0-4866-B757-EDE7DC1D26E5}">
+									<ChildrenList>
+										<Action Name="" ID="{0F3BCEB1-8D66-4303-A30C-4410D31DB494}" ShortID="183244074">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Music_Home" ID="{F87C6D54-91E0-4098-AFAB-06A50845EE8F}" WorkUnitID="{236AA59B-F561-429A-AB7E-B07E86B235CB}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="Play_Music_InGame" ID="{8E089E5A-8636-4C8D-9A67-A675F99E6494}">
+									<ChildrenList>
+										<Action Name="" ID="{CAF0D25A-5F72-4ED4-B678-A30E3181A834}" ShortID="606969809">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Music_InGames" ID="{8DDF6A8A-0BBC-4574-94D4-2E6B960721EF}" WorkUnitID="{236AA59B-F561-429A-AB7E-B07E86B235CB}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="Play_Music_Shop" ID="{E0494546-335E-414C-B522-E7A9F94FB0FC}">
+									<ChildrenList>
+										<Action Name="" ID="{AFF6D50C-3A5A-4FE9-8B27-C8F5CB80FF73}" ShortID="287661471">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Music_Shop" ID="{01F34CA7-1F95-4FE5-BE70-DF38AD710231}" WorkUnitID="{236AA59B-F561-429A-AB7E-B07E86B235CB}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="Play_Music_Title" ID="{4E059321-F50A-495A-8147-3405237DE1EE}">
+									<ChildrenList>
+										<Action Name="" ID="{F80C9926-072A-4A10-A202-39EBE90F99E8}" ShortID="1064701156">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Music_Title" ID="{BCA1CBA4-091F-4461-BAA4-6E4A9720A554}" WorkUnitID="{236AA59B-F561-429A-AB7E-B07E86B235CB}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="Play_Music_Ending_Bad" ID="{9D69CF50-1F03-4169-88E2-E78A0D5B2A12}">
+									<ChildrenList>
+										<Action Name="" ID="{F87DB3D8-0C26-41E9-AC41-298F370DB29A}" ShortID="718784641">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Music_Ending_Bad" ID="{8C557890-032E-4C7B-B722-779F397B0812}" WorkUnitID="{236AA59B-F561-429A-AB7E-B07E86B235CB}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="Play_Music_Ending_True" ID="{A12B98E8-BF49-4312-B0CB-6A9629271311}">
+									<ChildrenList>
+										<Action Name="" ID="{907C0A1A-74EE-4DEB-A2ED-54565680C9A8}" ShortID="459312302">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Music_Ending_True" ID="{FAE8A43A-8D4D-4E42-8A0C-F947CAB0BB89}" WorkUnitID="{236AA59B-F561-429A-AB7E-B07E86B235CB}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="Play_Music_InGame_Resume" ID="{DFE7FF18-A9C5-43A1-8FFE-D0301CF47692}">
+									<ChildrenList>
+										<Action Name="" ID="{B7FF3CBB-19AA-4878-A706-7666E2076BA9}" ShortID="177047071">
+											<PropertyList>
+												<Property Name="FadeTime" Type="Real64" Value="0.1"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Music_InGame-Resume" ID="{538CAAE0-F30F-49C9-AC7B-1A7FE68254EC}" WorkUnitID="{236AA59B-F561-429A-AB7E-B07E86B235CB}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="Play_Music_InGame_Pause" ID="{6E7068C7-27B5-46AC-B841-CE2291B48EEE}">
+									<ChildrenList>
+										<Action Name="" ID="{654346F3-3B13-459C-B7C0-560D1395C9A4}" ShortID="454098489">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Music_InGame-Pause" ID="{44EA7291-1115-4647-A598-0184229EE132}" WorkUnitID="{236AA59B-F561-429A-AB7E-B07E86B235CB}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+							</ChildrenList>
+						</Folder>
+						<Folder Name="Stop_Music" ID="{D6F0218E-1B13-4A14-B696-7F456A50010B}" ShortID="983424973">
+							<ChildrenList>
+								<Event Name="Stop_Music_Dress_up" ID="{8D442237-3A76-43E2-9526-C8F8D17A73E4}">
+									<ChildrenList>
+										<Action Name="" ID="{3C1E1FEB-E71D-4420-9CAB-D8A9A5D82EEE}" ShortID="680764551">
+											<PropertyList>
+												<Property Name="ActionType" Type="int16" Value="2"/>
+												<Property Name="FadeTime" Type="Real64" Value="0.1"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Music_Dress-up" ID="{E6B4A3DF-6202-4EF1-83E1-5446887CF239}" WorkUnitID="{236AA59B-F561-429A-AB7E-B07E86B235CB}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="Stop_Music_Ending" ID="{424832D3-9417-4C91-B7DB-35ADDC7AB9CC}">
+									<ChildrenList>
+										<Action Name="" ID="{05B1040A-AEB2-4B08-BE08-48C3679C8ED0}" ShortID="589650172">
+											<PropertyList>
+												<Property Name="ActionType" Type="int16" Value="2"/>
+												<Property Name="FadeTime" Type="Real64" Value="0.1"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Music_Ending" ID="{EBD9882F-5E5D-4A01-BE27-BEF2A76B4B10}" WorkUnitID="{236AA59B-F561-429A-AB7E-B07E86B235CB}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="Stop_Music_Home" ID="{B23F0D57-2EAE-4594-AD8F-85835B2B8E3D}">
+									<ChildrenList>
+										<Action Name="" ID="{896DF952-2C43-4C8D-8346-BA93CD9812E8}" ShortID="653980035">
+											<PropertyList>
+												<Property Name="ActionType" Type="int16" Value="2"/>
+												<Property Name="FadeTime" Type="Real64" Value="0.1"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Music_Home" ID="{F87C6D54-91E0-4098-AFAB-06A50845EE8F}" WorkUnitID="{236AA59B-F561-429A-AB7E-B07E86B235CB}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="Stop_Music_InGame" ID="{DED5B3DA-0A79-4598-ACD2-AF63B04B7B0C}">
+									<ChildrenList>
+										<Action Name="" ID="{7DB864F3-487D-4D69-BC33-DF29919EAD8F}" ShortID="378026088">
+											<PropertyList>
+												<Property Name="ActionType" Type="int16" Value="2"/>
+												<Property Name="FadeTime" Type="Real64" Value="0.1"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Music_InGames" ID="{8DDF6A8A-0BBC-4574-94D4-2E6B960721EF}" WorkUnitID="{236AA59B-F561-429A-AB7E-B07E86B235CB}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="Stop_Music_Shop" ID="{55C43DF4-1E4A-4040-8C90-3152A2C680BB}">
+									<ChildrenList>
+										<Action Name="" ID="{67DECA02-B426-4E62-B80F-BE894A87479C}" ShortID="228801566">
+											<PropertyList>
+												<Property Name="ActionType" Type="int16" Value="2"/>
+												<Property Name="FadeTime" Type="Real64" Value="0.1"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Music_Shop" ID="{01F34CA7-1F95-4FE5-BE70-DF38AD710231}" WorkUnitID="{236AA59B-F561-429A-AB7E-B07E86B235CB}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="Stop_Music_Title" ID="{41AD28D6-6EF2-42CB-9932-6A89607C4228}">
+									<ChildrenList>
+										<Action Name="" ID="{1E07F8A7-4FA5-4B6E-BD73-A4FFDBE8E222}" ShortID="739118467">
+											<PropertyList>
+												<Property Name="ActionType" Type="int16" Value="2"/>
+												<Property Name="FadeTime" Type="Real64" Value="0.1"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Music_Title" ID="{BCA1CBA4-091F-4461-BAA4-6E4A9720A554}" WorkUnitID="{236AA59B-F561-429A-AB7E-B07E86B235CB}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="Stop_Music_Ending_Bad" ID="{76C47CF0-AB7B-40EB-9633-0DA76DD6AA83}">
+									<ChildrenList>
+										<Action Name="" ID="{096BB2CD-69F8-450F-8DF7-D8A5A908D429}" ShortID="366620753">
+											<PropertyList>
+												<Property Name="ActionType" Type="int16" Value="2"/>
+												<Property Name="FadeTime" Type="Real64" Value="0.1"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Music_Ending_Bad" ID="{8C557890-032E-4C7B-B722-779F397B0812}" WorkUnitID="{236AA59B-F561-429A-AB7E-B07E86B235CB}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="Stop_Music_Ending_True" ID="{8E2AFDDD-8289-4DD7-B649-D768BCEEBBE8}">
+									<ChildrenList>
+										<Action Name="" ID="{FA504898-0ED0-40F2-B937-21433113712C}" ShortID="318800264">
+											<PropertyList>
+												<Property Name="ActionType" Type="int16" Value="2"/>
+												<Property Name="FadeTime" Type="Real64" Value="0.1"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Music_Ending_True" ID="{FAE8A43A-8D4D-4E42-8A0C-F947CAB0BB89}" WorkUnitID="{236AA59B-F561-429A-AB7E-B07E86B235CB}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="Stop_Music_InGame_Resume" ID="{33EB7283-9DD8-4D42-A54D-FAEB36029B34}">
+									<ChildrenList>
+										<Action Name="" ID="{84744DB5-3DB7-4971-9F55-26594016A383}" ShortID="523603439">
+											<PropertyList>
+												<Property Name="ActionType" Type="int16" Value="2"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Music_InGame-Resume" ID="{538CAAE0-F30F-49C9-AC7B-1A7FE68254EC}" WorkUnitID="{236AA59B-F561-429A-AB7E-B07E86B235CB}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="Stop_Music_InGame_Pause" ID="{C385DE10-EAD0-4482-A462-64F431E8A2BA}">
+									<ChildrenList>
+										<Action Name="" ID="{80EB5595-F900-4FD1-B892-FE6512905690}" ShortID="652461319">
+											<PropertyList>
+												<Property Name="ActionType" Type="int16" Value="2"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Music_InGame-Pause" ID="{44EA7291-1115-4647-A598-0184229EE132}" WorkUnitID="{236AA59B-F561-429A-AB7E-B07E86B235CB}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+							</ChildrenList>
+						</Folder>
 					</ChildrenList>
-				</Event>
-				<Event Name="Play_SE_InGame_SuperChat" ID="{F8F0B67D-C6BA-4251-9E3F-6E515FE69EAD}">
-					<ChildrenList>
-						<Action Name="" ID="{080386E6-7186-4CC6-B63F-4A2454B30731}" ShortID="592010007">
-							<ReferenceList>
-								<Reference Name="Target">
-									<ObjectRef Name="SE_InGame_SuperChat" ID="{140A00F4-8A30-4C57-AF6A-034FBA7F3FC3}" WorkUnitID="{55DC8E68-5C55-4D5E-8435-CB1A2A560F5C}"/>
-								</Reference>
-							</ReferenceList>
-						</Action>
-					</ChildrenList>
-				</Event>
-				<Event Name="Play_SE_Membership_Buy" ID="{E7BBE280-5FF3-4ED9-8455-7DAB857D0360}">
-					<ChildrenList>
-						<Action Name="" ID="{B37046BF-DA6C-4FA2-8FF5-8DEDDB6E6F25}" ShortID="850659564">
-							<ReferenceList>
-								<Reference Name="Target">
-									<ObjectRef Name="SE_Membership_Buy" ID="{05E62965-1B6D-4255-B9E1-1F7D186B1F62}" WorkUnitID="{55DC8E68-5C55-4D5E-8435-CB1A2A560F5C}"/>
-								</Reference>
-							</ReferenceList>
-						</Action>
-					</ChildrenList>
-				</Event>
-				<Event Name="Play_SE_UI__BuyCancel" ID="{7637D7AA-D20D-4024-B988-B2035D0992DE}">
-					<ChildrenList>
-						<Action Name="" ID="{4816B458-6B18-49EE-8767-311562A98871}" ShortID="187142337">
-							<ReferenceList>
-								<Reference Name="Target">
-									<ObjectRef Name="SE_UI_ BuyCancel" ID="{D00EFF0E-B2F2-4621-80A7-E3A178439859}" WorkUnitID="{55DC8E68-5C55-4D5E-8435-CB1A2A560F5C}"/>
-								</Reference>
-							</ReferenceList>
-						</Action>
-					</ChildrenList>
-				</Event>
-				<Event Name="Play_SE_UI_Cancel" ID="{3C149ABD-508B-483F-8683-3C9746754199}">
-					<ChildrenList>
-						<Action Name="" ID="{5FAF5C18-FF2C-4884-9768-50613721527F}" ShortID="510540966">
-							<ReferenceList>
-								<Reference Name="Target">
-									<ObjectRef Name="SE_UI_Cancel" ID="{2C28CEDB-CED3-49A0-A06E-8352FA2DFB95}" WorkUnitID="{55DC8E68-5C55-4D5E-8435-CB1A2A560F5C}"/>
-								</Reference>
-							</ReferenceList>
-						</Action>
-					</ChildrenList>
-				</Event>
-				<Event Name="Play_SE_UI_Comment_Sort_Fail" ID="{9CA19761-F254-4954-A766-D0228171FF70}">
-					<ChildrenList>
-						<Action Name="" ID="{83F5AA77-1FF4-4604-A7CA-81FB021BF771}" ShortID="341594155">
-							<ReferenceList>
-								<Reference Name="Target">
-									<ObjectRef Name="SE_UI_Comment_Sort_Fail" ID="{7575863E-82C3-49F6-81C2-2B7EFB69C262}" WorkUnitID="{55DC8E68-5C55-4D5E-8435-CB1A2A560F5C}"/>
-								</Reference>
-							</ReferenceList>
-						</Action>
-					</ChildrenList>
-				</Event>
-				<Event Name="Play_SE_UI_Comment_Sort_Success" ID="{06A2155A-7480-451D-B29C-077E18ABD101}">
-					<ChildrenList>
-						<Action Name="" ID="{4420E617-34D9-496A-9E67-F4374F74F993}" ShortID="412000722">
-							<ReferenceList>
-								<Reference Name="Target">
-									<ObjectRef Name="SE_UI_Comment_Sort_Success" ID="{7763D991-07CA-4391-B8C4-992C50C1DB79}" WorkUnitID="{55DC8E68-5C55-4D5E-8435-CB1A2A560F5C}"/>
-								</Reference>
-							</ReferenceList>
-						</Action>
-					</ChildrenList>
-				</Event>
-				<Event Name="Play_SE_UI_Game_Start" ID="{136A144D-FC57-4ACC-9936-373DCA34B17A}">
-					<ChildrenList>
-						<Action Name="" ID="{32A95B7C-84CE-41F5-B78B-1B95D1D4362F}" ShortID="260699022">
-							<ReferenceList>
-								<Reference Name="Target">
-									<ObjectRef Name="SE_UI_Game_Start" ID="{3A34EADE-4E5E-445A-9849-85292A54F0E3}" WorkUnitID="{55DC8E68-5C55-4D5E-8435-CB1A2A560F5C}"/>
-								</Reference>
-							</ReferenceList>
-						</Action>
-					</ChildrenList>
-				</Event>
-				<Event Name="Play_SE_UI_heavy_OK" ID="{8F11770F-C25C-4AFA-B6E7-D21E8371D2ED}">
-					<ChildrenList>
-						<Action Name="" ID="{B5B259EA-AD0F-45F5-BFC8-728140735107}" ShortID="513995317">
-							<ReferenceList>
-								<Reference Name="Target">
-									<ObjectRef Name="SE_UI_heavy_OK" ID="{58242CCE-B6E6-4F3D-B562-357E74093DD9}" WorkUnitID="{55DC8E68-5C55-4D5E-8435-CB1A2A560F5C}"/>
-								</Reference>
-							</ReferenceList>
-						</Action>
-					</ChildrenList>
-				</Event>
-				<Event Name="Play_SE_UI_light_OK" ID="{1DD3F82D-E70D-47D8-8960-A913DC2B0BD8}">
-					<ChildrenList>
-						<Action Name="" ID="{444A79F4-3694-43BD-ABE3-BDABD22A9E07}" ShortID="689650597">
-							<ReferenceList>
-								<Reference Name="Target">
-									<ObjectRef Name="SE_UI_light_OK" ID="{7AB9CF2F-D456-4374-BEC3-F6DF65AA8773}" WorkUnitID="{55DC8E68-5C55-4D5E-8435-CB1A2A560F5C}"/>
-								</Reference>
-							</ReferenceList>
-						</Action>
-					</ChildrenList>
-				</Event>
-				<Event Name="Play_SE_UI_Shop_Buy" ID="{C2201490-CC8A-406A-99A2-63FC1AE3A861}">
-					<ChildrenList>
-						<Action Name="" ID="{2D9C7325-C7A3-4E06-A473-E909584EECF5}" ShortID="925008506">
-							<ReferenceList>
-								<Reference Name="Target">
-									<ObjectRef Name="SE_UI_Shop_Buy" ID="{5BF06FD7-577D-40C2-A968-1CB3684B849F}" WorkUnitID="{55DC8E68-5C55-4D5E-8435-CB1A2A560F5C}"/>
-								</Reference>
-							</ReferenceList>
-						</Action>
-					</ChildrenList>
-				</Event>
+				</Folder>
 			</ChildrenList>
 		</WorkUnit>
 	</Events>

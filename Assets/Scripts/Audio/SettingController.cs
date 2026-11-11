@@ -1,23 +1,42 @@
-using UnityEngine;
-using UnityEngine.Rendering;
+ï»¿using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
 public class SettingController : MonoBehaviour
 {
-    [Header("ƒpƒlƒ‹")]
-    //İ’èƒEƒBƒ“ƒhƒE‘S‘Ì‚Æ•ÂŠJƒIƒuƒWƒFƒNƒg
+    public static SettingController Instance { get; private set; }
+
+    [Header("ãƒ‘ãƒãƒ«")]
+    //è¨­å®šã‚¦ã‚£ãƒ³ãƒ‰ã‚¦å…¨ä½“ã¨é–‰é–‹ã‚ªãƒ–ã‚¸ã‚§ã‚¯ãƒˆ
     [SerializeField] private GameObject settingsPanel;
 
-    [Header("‰¹—Êİ’è")]
+    [Header("éŸ³é‡è¨­å®š")]
     //BGM
     [SerializeField] private Slider BGMSlider;
     //SE
     [SerializeField] private Slider SESlider;
 
-    [Header("ƒ^ƒCƒgƒ‹‰æ–Ê‚Ö")]
-    //–ß‚èæ‚ÌƒV[ƒ“–¼‚ğ‹L“ü
+    [Header("ã‚¿ã‚¤ãƒˆãƒ«ç”»é¢ã¸")]
+    //æˆ»ã‚Šå…ˆã®ã‚·ãƒ¼ãƒ³åã‚’è¨˜å…¥
     [SerializeField] private string titleSceneName = "TitleScene";
+
+    [Header("æŒ‡å®šã—ãŸã‚·ãƒ¼ãƒ³ã®ã¿ã§ãƒœã‚¿ãƒ³ã‚’æŠ¼ã›ã‚‹")]
+    [SerializeField] private string enableSceneName = "TitleScene";
+
+    [Header("å‰Šé™¤ãƒœã‚¿ãƒ³")]
+    [SerializeField] private Button button;
+
+    private void Awake()
+    {
+        if (Instance != null)
+        {
+            Destroy(gameObject);
+        }
+
+        //ã‚·ãƒ³ã‚°ãƒ«ãƒˆãƒ³ã‚¤ãƒ³ã‚¹ã‚¿ãƒ³ã‚¹ã‚’è¨­å®š
+        Instance = this;
+
+    }
 
     private void Start()
     {
@@ -25,17 +44,18 @@ public class SettingController : MonoBehaviour
 
         if(audio != null)
         {
-            //ƒXƒ‰ƒCƒ_[‚ğ¡‚Ì‰¹—Ê‚ÌˆÊ’u‚É‡‚í‚¹‚é
-            BGMSlider.SetValueWithoutNotify(audio.BGMVolume);
-            SESlider.SetValueWithoutNotify(audio.SEVolume);
+            //ã‚¹ãƒ©ã‚¤ãƒ€ãƒ¼ã‚’ä»Šã®éŸ³é‡ã®ä½ç½®ã«åˆã‚ã›ã‚‹
+            BGMSlider.SetValueWithoutNotify(Mathf.Lerp(BGMSlider.minValue,BGMSlider.maxValue,audio.BGMVolume));
+            SESlider.SetValueWithoutNotify(Mathf.Lerp(SESlider.minValue,SESlider.maxValue,audio.SEVolume));
         }
 
-        //ƒXƒ‰ƒCƒ_[‚ğ“®‚©‚·‚½‚Ñ‚ÉAudiomanager‚É‰¹—Ê‚ğ“n‚·
+        //ã‚¹ãƒ©ã‚¤ãƒ€ãƒ¼ã‚’å‹•ã‹ã™ãŸã³ã«Audiomanagerã«éŸ³é‡ã‚’æ¸¡ã™
         BGMSlider.onValueChanged.AddListener(v =>
         {
             if (AudioManager.Instance != null)
             {
-                AudioManager.Instance.SetBGMVolume(v);
+                float normalized = Mathf.InverseLerp(BGMSlider.minValue, BGMSlider.maxValue, v);
+                AudioManager.Instance.SetBGMVolume(normalized);
             }
         });
 
@@ -43,13 +63,40 @@ public class SettingController : MonoBehaviour
         {
             if (AudioManager.Instance != null)
             {
-                AudioManager.Instance.SetSEVolume(v);
+                float normalized = Mathf.InverseLerp(SESlider.minValue,SESlider.maxValue, v);
+                AudioManager.Instance.SetSEVolume(normalized);
             }
         });
 
-        //‰‚ß‚Í•Â‚¶‚Ä‚¨‚­
+        //åˆã‚ã¯é–‰ã˜ã¦ãŠã
         settingsPanel.SetActive(false);
     }
+
+    private void OnEnable()
+    {
+        SceneManager.sceneLoaded += OnSceneLoaded;
+        RefreshInteractable();
+    }
+
+    private void OnDisable()
+    {
+        SceneManager.sceneLoaded -= OnSceneLoaded;
+    }
+
+    private void OnSceneLoaded(Scene scene, LoadSceneMode mode)
+    {
+        RefreshInteractable();
+    }
+
+    //ç¾åœ¨ã®ã‚·ãƒ¼ãƒ³ã«å¿œã˜ã¦ãƒœã‚¿ãƒ³ã®æŠ¼ã›ã‚‹æŠ¼ã›ãªã„ã‚’åˆ‡ã‚Šæ›¿ãˆã‚‹
+    private void RefreshInteractable()
+    {
+        bool isEnabledScene = SceneManager.GetActiveScene().name == enableSceneName;
+
+        button.interactable = isEnabledScene;
+    
+    }
+
     public void Open()
     {
         settingsPanel.SetActive(true);

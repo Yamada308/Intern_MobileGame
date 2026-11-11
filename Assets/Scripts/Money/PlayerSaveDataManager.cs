@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 using System.IO;
 using UnityEngine;
 
@@ -8,6 +9,10 @@ public class PlayerSaveData
     public int version = 1;
     public int money = 0;
     public MembershipRankType membershipRank = MembershipRankType.NotRank;
+    public List<EndingType> unlockedEnding = new List<EndingType>();
+    public string lastRank = "";   // rank of the last play ("S" / "A" / "B"). written by RankRecorder in the result scene
+    public bool isTutorial = false;
+
 }
 
 

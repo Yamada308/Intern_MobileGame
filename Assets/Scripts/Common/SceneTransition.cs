@@ -70,13 +70,28 @@ public class SceneTransition : MonoBehaviour
         Debug.Log("[SceneTransition] 撮った画面: " + snapshot.width + "x" + snapshot.height + " / 現在のシーン: " + SceneManager.GetActiveScene().name);
         sweep.Show(snapshot);
 
+        // 読み込みを、「裏の読み込み」と「切り替え(Awake / Start)」に分けて、かかった時間を測る
+        // 遷移中は画面を静止画で覆っているので、滑らかさより速さを優先する(初期値の Low は、1フレームに数msしか読み込まない)
+        ThreadPriority previousPriority = Application.backgroundLoadingPriority;
+        Application.backgroundLoadingPriority = ThreadPriority.High;
+
+        float started = Time.realtimeSinceStartup;
         AsyncOperation load = SceneManager.LoadSceneAsync(sceneName);
+        load.allowSceneActivation = false;
+        while (load.progress < 0.9f) yield return null;
+        float loaded = Time.realtimeSinceStartup;
+
+        load.allowSceneActivation = true;
         while (!load.isDone) yield return null;
+        float activated = Time.realtimeSinceStartup;
+        Application.backgroundLoadingPriority = previousPriority;   // 遷移が終わったら、元に戻す
+        Debug.Log("[SceneTransition] " + sceneName + " 裏の読み込み: " + ((loaded - started) * 1000f).ToString("F0") + " ms / 切り替え(Awake・Start): " + ((activated - loaded) * 1000f).ToString("F0") + " ms");
 
         // 次のシーンの Start が動くまで待つ
         yield return null;
         yield return null;
 
+        TransitionSound.PlaySweep();   // 傘が動き出す瞬間に、効果音を鳴らす
         yield return sweep.Play();
 
         sweep.Hide();

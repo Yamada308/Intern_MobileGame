@@ -15,6 +15,9 @@ EditorBuildSettings:
     path: Assets/Scenes/HomeScene.unity
     guid: b74441db6834c5d4098b5f36be546d09
   - enabled: 1
+    path: Assets/Scenes/TutorialScene.unity
+    guid: ae04bc9d3bb037648b0c57a6418b564e
+  - enabled: 1
     path: Assets/Scenes/MainGameScene.unity
     guid: c7beb2e7048fe9548841d405d7632ba5
   - enabled: 1
@@ -23,9 +26,6 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/ShopScene.unity
     guid: 253020d9ebe06d34da13355dfe420c3d
-  - enabled: 1
-    path: Assets/Scenes/BuyScene.unity
-    guid: ab66e82a25c08aa4dba0510cc9329598
   - enabled: 1
     path: Assets/Scenes/DressUpScene.unity
     guid: 607b612c630ade848838e0b2a9b1e080

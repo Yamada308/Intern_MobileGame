@@ -116,12 +116,12 @@ TextureImporter:
       name: UI_Ingame_Frame_BadChat_Default_0
       rect:
         serializedVersion: 2
-        x: 8
+        x: 61
         y: 446
-        width: 1055
-        height: 185
+        width: 949
+        height: 177
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -138,7 +138,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 7fce7772b49ab5c4893ced201e5db9c1
     internalID: 0
     vertices: []
     indices: 

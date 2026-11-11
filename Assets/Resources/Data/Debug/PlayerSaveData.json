@@ -1,5 +1,8 @@
 {
     "version": 1,
-    "money": 4752266,
-    "membershipRank": 3
+    "money": 0,
+    "membershipRank": 0,
+    "unlockedEnding": [],
+    "lastRank": "",
+    "isTutorial": false
 }

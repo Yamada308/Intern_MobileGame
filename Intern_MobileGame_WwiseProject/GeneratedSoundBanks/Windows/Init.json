@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{701ECBBD-9C7B-4030-8CDB-749EE5D1C7B9}",
     "Language": "SFX",
-    "Hash": "{26F89611-908D-8B8A-03D2-3E8E4EDC39F9}",
+    "Hash": "{AC606E85-7034-46E8-6CF0-E72337AE256F}",
     "ObjectPath": "Init",
     "ShortName": "Init",
     "Path": "Init.bnk",
@@ -67,9 +67,89 @@
       "ObjectPath": "\\Game Parameters\\Default Work Unit\\SEVolume",
       "GUID": "{E43D02E3-5838-410B-AA88-5A09E2934860}"
      }
+    ],
+    "StateGroups": [
+     {
+      "Id": "2678566748",
+      "Name": "InGame_State",
+      "ObjectPath": "\\States\\Default Work Unit\\InGame_State",
+      "GUID": "{5A197A56-5A48-4CE8-A944-9A5D354BB15E}",
+      "States": [
+       {
+        "Id": "748895195",
+        "Name": "None",
+        "ObjectPath": "\\States\\Default Work Unit\\InGame_State\\None",
+        "GUID": "{447BF343-0A20-48EB-9A38-175126E79388}"
+       },
+       {
+        "Id": "936729721",
+        "Name": "Stage2",
+        "ObjectPath": "\\States\\Default Work Unit\\InGame_State\\Stage2",
+        "GUID": "{A68271C5-FBA9-4095-A075-0CB58B293290}"
+       },
+       {
+        "Id": "936729722",
+        "Name": "Stage1",
+        "ObjectPath": "\\States\\Default Work Unit\\InGame_State\\Stage1",
+        "GUID": "{35301A51-2DF4-4205-86F7-840FC10E7420}"
+       },
+       {
+        "Id": "1654524390",
+        "Name": "Stage3_Sequence_Normal",
+        "ObjectPath": "\\States\\Default Work Unit\\InGame_State\\Stage3_Sequence_Normal",
+        "GUID": "{629B0D09-CA84-467A-888B-D058862951D5}"
+       },
+       {
+        "Id": "2667973881",
+        "Name": "Stage3_Sequence_60",
+        "ObjectPath": "\\States\\Default Work Unit\\InGame_State\\Stage3_Sequence_60",
+        "GUID": "{4FDD3A66-2FC1-4544-9A48-5C71991DE12D}"
+       },
+       {
+        "Id": "2718306738",
+        "Name": "Stage3_Sequence_30",
+        "ObjectPath": "\\States\\Default Work Unit\\InGame_State\\Stage3_Sequence_30",
+        "GUID": "{EB7A1C30-2B24-4C26-B65E-B0E04E3C8A03}"
+       }
+      ]
+     }
+    ],
+    "SwitchGroups": [
+     {
+      "Id": "845998113",
+      "Name": "UI_Style",
+      "ObjectPath": "\\Switches\\Default Work Unit\\UI_Style",
+      "GUID": "{27B514A4-9B88-4924-9F04-3152157FF125}",
+      "Switches": [
+       {
+        "Id": "702482391",
+        "Name": "Game",
+        "ObjectPath": "\\Switches\\Default Work Unit\\UI_Style\\Game",
+        "GUID": "{E9CC7AC1-F352-48D0-9323-8915B825D195}"
+       },
+       {
+        "Id": "804823466",
+        "Name": "Song",
+        "ObjectPath": "\\Switches\\Default Work Unit\\UI_Style\\Song",
+        "GUID": "{B1EAC8D4-D989-4809-9516-86D6EC6A4250}"
+       },
+       {
+        "Id": "1160234136",
+        "Name": "Normal",
+        "ObjectPath": "\\Switches\\Default Work Unit\\UI_Style\\Normal",
+        "GUID": "{907EE287-D2DF-47E3-9A3A-D9E6FCB7900C}"
+       },
+       {
+        "Id": "3082395488",
+        "Name": "ASMR",
+        "ObjectPath": "\\Switches\\Default Work Unit\\UI_Style\\ASMR",
+        "GUID": "{BAD5039C-F02E-45AF-80FC-A7D7DEC40343}"
+       }
+      ]
+     }
     ]
    }
   ],
-  "FileHash": "{5D3C894B-A6D4-D62F-FC59-57F50AF8C617}"
+  "FileHash": "{3DC74F61-E22A-8F49-D6FB-A3FA730703F6}"
  }
 }

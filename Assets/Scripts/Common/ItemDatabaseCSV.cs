@@ -10,6 +10,9 @@ public enum ItemCategory
     Goods,      // グッズ
     ScreenCustomization,    // 画面着せ替え
     face,
+    talkHead,
+    talkPants,
+    talkCloth,
     NonCategory,  // カテゴリなし
 }
 
@@ -21,9 +24,12 @@ public class ItemData
     public string name; // アイテムの名前
     public string explanation;  // アイテムの説明
     public int price;       // アイテムの値段
-    public string assetsPass;   // アイテムの画像のパス
+    public string AssetsPass;   // アイテムの画像のパス
     public int itemBuyCountMax; // アイテムの購入可能最大数
-    public string clothesDownassetsPass;    // 服の後ろレイヤーのパスこれが一番最後になるようにすること
+    public string iconAssetsPass;   // アイコンの画像パス
+    public MembershipRankType itemRank;
+    public EndingType endingType;
+    public string clothesDownAssetsPass;    // 服の後ろレイヤーのパスこれが一番最後になるようにすること
 
 }
 
@@ -99,14 +105,18 @@ public class ItemDatabaseCSV : MonoBehaviour
             {
                 id = int.Parse(values[0]),  // intでアイテムIDを取得
                 category = System.Enum.TryParse(values[1], true, out ItemCategory parsedCategory)   // アイテムカテゴリーを取得
-                           ? parsedCategory
-                           : ItemCategory.NonCategory,  // 変換に失敗した場合はNonCategoryを設定
+                           ? parsedCategory : ItemCategory.NonCategory,  // 変換に失敗した場合はNonCategoryを設定
                 name = values[2],           // アイテム名を取得
                 explanation = values[3],    // アイテム説明を取得
                 price = int.Parse(values[4]),   // intでアイテムの値段を取得
-                assetsPass = values[5],     // アイテムの画像などのパスを取得
+                AssetsPass = values[5],     // アイテムの画像などのパスを取得
                 itemBuyCountMax = int.Parse(values[6]),
-                clothesDownassetsPass = values.Length > 7 ? values[7] : string.Empty,    // 6番目が存在する場合のみ読み込むほかの項目を追加する場合一番最後に
+                iconAssetsPass = values[7], // 服の場合に表示するアイコン画像
+                itemRank = System.Enum.TryParse(values[8], true, out MembershipRankType rankType)   // メンバーシップランクを取得
+                           ? rankType : MembershipRankType.NotRank,
+                endingType = System.Enum.TryParse(values[9], true, out EndingType endType)   // エンドタイプを取得
+                           ? endType : EndingType.None,
+                clothesDownAssetsPass = values.Length > 10 ? values[10] : string.Empty,    // 6番目が存在する場合のみ読み込むほかの項目を追加する場合一番最後に
 
             };
             

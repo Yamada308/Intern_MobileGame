@@ -5,13 +5,16 @@ using UnityEngine;
 
 public class CsvClothDataSource : IClothDataSource
 {
-    // 着せ替えで扱うカテゴリ(この4つだけをリストに出す)
+    // 着せ替えで扱うカテゴリ(デフォルト衣装用の3つも含める)
     static readonly ItemCategory[] DressUpCategories =
     {
         ItemCategory.Headpiece,
         ItemCategory.Clothes,
         ItemCategory.Pants,
         ItemCategory.ScreenCustomization,
+        ItemCategory.talkHead,
+        ItemCategory.talkPants,
+        ItemCategory.talkCloth,
     };
 
     // 所持している衣装の一覧を作って返す
@@ -28,7 +31,7 @@ public class CsvClothDataSource : IClothDataSource
 
         var ids = new List<int>();
 
-        // 所持データのJSONファイルを直接読む(無ければ何も持っていない扱い)
+        // 所持データのJSONファイルを直接読む
         string path = GetAcquiredItemFilePath();
         if (File.Exists(path))
         {
@@ -45,16 +48,25 @@ public class CsvClothDataSource : IClothDataSource
         foreach (int id in ids.Distinct().OrderBy(x => x))
         {
             var item = db.GetItem(id);
-            if (item == null) continue;
+            if (item == null)
+            {
+                Debug.LogWarning($"[所持] id {id} がCSVに見つかりません");
+                continue;
+            }
 
             // 着せ替え対象のカテゴリだけ残す
-            if (!DressUpCategories.Contains(item.category)) continue;
+            if (!DressUpCategories.Contains(item.category))
+            {
+                Debug.LogWarning($"[所持] id {id} はカテゴリ {item.category} なので除外");
+                continue;
+            }
 
             result.Add(item);
         }
 
         return result;
     }
+
     // 所持データJSONの場所(ItemDataSaveManagerと同じパスにそろえる)
     static string GetAcquiredItemFilePath()
     {
@@ -68,14 +80,12 @@ public class CsvClothDataSource : IClothDataSource
     // 前回着ていた衣装のidを、保存ファイルから読む
     public IReadOnlyList<int> GetEquippedIds()
     {
-        return OutFitSaveStore.LoadEquippedIds(); 
+        return OutFitSaveStore.LoadEquippedIds();
     }
 
     // 今着ている衣装のidを、保存ファイル(OutFitData.json)に書く
     public void SaveEquippedIds(IReadOnlyList<int> ids)
     {
-        Debug.Log($"SaveEquippedIds が呼ばれました: {ids.Count}件");
-
         var db = ItemDatabaseCSV.Instance;
 
         var data = OutFitSaveStore.Load();

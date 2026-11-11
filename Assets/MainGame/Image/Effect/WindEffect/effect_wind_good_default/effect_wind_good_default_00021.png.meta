@@ -1,0 +1,494 @@
+fileFormatVersion: 2
+guid: bb69085904f3454479be24502d87c7a0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1705480031831865327
+    second: effect_wind_good_default_00021_0
+  - first:
+      213: -446828086362466615
+    second: effect_wind_good_default_00021_1
+  - first:
+      213: -391470110654563040
+    second: effect_wind_good_default_00021_2
+  - first:
+      213: -5182396928938013512
+    second: effect_wind_good_default_00021_3
+  - first:
+      213: -4335896199880181692
+    second: effect_wind_good_default_00021_4
+  - first:
+      213: -4736758646415729286
+    second: effect_wind_good_default_00021_5
+  - first:
+      213: 3160276589119823544
+    second: effect_wind_good_default_00021_6
+  - first:
+      213: 7168664810336154745
+    second: effect_wind_good_default_00021_7
+  - first:
+      213: 7261375637961455950
+    second: effect_wind_good_default_00021_8
+  - first:
+      213: 7444918996404249133
+    second: effect_wind_good_default_00021_9
+  - first:
+      213: 4592107187678104662
+    second: effect_wind_good_default_00021_10
+  - first:
+      213: -5276204574140161936
+    second: effect_wind_good_default_00021_11
+  - first:
+      213: -6299717260446208499
+    second: effect_wind_good_default_00021_12
+  - first:
+      213: 106378589939168108
+    second: effect_wind_good_default_00021_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: effect_wind_good_default_00021_0
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 648
+        width: 77
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 118c32372fae458e0800000000000000
+      internalID: -1705480031831865327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_wind_good_default_00021_1
+      rect:
+        serializedVersion: 2
+        x: 1788
+        y: 730
+        width: 23
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c692bc093c8cc9f0800000000000000
+      internalID: -446828086362466615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_wind_good_default_00021_2
+      rect:
+        serializedVersion: 2
+        x: 1772
+        y: 684
+        width: 23
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02d704a2208319af0800000000000000
+      internalID: -391470110654563040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_wind_good_default_00021_3
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 604
+        width: 78
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bc039d537d6418b0800000000000000
+      internalID: -5182396928938013512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_wind_good_default_00021_4
+      rect:
+        serializedVersion: 2
+        x: 1470
+        y: 606
+        width: 315
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 448fc27f06dc3d3c0800000000000000
+      internalID: -4335896199880181692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_wind_good_default_00021_5
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 409
+        width: 166
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7d51a58b17a34eb0800000000000000
+      internalID: -4736758646415729286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_wind_good_default_00021_6
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 392
+        width: 162
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8be587e50de8bdb20800000000000000
+      internalID: 3160276589119823544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_wind_good_default_00021_7
+      rect:
+        serializedVersion: 2
+        x: 1423
+        y: 523
+        width: 299
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 974fdede9a63c7360800000000000000
+      internalID: 7168664810336154745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_wind_good_default_00021_8
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 352
+        width: 120
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e493e599ba695c460800000000000000
+      internalID: 7261375637961455950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_wind_good_default_00021_9
+      rect:
+        serializedVersion: 2
+        x: 1805
+        y: 411
+        width: 64
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d22ab32e16aa15760800000000000000
+      internalID: 7444918996404249133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_wind_good_default_00021_10
+      rect:
+        serializedVersion: 2
+        x: 1789
+        y: 365
+        width: 64
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65c421c38217abf30800000000000000
+      internalID: 4592107187678104662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_wind_good_default_00021_11
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 151
+        width: 122
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 070a514f4e727c6b0800000000000000
+      internalID: -5276204574140161936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_wind_good_default_00021_12
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 142
+        width: 94
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0ee4b96788e298a0800000000000000
+      internalID: -6299717260446208499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_wind_good_default_00021_13
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 95
+        width: 80
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c63f70193cee97100800000000000000
+      internalID: 106378589939168108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      effect_wind_good_default_00021_0: -1705480031831865327
+      effect_wind_good_default_00021_1: -446828086362466615
+      effect_wind_good_default_00021_10: 4592107187678104662
+      effect_wind_good_default_00021_11: -5276204574140161936
+      effect_wind_good_default_00021_12: -6299717260446208499
+      effect_wind_good_default_00021_13: 106378589939168108
+      effect_wind_good_default_00021_2: -391470110654563040
+      effect_wind_good_default_00021_3: -5182396928938013512
+      effect_wind_good_default_00021_4: -4335896199880181692
+      effect_wind_good_default_00021_5: -4736758646415729286
+      effect_wind_good_default_00021_6: 3160276589119823544
+      effect_wind_good_default_00021_7: 7168664810336154745
+      effect_wind_good_default_00021_8: 7261375637961455950
+      effect_wind_good_default_00021_9: 7444918996404249133
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

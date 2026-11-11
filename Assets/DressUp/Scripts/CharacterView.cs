@@ -1,5 +1,5 @@
 using UnityEngine;
-using UnityEngine.UI; 
+using UnityEngine.UI;
 
 //キャラクター表示
 public class CharacterView : MonoBehaviour
@@ -23,7 +23,7 @@ public class CharacterView : MonoBehaviour
 
     void Apply(Image img, ItemData item)
     {
-        // 何も着ていないカテゴリは非表示
+        // 何も着ていない枠は非表示
         if (item == null)
         {
             img.enabled = false;
@@ -33,22 +33,20 @@ public class CharacterView : MonoBehaviour
         // 衣装の画像をセット
         img.sprite = ItemSpriteLoader.LoadWear(item);
         img.enabled = img.sprite != null;
-
-       
     }
 
-    void ApplyLayer(Image layerImg,ItemData item)
+    void ApplyLayer(Image layerImg, ItemData item)
     {
         if (layerImg == null)
         {
-            return; 
+            return;
         }
 
         Sprite layerSprite = ItemSpriteLoader.LoadLayer(item);
 
         if (layerSprite == null)
         {
-            // 服を着ていないor2枚目が無い服は非表示
+            // 服を着ていない or 2枚目が無い服は非表示
             layerImg.enabled = false;
             return;
         }
@@ -60,7 +58,7 @@ public class CharacterView : MonoBehaviour
     }
 
     //衣装ごとの合わせ位置を反映する
-    void Place(Image img,ItemData item)
+    void Place(Image img, ItemData item)
     {
         var fit = ClothFitStore.Get(item.id);
         var rt = img.rectTransform;

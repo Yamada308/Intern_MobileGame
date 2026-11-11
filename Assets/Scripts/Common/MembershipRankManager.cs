@@ -7,7 +7,7 @@ public enum MembershipRankType
     NotRank,    // ランク無し
     BronzeRank,    // 低ランク
     SilverRank, // 普通ランク
-    GoldRank    // 高ランク
+    GoldRank,    // 高ランク
 }
 
 public class MembershipRankManager : MonoBehaviour

@@ -20,14 +20,18 @@ public enum SwipeDirection
 /// 良し悪しの判定は知らない(SwipeJudge の仕事)。
 /// </summary>
 [RequireComponent(typeof(CanvasGroup))]
-public class SwipeableRow : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDragHandler, ILayoutSelfController
+public class SwipeableRow : MonoBehaviour, IPointerDownHandler, IBeginDragHandler, IDragHandler, IEndDragHandler, ILayoutSelfController
 {
     [Header("つなぐもの(任意)")]
     [SerializeField] Graphic tintTarget;   // 色を変える対象(行の背景Image)
 
     [Header("判定")]
-    [SerializeField, Range(0.1f, 0.9f)] float threshold = 0.3f; // 行の幅の何割動かしたら確定か
+    [SerializeField, Range(0.05f, 0.9f)] float commitRatio = 0.15f;   // 行の幅の何割動かしたら確定か(小さいほど、軽いスワイプで確定する)
+    [SerializeField] bool commitWhileDragging = true;                 // ON: 指を離さなくても、動かした量に届いた瞬間に確定する(リズムゲーは、この瞬間が判定の時刻になる)
+    [SerializeField, Range(1f, 5f)] float horizontalBias = 2f;        // 横スワイプとみなしやすさ。2 = 横の動きが縦の半分以上あれば横(ナナメでも横スワイプになる)
     [SerializeField] float tiltDegrees = 6f;                    // 動かしたときの傾き(最大)
+    [SerializeField] bool judgeAtPress = true;                        // ON: タイミングの判定を、スワイプが確定した時刻ではなく、指が触れた時刻で見る(確定までの指の動きの分、遅れて判定されるのを防ぐ)
+    [SerializeField] float pressValidSeconds = 0.5f;                  // 触れてから、この秒数より長くかかったときは、触れた時刻は使わない(長く押してから動かした場合)
 
     [Header("色")]
     [SerializeField] Color leftTint = new Color(0.9f, 0.2f, 0.2f, 0.6f);   // 左(NG)
@@ -39,6 +43,28 @@ public class SwipeableRow : MonoBehaviour, IBeginDragHandler, IDragHandler, IEnd
 
     /// この行のコメントのタグ(Setup で入る)
     public string Tag { get; private set; }
+
+    /// ON: スワイプで飛んで消えたあとも、行の場所をあけたまま残す(下の行が詰まらない)。波の担当が、入れ替えのときにまとめて消す
+    public bool KeepSlot { get; set; }
+
+    /// 今、横にずらしている量(キャンバス単位)。スワイプ前の本来の位置は、今の位置からこの量を引いた場所
+    public float SlideOffset
+    {
+        get { return offset; }
+    }
+
+    /// タイミングの判定に使う、「今から何秒前の時刻で見るか」。指が触れた時刻で見る設定のとき、触れてから今までの秒数(使わないときは 0)
+    public double JudgeDelaySeconds
+    {
+        get
+        {
+            if (!judgeAtPress || !pressed) return 0.0;
+
+            double delay = Time.realtimeSinceStartupAsDouble - pressRealtime;
+            if (delay > pressValidSeconds) return 0.0;
+            return delay;
+        }
+    }
 
     /// スワイプが確定したときに呼ばれる
     public event Action<SwipeableRow, SwipeDirection> Swiped;
@@ -54,6 +80,8 @@ public class SwipeableRow : MonoBehaviour, IBeginDragHandler, IDragHandler, IEnd
     bool finished;       // 確定済み
     float offset;        // 横にずらしている量(キャンバス単位)
     float baseX;         // レイアウトが決めた本来のX位置
+    bool pressed;        // 指が触れたか
+    double pressRealtime;   // 指が触れた時刻
     Color originalTint;
     Coroutine co;
 
@@ -72,6 +100,12 @@ public class SwipeableRow : MonoBehaviour, IBeginDragHandler, IDragHandler, IEnd
         rightTint = right;
     }
 
+    /// これ以上スワイプできないようにする(ゲージが放置されて、灰色になったときなど)
+    public void Lock()
+    {
+        canSwipe = false;
+    }
+
     /// スワイプできる行にする。tag は判定に使う
     public void Setup(string tag)
     {
@@ -81,9 +115,17 @@ public class SwipeableRow : MonoBehaviour, IBeginDragHandler, IDragHandler, IEnd
 
     // ---------- ドラッグ ----------
 
+    public void OnPointerDown(PointerEventData e)
+    {
+        pressed = true;
+        pressRealtime = Time.realtimeSinceStartupAsDouble;
+    }
+
     public void OnBeginDrag(PointerEventData e)
     {
-        bool horizontal = Mathf.Abs(e.delta.x) > Mathf.Abs(e.delta.y);
+        // 最初の1コマだけでなく、押してからここまでの動きの合計で、横か縦かを決める
+        Vector2 moved = e.position - e.pressPosition;
+        bool horizontal = Mathf.Abs(moved.x) * horizontalBias >= Mathf.Abs(moved.y);
 
         // スワイプできない行・確定済み・縦方向のドラッグは、ScrollRect に任せる
         if (!canSwipe || finished || !horizontal)
@@ -118,6 +160,15 @@ public class SwipeableRow : MonoBehaviour, IBeginDragHandler, IDragHandler, IEnd
         // 画面ピクセル → キャンバス単位
         offset += e.delta.x / rootCanvas.scaleFactor;
         Apply();
+
+        // 指を離すのを待たずに、動かした量に届いたら確定する
+        if (commitWhileDragging && Mathf.Abs(offset) >= Width() * commitRatio)
+        {
+            dragging = false;
+            SwipeDirection dir = SwipeDirection.Left;
+            if (offset > 0f) dir = SwipeDirection.Right;
+            Finish(dir);
+        }
     }
 
     public void OnEndDrag(PointerEventData e)
@@ -131,7 +182,7 @@ public class SwipeableRow : MonoBehaviour, IBeginDragHandler, IDragHandler, IEnd
         if (!dragging) return;
         dragging = false;
 
-        float limit = Width() * threshold;
+        float limit = Width() * commitRatio;
         if (Mathf.Abs(offset) >= limit)
         {
             SwipeDirection dir = SwipeDirection.Left;
@@ -172,6 +223,13 @@ public class SwipeableRow : MonoBehaviour, IBeginDragHandler, IDragHandler, IEnd
             Apply();
             yield return null;
         }
+        if (KeepSlot)
+        {
+            // 見えなくするだけ。場所は残るので、他の行はその場から動かない
+            group.alpha = 0f;
+            group.blocksRaycasts = false;
+            yield break;
+        }
         Destroy(gameObject); // 消えると、下の行が自動で詰まる
     }
 
@@ -210,7 +268,7 @@ public class SwipeableRow : MonoBehaviour, IBeginDragHandler, IDragHandler, IEnd
 
         if (tintTarget && !finished)
         {
-            float progress = Mathf.Clamp01(Mathf.Abs(offset) / (Width() * threshold));
+            float progress = Mathf.Clamp01(Mathf.Abs(offset) / (Width() * commitRatio));
             Color target = rightTint;
             if (offset < 0f) target = leftTint;
             tintTarget.color = Color.Lerp(originalTint, target, progress);

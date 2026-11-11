@@ -3,7 +3,7 @@
 	<Containers>
 		<WorkUnit Name="SE_WorkUnit" ID="{55DC8E68-5C55-4D5E-8435-CB1A2A560F5C}" OwnerID="{BF1E9337-7A1A-4C7B-8658-E0941BF7D2AB}" PersistMode="Nested">
 			<ChildrenList>
-				<Sound Name="SE_Hingle_fade_Fail" ID="{6A266D33-952A-47FE-9D49-CDB02E208A70}" ShortID="453393814">
+				<Sound Name="SE_Shop_Tab" ID="{FFE72302-6D46-415F-9440-CDFC8B1E60DA}" ShortID="711668174">
 					<ReferenceList>
 						<Reference Name="Conversion">
 							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{921D0E90-002E-463C-9367-5E4AE7B95CF3}"/>
@@ -13,19 +13,19 @@
 						</Reference>
 					</ReferenceList>
 					<ChildrenList>
-						<AudioFileSource Name="SE_Hingle_fade_Fail" ID="{56EE59DD-DC96-4F37-8327-801D15F79539}">
+						<AudioFileSource Name="SE_Shop_Tab 2" ID="{E3B5D946-EB34-4EC0-8A0A-FDE96FAB0BDA}">
 							<Language>SFX</Language>
-							<AudioFile>SE_Hingle_fade_Fail.wav</AudioFile>
+							<AudioFile>SE_Shop_Tab 2.wav</AudioFile>
 							<MediaIDList>
-								<MediaID ID="257182196"/>
+								<MediaID ID="529260724"/>
 							</MediaIDList>
 						</AudioFileSource>
 					</ChildrenList>
 					<ActiveSourceList>
-						<ActiveSource Name="SE_Hingle_fade_Fail" ID="{56EE59DD-DC96-4F37-8327-801D15F79539}" Platform="Linked"/>
+						<ActiveSource Name="SE_Shop_Tab 2" ID="{E3B5D946-EB34-4EC0-8A0A-FDE96FAB0BDA}" Platform="Linked"/>
 					</ActiveSourceList>
 				</Sound>
-				<Sound Name="SE_InGame_SuperChat" ID="{140A00F4-8A30-4C57-AF6A-034FBA7F3FC3}" ShortID="152690">
+				<Sound Name="SE_UI_ BuyCancel" ID="{EB892BF7-48F3-4CC4-85BB-D11BFC8A3605}" ShortID="513476448">
 					<ReferenceList>
 						<Reference Name="Conversion">
 							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{921D0E90-002E-463C-9367-5E4AE7B95CF3}"/>
@@ -35,51 +35,7 @@
 						</Reference>
 					</ReferenceList>
 					<ChildrenList>
-						<AudioFileSource Name="SE_InGame_SuperChat" ID="{08119E3F-2977-491F-B39F-8EDADEF8CCFC}">
-							<Language>SFX</Language>
-							<AudioFile>SE_InGame_SuperChat.wav</AudioFile>
-							<MediaIDList>
-								<MediaID ID="968452513"/>
-							</MediaIDList>
-						</AudioFileSource>
-					</ChildrenList>
-					<ActiveSourceList>
-						<ActiveSource Name="SE_InGame_SuperChat" ID="{08119E3F-2977-491F-B39F-8EDADEF8CCFC}" Platform="Linked"/>
-					</ActiveSourceList>
-				</Sound>
-				<Sound Name="SE_Membership_Buy" ID="{05E62965-1B6D-4255-B9E1-1F7D186B1F62}" ShortID="847770192">
-					<ReferenceList>
-						<Reference Name="Conversion">
-							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{921D0E90-002E-463C-9367-5E4AE7B95CF3}"/>
-						</Reference>
-						<Reference Name="OutputBus">
-							<ObjectRef Name="SE_Bus" ID="{C11EF226-DE26-4645-839C-B6AAC7747A63}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
-						</Reference>
-					</ReferenceList>
-					<ChildrenList>
-						<AudioFileSource Name="SE_Membership_Buy" ID="{75A39781-42F0-48B8-B608-1132F9318EC0}">
-							<Language>SFX</Language>
-							<AudioFile>SE_Membership_Buy.wav</AudioFile>
-							<MediaIDList>
-								<MediaID ID="1032628934"/>
-							</MediaIDList>
-						</AudioFileSource>
-					</ChildrenList>
-					<ActiveSourceList>
-						<ActiveSource Name="SE_Membership_Buy" ID="{75A39781-42F0-48B8-B608-1132F9318EC0}" Platform="Linked"/>
-					</ActiveSourceList>
-				</Sound>
-				<Sound Name="SE_UI_ BuyCancel" ID="{D00EFF0E-B2F2-4621-80A7-E3A178439859}" ShortID="608201407">
-					<ReferenceList>
-						<Reference Name="Conversion">
-							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{921D0E90-002E-463C-9367-5E4AE7B95CF3}"/>
-						</Reference>
-						<Reference Name="OutputBus">
-							<ObjectRef Name="SE_Bus" ID="{C11EF226-DE26-4645-839C-B6AAC7747A63}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
-						</Reference>
-					</ReferenceList>
-					<ChildrenList>
-						<AudioFileSource Name="SE_UI_ BuyCancel" ID="{6C0947D9-91F2-48E5-B861-00963D87ACE1}">
+						<AudioFileSource Name="SE_UI_ BuyCancel" ID="{5CC92D81-9FD3-42E1-82A3-E582E5D71EA5}">
 							<Language>SFX</Language>
 							<AudioFile>SE_UI_ BuyCancel.wav</AudioFile>
 							<MediaIDList>
@@ -88,10 +44,10 @@
 						</AudioFileSource>
 					</ChildrenList>
 					<ActiveSourceList>
-						<ActiveSource Name="SE_UI_ BuyCancel" ID="{6C0947D9-91F2-48E5-B861-00963D87ACE1}" Platform="Linked"/>
+						<ActiveSource Name="SE_UI_ BuyCancel" ID="{5CC92D81-9FD3-42E1-82A3-E582E5D71EA5}" Platform="Linked"/>
 					</ActiveSourceList>
 				</Sound>
-				<Sound Name="SE_UI_App_Tap" ID="{1E57E18F-AE48-4866-A81D-3FCA0E1DFC0B}" ShortID="207483194">
+				<Sound Name="SE_UI_App_Tap" ID="{AB6A2241-E665-4669-BD4E-567114DDF734}" ShortID="641881486">
 					<ReferenceList>
 						<Reference Name="Conversion">
 							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{921D0E90-002E-463C-9367-5E4AE7B95CF3}"/>
@@ -101,7 +57,7 @@
 						</Reference>
 					</ReferenceList>
 					<ChildrenList>
-						<AudioFileSource Name="SE_UI_App_Tap" ID="{672D0B6C-96FD-4156-9EAE-1876E2BD3720}">
+						<AudioFileSource Name="SE_UI_App_Tap" ID="{5C902737-A4F2-4F30-BBC7-918E22DE67A9}">
 							<Language>SFX</Language>
 							<AudioFile>SE_UI_App_Tap.wav</AudioFile>
 							<MediaIDList>
@@ -110,10 +66,10 @@
 						</AudioFileSource>
 					</ChildrenList>
 					<ActiveSourceList>
-						<ActiveSource Name="SE_UI_App_Tap" ID="{672D0B6C-96FD-4156-9EAE-1876E2BD3720}" Platform="Linked"/>
+						<ActiveSource Name="SE_UI_App_Tap" ID="{5C902737-A4F2-4F30-BBC7-918E22DE67A9}" Platform="Linked"/>
 					</ActiveSourceList>
 				</Sound>
-				<Sound Name="SE_UI_Cancel" ID="{2C28CEDB-CED3-49A0-A06E-8352FA2DFB95}" ShortID="949186779">
+				<Sound Name="SE_UI_Cancel" ID="{B5378CAC-3B16-4C20-B6C3-83CF849ABA6B}" ShortID="937135805">
 					<ReferenceList>
 						<Reference Name="Conversion">
 							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{921D0E90-002E-463C-9367-5E4AE7B95CF3}"/>
@@ -123,7 +79,7 @@
 						</Reference>
 					</ReferenceList>
 					<ChildrenList>
-						<AudioFileSource Name="SE_UI_Cancel" ID="{8057384C-CBE4-4732-9488-214CF5818024}">
+						<AudioFileSource Name="SE_UI_Cancel" ID="{34D08CE1-3CE2-4B52-B3B5-8D77A41C9AC2}">
 							<Language>SFX</Language>
 							<AudioFile>SE_UI_Cancel.wav</AudioFile>
 							<MediaIDList>
@@ -132,10 +88,10 @@
 						</AudioFileSource>
 					</ChildrenList>
 					<ActiveSourceList>
-						<ActiveSource Name="SE_UI_Cancel" ID="{8057384C-CBE4-4732-9488-214CF5818024}" Platform="Linked"/>
+						<ActiveSource Name="SE_UI_Cancel" ID="{34D08CE1-3CE2-4B52-B3B5-8D77A41C9AC2}" Platform="Linked"/>
 					</ActiveSourceList>
 				</Sound>
-				<Sound Name="SE_UI_Comment_Sort_Fail" ID="{7575863E-82C3-49F6-81C2-2B7EFB69C262}" ShortID="796155311">
+				<Sound Name="SE_UI_Comment_Sort_Count1" ID="{B1F92F83-A951-40C6-AD9C-0EF9F2BD0F69}" ShortID="282396251">
 					<ReferenceList>
 						<Reference Name="Conversion">
 							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{921D0E90-002E-463C-9367-5E4AE7B95CF3}"/>
@@ -145,7 +101,73 @@
 						</Reference>
 					</ReferenceList>
 					<ChildrenList>
-						<AudioFileSource Name="SE_UI_Comment_Sort_Fail" ID="{E2992543-E555-4257-8C50-B536323A1524}">
+						<AudioFileSource Name="SE_UI_Comment_Sort_Count1" ID="{68B8E58E-0A06-4704-8B47-35BE6FEB22E3}">
+							<Language>SFX</Language>
+							<AudioFile>SE_UI_Comment_Sort_Count1.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="177201767"/>
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="SE_UI_Comment_Sort_Count1" ID="{68B8E58E-0A06-4704-8B47-35BE6FEB22E3}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="SE_UI_Comment_Sort_Count2" ID="{343ADEDF-2557-431F-8A6E-BDE8CE85C42E}" ShortID="716440275">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{921D0E90-002E-463C-9367-5E4AE7B95CF3}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="SE_Bus" ID="{C11EF226-DE26-4645-839C-B6AAC7747A63}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="SE_UI_Comment_Sort_Count2" ID="{40BDB054-A742-4635-BD32-B47FD165752F}">
+							<Language>SFX</Language>
+							<AudioFile>SE_UI_Comment_Sort_Count2.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="377386755"/>
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="SE_UI_Comment_Sort_Count2" ID="{40BDB054-A742-4635-BD32-B47FD165752F}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="SE_UI_Comment_Sort_Count3" ID="{972C6C09-4A42-432E-BD9B-70B09940BEE8}" ShortID="876322435">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{921D0E90-002E-463C-9367-5E4AE7B95CF3}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="SE_Bus" ID="{C11EF226-DE26-4645-839C-B6AAC7747A63}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="SE_UI_Comment_Sort_Count3" ID="{7CA408B5-A0E0-45D1-8A1E-ABF3F46CB021}">
+							<Language>SFX</Language>
+							<AudioFile>SE_UI_Comment_Sort_Count3.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="412744677"/>
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="SE_UI_Comment_Sort_Count3" ID="{7CA408B5-A0E0-45D1-8A1E-ABF3F46CB021}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="SE_UI_Comment_Sort_Fail" ID="{80242030-6D86-42FE-94A0-EB6313226F49}" ShortID="68226938">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{921D0E90-002E-463C-9367-5E4AE7B95CF3}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="SE_Bus" ID="{C11EF226-DE26-4645-839C-B6AAC7747A63}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="SE_UI_Comment_Sort_Fail" ID="{B89E530F-FA9C-4E97-9EC1-772C684E4C8C}">
 							<Language>SFX</Language>
 							<AudioFile>SE_UI_Comment_Sort_Fail.wav</AudioFile>
 							<MediaIDList>
@@ -154,10 +176,10 @@
 						</AudioFileSource>
 					</ChildrenList>
 					<ActiveSourceList>
-						<ActiveSource Name="SE_UI_Comment_Sort_Fail" ID="{E2992543-E555-4257-8C50-B536323A1524}" Platform="Linked"/>
+						<ActiveSource Name="SE_UI_Comment_Sort_Fail" ID="{B89E530F-FA9C-4E97-9EC1-772C684E4C8C}" Platform="Linked"/>
 					</ActiveSourceList>
 				</Sound>
-				<Sound Name="SE_UI_Comment_Sort_Success" ID="{7763D991-07CA-4391-B8C4-992C50C1DB79}" ShortID="113807442">
+				<Sound Name="SE_UI_Comment_Sort_Success" ID="{6ED43211-5227-4DA1-B401-F431AAE00F21}" ShortID="619056861">
 					<ReferenceList>
 						<Reference Name="Conversion">
 							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{921D0E90-002E-463C-9367-5E4AE7B95CF3}"/>
@@ -167,7 +189,7 @@
 						</Reference>
 					</ReferenceList>
 					<ChildrenList>
-						<AudioFileSource Name="SE_UI_Comment_Sort_Success" ID="{8EA5692F-15C6-40B7-9F22-6973E7D9173B}">
+						<AudioFileSource Name="SE_UI_Comment_Sort_Success" ID="{14517056-3A91-4E0C-893B-81A889A48469}">
 							<Language>SFX</Language>
 							<AudioFile>SE_UI_Comment_Sort_Success.wav</AudioFile>
 							<MediaIDList>
@@ -176,10 +198,10 @@
 						</AudioFileSource>
 					</ChildrenList>
 					<ActiveSourceList>
-						<ActiveSource Name="SE_UI_Comment_Sort_Success" ID="{8EA5692F-15C6-40B7-9F22-6973E7D9173B}" Platform="Linked"/>
+						<ActiveSource Name="SE_UI_Comment_Sort_Success" ID="{14517056-3A91-4E0C-893B-81A889A48469}" Platform="Linked"/>
 					</ActiveSourceList>
 				</Sound>
-				<Sound Name="SE_UI_Game_Start" ID="{3A34EADE-4E5E-445A-9849-85292A54F0E3}" ShortID="768216855">
+				<Sound Name="SE_UI_Screen_Tap" ID="{BF1B99FF-E444-4F5B-B7AA-907BAD22314A}" ShortID="616490576">
 					<ReferenceList>
 						<Reference Name="Conversion">
 							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{921D0E90-002E-463C-9367-5E4AE7B95CF3}"/>
@@ -189,19 +211,19 @@
 						</Reference>
 					</ReferenceList>
 					<ChildrenList>
-						<AudioFileSource Name="SE_UI_Game_Start" ID="{782BC8DB-51CF-4AC4-93A0-714F95A78EC3}">
+						<AudioFileSource Name="SE_UI_Screen_Tap" ID="{D7579489-8ECC-435F-A825-284CDA8F37D7}">
 							<Language>SFX</Language>
-							<AudioFile>SE_UI_Game_Start.wav</AudioFile>
+							<AudioFile>SE_UI_Screen_Tap.wav</AudioFile>
 							<MediaIDList>
-								<MediaID ID="1063780524"/>
+								<MediaID ID="946334255"/>
 							</MediaIDList>
 						</AudioFileSource>
 					</ChildrenList>
 					<ActiveSourceList>
-						<ActiveSource Name="SE_UI_Game_Start" ID="{782BC8DB-51CF-4AC4-93A0-714F95A78EC3}" Platform="Linked"/>
+						<ActiveSource Name="SE_UI_Screen_Tap" ID="{D7579489-8ECC-435F-A825-284CDA8F37D7}" Platform="Linked"/>
 					</ActiveSourceList>
 				</Sound>
-				<Sound Name="SE_UI_heavy_OK" ID="{58242CCE-B6E6-4F3D-B562-357E74093DD9}" ShortID="749915390">
+				<Sound Name="SE_UI_Shop_Buy" ID="{7898E50B-71E0-4436-992D-4F881371A970}" ShortID="578482124">
 					<ReferenceList>
 						<Reference Name="Conversion">
 							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{921D0E90-002E-463C-9367-5E4AE7B95CF3}"/>
@@ -211,51 +233,7 @@
 						</Reference>
 					</ReferenceList>
 					<ChildrenList>
-						<AudioFileSource Name="SE_UI_heavy_OK" ID="{B1B22083-6054-47DC-A6DC-68D1292EE744}">
-							<Language>SFX</Language>
-							<AudioFile>SE_UI_heavy_OK.wav</AudioFile>
-							<MediaIDList>
-								<MediaID ID="95939637"/>
-							</MediaIDList>
-						</AudioFileSource>
-					</ChildrenList>
-					<ActiveSourceList>
-						<ActiveSource Name="SE_UI_heavy_OK" ID="{B1B22083-6054-47DC-A6DC-68D1292EE744}" Platform="Linked"/>
-					</ActiveSourceList>
-				</Sound>
-				<Sound Name="SE_UI_light_OK" ID="{7AB9CF2F-D456-4374-BEC3-F6DF65AA8773}" ShortID="15946738">
-					<ReferenceList>
-						<Reference Name="Conversion">
-							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{921D0E90-002E-463C-9367-5E4AE7B95CF3}"/>
-						</Reference>
-						<Reference Name="OutputBus">
-							<ObjectRef Name="SE_Bus" ID="{C11EF226-DE26-4645-839C-B6AAC7747A63}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
-						</Reference>
-					</ReferenceList>
-					<ChildrenList>
-						<AudioFileSource Name="SE_UI_light_OK" ID="{247F3DDD-D5DA-4A46-99E4-DC12951981F9}">
-							<Language>SFX</Language>
-							<AudioFile>SE_UI_light_OK.wav</AudioFile>
-							<MediaIDList>
-								<MediaID ID="343977037"/>
-							</MediaIDList>
-						</AudioFileSource>
-					</ChildrenList>
-					<ActiveSourceList>
-						<ActiveSource Name="SE_UI_light_OK" ID="{247F3DDD-D5DA-4A46-99E4-DC12951981F9}" Platform="Linked"/>
-					</ActiveSourceList>
-				</Sound>
-				<Sound Name="SE_UI_Shop_Buy" ID="{5BF06FD7-577D-40C2-A968-1CB3684B849F}" ShortID="742572168">
-					<ReferenceList>
-						<Reference Name="Conversion">
-							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{921D0E90-002E-463C-9367-5E4AE7B95CF3}"/>
-						</Reference>
-						<Reference Name="OutputBus">
-							<ObjectRef Name="SE_Bus" ID="{C11EF226-DE26-4645-839C-B6AAC7747A63}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
-						</Reference>
-					</ReferenceList>
-					<ChildrenList>
-						<AudioFileSource Name="SE_UI_Shop_Buy" ID="{CD50D16E-8D5F-4B30-A961-D25F6EFFEE45}">
+						<AudioFileSource Name="SE_UI_Shop_Buy" ID="{2AA80B7E-DB0C-46DA-8044-9DEAF2F4CABD}">
 							<Language>SFX</Language>
 							<AudioFile>SE_UI_Shop_Buy.wav</AudioFile>
 							<MediaIDList>
@@ -264,9 +242,1089 @@
 						</AudioFileSource>
 					</ChildrenList>
 					<ActiveSourceList>
-						<ActiveSource Name="SE_UI_Shop_Buy" ID="{CD50D16E-8D5F-4B30-A961-D25F6EFFEE45}" Platform="Linked"/>
+						<ActiveSource Name="SE_UI_Shop_Buy" ID="{2AA80B7E-DB0C-46DA-8044-9DEAF2F4CABD}" Platform="Linked"/>
 					</ActiveSourceList>
 				</Sound>
+				<Sound Name="SE_UI_StageStart" ID="{E638C83C-FFFA-4B40-B708-E906A769CA6C}" ShortID="29772081">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{921D0E90-002E-463C-9367-5E4AE7B95CF3}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="SE_Bus" ID="{C11EF226-DE26-4645-839C-B6AAC7747A63}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="SE_UI_StageStart" ID="{7A94F8AE-1A9E-4E63-8F22-D4E420AA3778}">
+							<Language>SFX</Language>
+							<AudioFile>SE_UI_StageStart.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="98964831"/>
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="SE_UI_StageStart" ID="{7A94F8AE-1A9E-4E63-8F22-D4E420AA3778}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="SE_UI_Tap" ID="{75250EA2-AF14-4093-8243-5670F5F95374}" ShortID="1052787555">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{921D0E90-002E-463C-9367-5E4AE7B95CF3}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="SE_Bus" ID="{C11EF226-DE26-4645-839C-B6AAC7747A63}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="SE_UI_Tap" ID="{F0D1A780-E5F0-406E-B8B4-CFBB51764C94}">
+							<Language>SFX</Language>
+							<AudioFile>SE_UI_Tap.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="203458899"/>
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="SE_UI_Tap" ID="{F0D1A780-E5F0-406E-B8B4-CFBB51764C94}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<SwitchContainer Name="SE_Hingle_fade_Fail" ID="{EA247A71-55BC-43EB-9FEC-16C4BD4F8D91}" ShortID="470007336">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{921D0E90-002E-463C-9367-5E4AE7B95CF3}"/>
+						</Reference>
+						<Reference Name="DefaultSwitchOrState">
+							<ObjectRef Name="Normal" ID="{907EE287-D2DF-47E3-9A3A-D9E6FCB7900C}" WorkUnitID="{CD972516-E528-45E3-924C-1A92AED52792}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="SE_Bus" ID="{C11EF226-DE26-4645-839C-B6AAC7747A63}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
+						</Reference>
+						<Reference Name="SwitchGroupOrStateGroup">
+							<ObjectRef Name="UI_Style" ID="{27B514A4-9B88-4924-9F04-3152157FF125}" WorkUnitID="{CD972516-E528-45E3-924C-1A92AED52792}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Sound Name="SE_Hingle_fade_Fail" ID="{75CFCF69-761C-4242-9583-30178EB6B004}" ShortID="251327918">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{921D0E90-002E-463C-9367-5E4AE7B95CF3}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="SE_Hingle_fade_Fail" ID="{667CBE95-6CD5-4382-8FC2-4C328CC19D31}">
+									<Language>SFX</Language>
+									<AudioFile>SE_Hingle_fade_Fail.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="257182196"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="SE_Hingle_fade_Fail" ID="{667CBE95-6CD5-4382-8FC2-4C328CC19D31}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="SE_ASMR_Hingle_fade_Fail" ID="{928695C7-3269-4DE6-9BF2-0E08BC3A47C6}" ShortID="742884528">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{921D0E90-002E-463C-9367-5E4AE7B95CF3}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="SE_ASMR_Hingle_fade_Fail" ID="{E081FAC1-B054-49FC-88BE-AE1672140EBB}">
+									<Language>SFX</Language>
+									<AudioFile>SE_ASMR_Hingle_fade_Fail.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="455879938"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="SE_ASMR_Hingle_fade_Fail" ID="{E081FAC1-B054-49FC-88BE-AE1672140EBB}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="SE_Game_Hingle_fade_Fail" ID="{1059166F-F08A-47F9-922A-8C27ADCCE882}" ShortID="426459572">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{921D0E90-002E-463C-9367-5E4AE7B95CF3}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="SE_Game_Hingle_fade_Fail" ID="{607602AB-3D73-4050-8E3F-275F27BA4C6E}">
+									<Language>SFX</Language>
+									<AudioFile>SE_Game_Hingle_fade_Fail.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="1002405861"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="SE_Game_Hingle_fade_Fail" ID="{607602AB-3D73-4050-8E3F-275F27BA4C6E}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="SE_Song_Hingle_fade_Fail" ID="{C69464E4-7D2C-4EDE-8B8E-98678242A051}" ShortID="482633697">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{921D0E90-002E-463C-9367-5E4AE7B95CF3}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="SE_Song_Hingle_fade_Fail" ID="{E504F19A-0E5E-43C0-8352-B85CD0BAF691}">
+									<Language>SFX</Language>
+									<AudioFile>SE_Song_Hingle_fade_Fail.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="294983444"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="SE_Song_Hingle_fade_Fail" ID="{E504F19A-0E5E-43C0-8352-B85CD0BAF691}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+					<GroupingInfo>
+						<GroupingBehaviorList>
+							<GroupingBehavior>
+								<ItemRef Name="SE_Hingle_fade_Fail" ID="{75CFCF69-761C-4242-9583-30178EB6B004}"/>
+							</GroupingBehavior>
+							<GroupingBehavior>
+								<ItemRef Name="SE_Game_Hingle_fade_Fail" ID="{1059166F-F08A-47F9-922A-8C27ADCCE882}"/>
+							</GroupingBehavior>
+							<GroupingBehavior>
+								<ItemRef Name="SE_ASMR_Hingle_fade_Fail" ID="{928695C7-3269-4DE6-9BF2-0E08BC3A47C6}"/>
+							</GroupingBehavior>
+							<GroupingBehavior>
+								<ItemRef Name="SE_Song_Hingle_fade_Fail" ID="{C69464E4-7D2C-4EDE-8B8E-98678242A051}"/>
+							</GroupingBehavior>
+						</GroupingBehaviorList>
+						<GroupingList>
+							<Grouping>
+								<SwitchRef Name="Normal" ID="{907EE287-D2DF-47E3-9A3A-D9E6FCB7900C}"/>
+								<ItemList>
+									<ItemRef Name="SE_Hingle_fade_Fail" ID="{75CFCF69-761C-4242-9583-30178EB6B004}"/>
+								</ItemList>
+							</Grouping>
+							<Grouping>
+								<SwitchRef Name="ASMR" ID="{BAD5039C-F02E-45AF-80FC-A7D7DEC40343}"/>
+								<ItemList>
+									<ItemRef Name="SE_ASMR_Hingle_fade_Fail" ID="{928695C7-3269-4DE6-9BF2-0E08BC3A47C6}"/>
+								</ItemList>
+							</Grouping>
+							<Grouping>
+								<SwitchRef Name="Game" ID="{E9CC7AC1-F352-48D0-9323-8915B825D195}"/>
+								<ItemList>
+									<ItemRef Name="SE_Game_Hingle_fade_Fail" ID="{1059166F-F08A-47F9-922A-8C27ADCCE882}"/>
+								</ItemList>
+							</Grouping>
+							<Grouping>
+								<SwitchRef Name="Song" ID="{B1EAC8D4-D989-4809-9516-86D6EC6A4250}"/>
+								<ItemList>
+									<ItemRef Name="SE_Song_Hingle_fade_Fail" ID="{C69464E4-7D2C-4EDE-8B8E-98678242A051}"/>
+								</ItemList>
+							</Grouping>
+						</GroupingList>
+					</GroupingInfo>
+				</SwitchContainer>
+				<SwitchContainer Name="SE_Membership_Buy" ID="{31D30F33-939F-441C-B882-5AEF0EC68AFE}" ShortID="223783581">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{921D0E90-002E-463C-9367-5E4AE7B95CF3}"/>
+						</Reference>
+						<Reference Name="DefaultSwitchOrState">
+							<ObjectRef Name="Normal" ID="{907EE287-D2DF-47E3-9A3A-D9E6FCB7900C}" WorkUnitID="{CD972516-E528-45E3-924C-1A92AED52792}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="SE_Bus" ID="{C11EF226-DE26-4645-839C-B6AAC7747A63}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
+						</Reference>
+						<Reference Name="SwitchGroupOrStateGroup">
+							<ObjectRef Name="UI_Style" ID="{27B514A4-9B88-4924-9F04-3152157FF125}" WorkUnitID="{CD972516-E528-45E3-924C-1A92AED52792}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Sound Name="SE_Membership_Buy" ID="{5DDFD2B3-59B8-4ECA-84D2-AD66D8814C61}" ShortID="406983187">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{921D0E90-002E-463C-9367-5E4AE7B95CF3}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="SE_Membership_Buy" ID="{6D72DF94-DD83-42EC-BF68-C185D9A26FBE}">
+									<Language>SFX</Language>
+									<AudioFile>SE_Membership_Buy.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="1032628934"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="SE_Membership_Buy" ID="{6D72DF94-DD83-42EC-BF68-C185D9A26FBE}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="SE_ASMR_Membership_Buy" ID="{0E5EA364-525D-44B3-9F3A-92339C709121}" ShortID="568534675">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{921D0E90-002E-463C-9367-5E4AE7B95CF3}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="SE_ASMR_Membership_Buy" ID="{72A87088-269C-4B18-9943-10B8D5ABF304}">
+									<Language>SFX</Language>
+									<AudioFile>SE_ASMR_Membership_Buy.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="642758114"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="SE_ASMR_Membership_Buy" ID="{72A87088-269C-4B18-9943-10B8D5ABF304}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="SE_Game_Membership_Buy" ID="{957A6CA0-7429-4E55-A32F-73B461E8F7D1}" ShortID="101599611">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{921D0E90-002E-463C-9367-5E4AE7B95CF3}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="SE_Game_Membership_Buy" ID="{E8BFB88D-0515-4B12-AC32-23F708376B58}">
+									<Language>SFX</Language>
+									<AudioFile>SE_Game_Membership_Buy.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="556349321"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="SE_Game_Membership_Buy" ID="{E8BFB88D-0515-4B12-AC32-23F708376B58}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="SE_Song_Membership_Buy" ID="{D1F53E49-564A-432E-901C-FA6D0E352F19}" ShortID="719274420">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{921D0E90-002E-463C-9367-5E4AE7B95CF3}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="SE_Song_Membership_Buy" ID="{33FBDF5D-0CB7-4FF0-9C12-0533E1DE807A}">
+									<Language>SFX</Language>
+									<AudioFile>SE_Song_Membership_Buy.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="147601118"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="SE_Song_Membership_Buy" ID="{33FBDF5D-0CB7-4FF0-9C12-0533E1DE807A}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+					<GroupingInfo>
+						<GroupingBehaviorList>
+							<GroupingBehavior>
+								<ItemRef Name="SE_Song_Membership_Buy" ID="{D1F53E49-564A-432E-901C-FA6D0E352F19}"/>
+							</GroupingBehavior>
+							<GroupingBehavior>
+								<ItemRef Name="SE_ASMR_Membership_Buy" ID="{0E5EA364-525D-44B3-9F3A-92339C709121}"/>
+							</GroupingBehavior>
+							<GroupingBehavior>
+								<ItemRef Name="SE_Game_Membership_Buy" ID="{957A6CA0-7429-4E55-A32F-73B461E8F7D1}"/>
+							</GroupingBehavior>
+							<GroupingBehavior>
+								<ItemRef Name="SE_Membership_Buy" ID="{5DDFD2B3-59B8-4ECA-84D2-AD66D8814C61}"/>
+							</GroupingBehavior>
+						</GroupingBehaviorList>
+						<GroupingList>
+							<Grouping>
+								<SwitchRef Name="Normal" ID="{907EE287-D2DF-47E3-9A3A-D9E6FCB7900C}"/>
+								<ItemList>
+									<ItemRef Name="SE_Membership_Buy" ID="{5DDFD2B3-59B8-4ECA-84D2-AD66D8814C61}"/>
+								</ItemList>
+							</Grouping>
+							<Grouping>
+								<SwitchRef Name="ASMR" ID="{BAD5039C-F02E-45AF-80FC-A7D7DEC40343}"/>
+								<ItemList>
+									<ItemRef Name="SE_ASMR_Membership_Buy" ID="{0E5EA364-525D-44B3-9F3A-92339C709121}"/>
+								</ItemList>
+							</Grouping>
+							<Grouping>
+								<SwitchRef Name="Game" ID="{E9CC7AC1-F352-48D0-9323-8915B825D195}"/>
+								<ItemList>
+									<ItemRef Name="SE_Game_Membership_Buy" ID="{957A6CA0-7429-4E55-A32F-73B461E8F7D1}"/>
+								</ItemList>
+							</Grouping>
+							<Grouping>
+								<SwitchRef Name="Song" ID="{B1EAC8D4-D989-4809-9516-86D6EC6A4250}"/>
+								<ItemList>
+									<ItemRef Name="SE_Song_Membership_Buy" ID="{D1F53E49-564A-432E-901C-FA6D0E352F19}"/>
+								</ItemList>
+							</Grouping>
+						</GroupingList>
+					</GroupingInfo>
+				</SwitchContainer>
+				<SwitchContainer Name="SE_InGame_SuperChat" ID="{03C704FF-73A3-4024-AF11-AE93F48763B1}" ShortID="861238138">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{921D0E90-002E-463C-9367-5E4AE7B95CF3}"/>
+						</Reference>
+						<Reference Name="DefaultSwitchOrState">
+							<ObjectRef Name="Normal" ID="{907EE287-D2DF-47E3-9A3A-D9E6FCB7900C}" WorkUnitID="{CD972516-E528-45E3-924C-1A92AED52792}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="SE_Bus" ID="{C11EF226-DE26-4645-839C-B6AAC7747A63}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
+						</Reference>
+						<Reference Name="SwitchGroupOrStateGroup">
+							<ObjectRef Name="UI_Style" ID="{27B514A4-9B88-4924-9F04-3152157FF125}" WorkUnitID="{CD972516-E528-45E3-924C-1A92AED52792}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Sound Name="SE_InGame_SuperChat" ID="{F71E1530-7F24-4054-B786-7D1AB43A65C3}" ShortID="694874633">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{921D0E90-002E-463C-9367-5E4AE7B95CF3}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="SE_InGame_SuperChat" ID="{408C9EFC-0867-4905-B214-67ECBD604287}">
+									<Language>SFX</Language>
+									<AudioFile>SE_InGame_SuperChat.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="968452513"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="SE_InGame_SuperChat" ID="{408C9EFC-0867-4905-B214-67ECBD604287}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="SE_ASMR_InGame_SuperChat" ID="{DAE7A202-E272-4989-AB7A-E68F182BB4AD}" ShortID="988547249">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{921D0E90-002E-463C-9367-5E4AE7B95CF3}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="SE_ASMR_InGame_SuperChat" ID="{356064ED-B91C-4FC0-8DF4-B6263E8E905C}">
+									<Language>SFX</Language>
+									<AudioFile>SE_ASMR_InGame_SuperChat.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="943645452"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="SE_ASMR_InGame_SuperChat" ID="{356064ED-B91C-4FC0-8DF4-B6263E8E905C}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="SE_Game_InGame_SuperChat" ID="{3C61F5D0-9D9E-4E68-8A92-4FC99EFDCFF6}" ShortID="547231466">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{921D0E90-002E-463C-9367-5E4AE7B95CF3}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="SE_Game_InGame_SuperChat" ID="{429D632F-D4C8-4274-8149-71F65DC0AE9A}">
+									<Language>SFX</Language>
+									<AudioFile>SE_Game_InGame_SuperChat.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="916631786"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="SE_Game_InGame_SuperChat" ID="{429D632F-D4C8-4274-8149-71F65DC0AE9A}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="SE_Song_InGame_SuperChat" ID="{0BD7201D-3822-4D5A-B0D2-CD1A4FA72383}" ShortID="441333338">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{921D0E90-002E-463C-9367-5E4AE7B95CF3}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="SE_Song_InGame_SuperChat" ID="{226B37F3-AA6D-4669-91F3-C34C2F126120}">
+									<Language>SFX</Language>
+									<AudioFile>SE_Song_InGame_SuperChat.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="256969972"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="SE_Song_InGame_SuperChat" ID="{226B37F3-AA6D-4669-91F3-C34C2F126120}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+					<GroupingInfo>
+						<GroupingBehaviorList>
+							<GroupingBehavior>
+								<ItemRef Name="SE_ASMR_InGame_SuperChat" ID="{DAE7A202-E272-4989-AB7A-E68F182BB4AD}"/>
+							</GroupingBehavior>
+							<GroupingBehavior>
+								<ItemRef Name="SE_Song_InGame_SuperChat" ID="{0BD7201D-3822-4D5A-B0D2-CD1A4FA72383}"/>
+							</GroupingBehavior>
+							<GroupingBehavior>
+								<ItemRef Name="SE_InGame_SuperChat" ID="{F71E1530-7F24-4054-B786-7D1AB43A65C3}"/>
+							</GroupingBehavior>
+							<GroupingBehavior>
+								<ItemRef Name="SE_Game_InGame_SuperChat" ID="{3C61F5D0-9D9E-4E68-8A92-4FC99EFDCFF6}"/>
+							</GroupingBehavior>
+						</GroupingBehaviorList>
+						<GroupingList>
+							<Grouping>
+								<SwitchRef Name="Normal" ID="{907EE287-D2DF-47E3-9A3A-D9E6FCB7900C}"/>
+								<ItemList>
+									<ItemRef Name="SE_InGame_SuperChat" ID="{F71E1530-7F24-4054-B786-7D1AB43A65C3}"/>
+								</ItemList>
+							</Grouping>
+							<Grouping>
+								<SwitchRef Name="ASMR" ID="{BAD5039C-F02E-45AF-80FC-A7D7DEC40343}"/>
+								<ItemList>
+									<ItemRef Name="SE_ASMR_InGame_SuperChat" ID="{DAE7A202-E272-4989-AB7A-E68F182BB4AD}"/>
+								</ItemList>
+							</Grouping>
+							<Grouping>
+								<SwitchRef Name="Game" ID="{E9CC7AC1-F352-48D0-9323-8915B825D195}"/>
+								<ItemList>
+									<ItemRef Name="SE_Game_InGame_SuperChat" ID="{3C61F5D0-9D9E-4E68-8A92-4FC99EFDCFF6}"/>
+								</ItemList>
+							</Grouping>
+							<Grouping>
+								<SwitchRef Name="Song" ID="{B1EAC8D4-D989-4809-9516-86D6EC6A4250}"/>
+								<ItemList>
+									<ItemRef Name="SE_Song_InGame_SuperChat" ID="{0BD7201D-3822-4D5A-B0D2-CD1A4FA72383}"/>
+								</ItemList>
+							</Grouping>
+						</GroupingList>
+					</GroupingInfo>
+				</SwitchContainer>
+				<SwitchContainer Name="SE_InGame_Chat" ID="{49B4299F-F162-4E4A-85B0-047CC4D0838D}" ShortID="234853488">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{921D0E90-002E-463C-9367-5E4AE7B95CF3}"/>
+						</Reference>
+						<Reference Name="DefaultSwitchOrState">
+							<ObjectRef Name="Normal" ID="{907EE287-D2DF-47E3-9A3A-D9E6FCB7900C}" WorkUnitID="{CD972516-E528-45E3-924C-1A92AED52792}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="SE_Bus" ID="{C11EF226-DE26-4645-839C-B6AAC7747A63}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
+						</Reference>
+						<Reference Name="SwitchGroupOrStateGroup">
+							<ObjectRef Name="UI_Style" ID="{27B514A4-9B88-4924-9F04-3152157FF125}" WorkUnitID="{CD972516-E528-45E3-924C-1A92AED52792}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Sound Name="SE_InGame_Chat" ID="{9F3045AF-347F-496C-AA9F-B5B12E67EC81}" ShortID="313147680">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{921D0E90-002E-463C-9367-5E4AE7B95CF3}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="SE_InGame_Chat" ID="{10A887D8-C454-4D07-9378-DFE4EE9D5748}">
+									<Language>SFX</Language>
+									<AudioFile>SE_InGame_Chat.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="361493124"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="SE_InGame_Chat" ID="{10A887D8-C454-4D07-9378-DFE4EE9D5748}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="SE_ASMR_InGame_Chat" ID="{96FD160F-A09B-45E7-B1CD-FA590FEA69E1}" ShortID="979706501">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{921D0E90-002E-463C-9367-5E4AE7B95CF3}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="SE_ASMR_InGame_Chat" ID="{AEBCE20F-8740-477A-83FE-9AD1B5939568}">
+									<Language>SFX</Language>
+									<AudioFile>SE_ASMR_InGame_Chat.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="236706361"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="SE_ASMR_InGame_Chat" ID="{AEBCE20F-8740-477A-83FE-9AD1B5939568}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="SE_Game_InGame_Chat" ID="{BB4B19B2-0C46-4B61-BF3B-D5F2183F7167}" ShortID="364001681">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{921D0E90-002E-463C-9367-5E4AE7B95CF3}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="SE_Game_InGame_Chat" ID="{F1F0CF9B-0A87-49CF-9C59-EB8EA4F0BDC8}">
+									<Language>SFX</Language>
+									<AudioFile>SE_Game_InGame_Chat.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="417066422"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="SE_Game_InGame_Chat" ID="{F1F0CF9B-0A87-49CF-9C59-EB8EA4F0BDC8}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="SE_Song_InGame_Chat" ID="{4936CEE3-F0FD-4A11-A614-1119C747A3E9}" ShortID="1004570751">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{921D0E90-002E-463C-9367-5E4AE7B95CF3}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="SE_Song_InGame_Chat" ID="{07B1EBA7-2824-484D-9CC9-138F7D1DD22B}">
+									<Language>SFX</Language>
+									<AudioFile>SE_Song_InGame_Chat.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="210778062"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="SE_Song_InGame_Chat" ID="{07B1EBA7-2824-484D-9CC9-138F7D1DD22B}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+					<GroupingInfo>
+						<GroupingBehaviorList>
+							<GroupingBehavior>
+								<ItemRef Name="SE_ASMR_InGame_Chat" ID="{96FD160F-A09B-45E7-B1CD-FA590FEA69E1}"/>
+							</GroupingBehavior>
+							<GroupingBehavior>
+								<ItemRef Name="SE_InGame_Chat" ID="{9F3045AF-347F-496C-AA9F-B5B12E67EC81}"/>
+							</GroupingBehavior>
+							<GroupingBehavior>
+								<ItemRef Name="SE_Game_InGame_Chat" ID="{BB4B19B2-0C46-4B61-BF3B-D5F2183F7167}"/>
+							</GroupingBehavior>
+							<GroupingBehavior>
+								<ItemRef Name="SE_Song_InGame_Chat" ID="{4936CEE3-F0FD-4A11-A614-1119C747A3E9}"/>
+							</GroupingBehavior>
+						</GroupingBehaviorList>
+						<GroupingList>
+							<Grouping>
+								<SwitchRef Name="Normal" ID="{907EE287-D2DF-47E3-9A3A-D9E6FCB7900C}"/>
+								<ItemList>
+									<ItemRef Name="SE_InGame_Chat" ID="{9F3045AF-347F-496C-AA9F-B5B12E67EC81}"/>
+								</ItemList>
+							</Grouping>
+							<Grouping>
+								<SwitchRef Name="ASMR" ID="{BAD5039C-F02E-45AF-80FC-A7D7DEC40343}"/>
+								<ItemList>
+									<ItemRef Name="SE_ASMR_InGame_Chat" ID="{96FD160F-A09B-45E7-B1CD-FA590FEA69E1}"/>
+								</ItemList>
+							</Grouping>
+							<Grouping>
+								<SwitchRef Name="Game" ID="{E9CC7AC1-F352-48D0-9323-8915B825D195}"/>
+								<ItemList>
+									<ItemRef Name="SE_Game_InGame_Chat" ID="{BB4B19B2-0C46-4B61-BF3B-D5F2183F7167}"/>
+								</ItemList>
+							</Grouping>
+							<Grouping>
+								<SwitchRef Name="Song" ID="{B1EAC8D4-D989-4809-9516-86D6EC6A4250}"/>
+								<ItemList>
+									<ItemRef Name="SE_Song_InGame_Chat" ID="{4936CEE3-F0FD-4A11-A614-1119C747A3E9}"/>
+								</ItemList>
+							</Grouping>
+						</GroupingList>
+					</GroupingInfo>
+				</SwitchContainer>
+				<SwitchContainer Name="SE_UI_Game_Start" ID="{C41A9BC2-9AA4-4729-9FCC-C2D717FF5CDE}" ShortID="535808851">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{921D0E90-002E-463C-9367-5E4AE7B95CF3}"/>
+						</Reference>
+						<Reference Name="DefaultSwitchOrState">
+							<ObjectRef Name="Normal" ID="{907EE287-D2DF-47E3-9A3A-D9E6FCB7900C}" WorkUnitID="{CD972516-E528-45E3-924C-1A92AED52792}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="SE_Bus" ID="{C11EF226-DE26-4645-839C-B6AAC7747A63}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
+						</Reference>
+						<Reference Name="SwitchGroupOrStateGroup">
+							<ObjectRef Name="UI_Style" ID="{27B514A4-9B88-4924-9F04-3152157FF125}" WorkUnitID="{CD972516-E528-45E3-924C-1A92AED52792}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Sound Name="SE_UI_Game_Start" ID="{8C22C035-7788-4428-8C4E-94364A038D16}" ShortID="232549579">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{921D0E90-002E-463C-9367-5E4AE7B95CF3}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="SE_UI_Game_Start" ID="{E2CA681B-C1CC-4B89-8B5A-864B6C468D8A}">
+									<Language>SFX</Language>
+									<AudioFile>SE_UI_Game_Start.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="1063780524"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="SE_UI_Game_Start" ID="{E2CA681B-C1CC-4B89-8B5A-864B6C468D8A}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="SE_ASMR_UI_Game_Start" ID="{7DE2FAEB-2D1F-480F-B46D-31777BDCC420}" ShortID="747162864">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{921D0E90-002E-463C-9367-5E4AE7B95CF3}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="SE_ASMR_UI_Game_Start" ID="{20DDA72E-42EF-4EBA-894B-E2229F7ABCC4}">
+									<Language>SFX</Language>
+									<AudioFile>SE_ASMR_UI_Game_Start.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="585650251"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="SE_ASMR_UI_Game_Start" ID="{20DDA72E-42EF-4EBA-894B-E2229F7ABCC4}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="SE_Game_UI_Game_Start" ID="{888E54E8-AAD7-4F5B-9F7C-12D10E2D22BF}" ShortID="943388943">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{921D0E90-002E-463C-9367-5E4AE7B95CF3}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="SE_Game_UI_Game_Start" ID="{DCF1CF2B-8D76-404A-A98B-03D45C5C7D3D}">
+									<Language>SFX</Language>
+									<AudioFile>SE_Game_UI_Game_Start.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="39899899"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="SE_Game_UI_Game_Start" ID="{DCF1CF2B-8D76-404A-A98B-03D45C5C7D3D}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="SE_Song_UI_Game_Start" ID="{9611F969-F35A-4037-A0D9-E06FD55C3618}" ShortID="165165675">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{921D0E90-002E-463C-9367-5E4AE7B95CF3}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="SE_Song_UI_Game_Start" ID="{384D9B39-5B91-469E-9542-CA73482FC04D}">
+									<Language>SFX</Language>
+									<AudioFile>SE_Song_UI_Game_Start.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="810438898"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="SE_Song_UI_Game_Start" ID="{384D9B39-5B91-469E-9542-CA73482FC04D}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+					<GroupingInfo>
+						<GroupingBehaviorList>
+							<GroupingBehavior>
+								<ItemRef Name="SE_UI_Game_Start" ID="{8C22C035-7788-4428-8C4E-94364A038D16}"/>
+							</GroupingBehavior>
+							<GroupingBehavior>
+								<ItemRef Name="SE_Song_UI_Game_Start" ID="{9611F969-F35A-4037-A0D9-E06FD55C3618}"/>
+							</GroupingBehavior>
+							<GroupingBehavior>
+								<ItemRef Name="SE_Game_UI_Game_Start" ID="{888E54E8-AAD7-4F5B-9F7C-12D10E2D22BF}"/>
+							</GroupingBehavior>
+							<GroupingBehavior>
+								<ItemRef Name="SE_ASMR_UI_Game_Start" ID="{7DE2FAEB-2D1F-480F-B46D-31777BDCC420}"/>
+							</GroupingBehavior>
+						</GroupingBehaviorList>
+						<GroupingList>
+							<Grouping>
+								<SwitchRef Name="Normal" ID="{907EE287-D2DF-47E3-9A3A-D9E6FCB7900C}"/>
+								<ItemList>
+									<ItemRef Name="SE_UI_Game_Start" ID="{8C22C035-7788-4428-8C4E-94364A038D16}"/>
+								</ItemList>
+							</Grouping>
+							<Grouping>
+								<SwitchRef Name="ASMR" ID="{BAD5039C-F02E-45AF-80FC-A7D7DEC40343}"/>
+								<ItemList>
+									<ItemRef Name="SE_ASMR_UI_Game_Start" ID="{7DE2FAEB-2D1F-480F-B46D-31777BDCC420}"/>
+								</ItemList>
+							</Grouping>
+							<Grouping>
+								<SwitchRef Name="Game" ID="{E9CC7AC1-F352-48D0-9323-8915B825D195}"/>
+								<ItemList>
+									<ItemRef Name="SE_Game_UI_Game_Start" ID="{888E54E8-AAD7-4F5B-9F7C-12D10E2D22BF}"/>
+								</ItemList>
+							</Grouping>
+							<Grouping>
+								<SwitchRef Name="Song" ID="{B1EAC8D4-D989-4809-9516-86D6EC6A4250}"/>
+								<ItemList>
+									<ItemRef Name="SE_Song_UI_Game_Start" ID="{9611F969-F35A-4037-A0D9-E06FD55C3618}"/>
+								</ItemList>
+							</Grouping>
+						</GroupingList>
+					</GroupingInfo>
+				</SwitchContainer>
+				<SwitchContainer Name="SE_UI_heavy_OK" ID="{64D4079A-E8E2-4135-BE1D-5A62D0657D6A}" ShortID="663046263">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{921D0E90-002E-463C-9367-5E4AE7B95CF3}"/>
+						</Reference>
+						<Reference Name="DefaultSwitchOrState">
+							<ObjectRef Name="Normal" ID="{907EE287-D2DF-47E3-9A3A-D9E6FCB7900C}" WorkUnitID="{CD972516-E528-45E3-924C-1A92AED52792}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="SE_Bus" ID="{C11EF226-DE26-4645-839C-B6AAC7747A63}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
+						</Reference>
+						<Reference Name="SwitchGroupOrStateGroup">
+							<ObjectRef Name="UI_Style" ID="{27B514A4-9B88-4924-9F04-3152157FF125}" WorkUnitID="{CD972516-E528-45E3-924C-1A92AED52792}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Sound Name="SE_UI_heavy_OK" ID="{39B3364E-614A-44FF-802E-65A31BCA1F46}" ShortID="1012243240">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{921D0E90-002E-463C-9367-5E4AE7B95CF3}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="SE_UI_heavy_OK" ID="{F7E45465-CD76-42FC-BC96-8604F85BCD8B}">
+									<Language>SFX</Language>
+									<AudioFile>SE_UI_heavy_OK.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="95939637"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="SE_UI_heavy_OK" ID="{F7E45465-CD76-42FC-BC96-8604F85BCD8B}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="SE_ASMR_UI_heavy_OK" ID="{1B926644-FD6D-4FE8-9A44-FABB0D00F8FE}" ShortID="106452347">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{921D0E90-002E-463C-9367-5E4AE7B95CF3}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="SE_ASMR_UI_heavy_OK" ID="{322C488E-DE17-4259-A8C2-D8E4712A20F9}">
+									<Language>SFX</Language>
+									<AudioFile>SE_ASMR_UI_heavy_OK.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="268337993"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="SE_ASMR_UI_heavy_OK" ID="{322C488E-DE17-4259-A8C2-D8E4712A20F9}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="SE_Game_UI_heavy_OK" ID="{F3465A94-5FFC-4657-9FF7-A5769CF9BF67}" ShortID="85763660">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{921D0E90-002E-463C-9367-5E4AE7B95CF3}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="SE_Game_UI_heavy_OK" ID="{AA383ED7-F852-4EAD-AB76-0EA30A9EB5F5}">
+									<Language>SFX</Language>
+									<AudioFile>SE_Game_UI_heavy_OK.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="810093639"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="SE_Game_UI_heavy_OK" ID="{AA383ED7-F852-4EAD-AB76-0EA30A9EB5F5}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="SE_Song_UI_heavy_OK" ID="{A5736A82-1419-447B-90FD-5463FA3AA0AE}" ShortID="954082935">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{921D0E90-002E-463C-9367-5E4AE7B95CF3}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="SE_Song_UI_heavy_OK" ID="{B834F24F-DFC0-4B5B-BD1A-4D122C44CA9A}">
+									<Language>SFX</Language>
+									<AudioFile>SE_Song_UI_heavy_OK.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="988610197"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="SE_Song_UI_heavy_OK" ID="{B834F24F-DFC0-4B5B-BD1A-4D122C44CA9A}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+					<GroupingInfo>
+						<GroupingBehaviorList>
+							<GroupingBehavior>
+								<ItemRef Name="SE_ASMR_UI_heavy_OK" ID="{1B926644-FD6D-4FE8-9A44-FABB0D00F8FE}"/>
+							</GroupingBehavior>
+							<GroupingBehavior>
+								<ItemRef Name="SE_UI_heavy_OK" ID="{39B3364E-614A-44FF-802E-65A31BCA1F46}"/>
+							</GroupingBehavior>
+							<GroupingBehavior>
+								<ItemRef Name="SE_Song_UI_heavy_OK" ID="{A5736A82-1419-447B-90FD-5463FA3AA0AE}"/>
+							</GroupingBehavior>
+							<GroupingBehavior>
+								<ItemRef Name="SE_Game_UI_heavy_OK" ID="{F3465A94-5FFC-4657-9FF7-A5769CF9BF67}"/>
+							</GroupingBehavior>
+						</GroupingBehaviorList>
+						<GroupingList>
+							<Grouping>
+								<SwitchRef Name="Normal" ID="{907EE287-D2DF-47E3-9A3A-D9E6FCB7900C}"/>
+								<ItemList>
+									<ItemRef Name="SE_UI_heavy_OK" ID="{39B3364E-614A-44FF-802E-65A31BCA1F46}"/>
+								</ItemList>
+							</Grouping>
+							<Grouping>
+								<SwitchRef Name="ASMR" ID="{BAD5039C-F02E-45AF-80FC-A7D7DEC40343}"/>
+								<ItemList>
+									<ItemRef Name="SE_ASMR_UI_heavy_OK" ID="{1B926644-FD6D-4FE8-9A44-FABB0D00F8FE}"/>
+								</ItemList>
+							</Grouping>
+							<Grouping>
+								<SwitchRef Name="Game" ID="{E9CC7AC1-F352-48D0-9323-8915B825D195}"/>
+								<ItemList>
+									<ItemRef Name="SE_Game_UI_heavy_OK" ID="{F3465A94-5FFC-4657-9FF7-A5769CF9BF67}"/>
+								</ItemList>
+							</Grouping>
+							<Grouping>
+								<SwitchRef Name="Song" ID="{B1EAC8D4-D989-4809-9516-86D6EC6A4250}"/>
+								<ItemList>
+									<ItemRef Name="SE_Song_UI_heavy_OK" ID="{A5736A82-1419-447B-90FD-5463FA3AA0AE}"/>
+								</ItemList>
+							</Grouping>
+						</GroupingList>
+					</GroupingInfo>
+				</SwitchContainer>
+				<SwitchContainer Name="SE_UI_light_OK" ID="{ED74820D-69D6-4491-A21A-A9596E416D7B}" ShortID="649170133">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{921D0E90-002E-463C-9367-5E4AE7B95CF3}"/>
+						</Reference>
+						<Reference Name="DefaultSwitchOrState">
+							<ObjectRef Name="Normal" ID="{907EE287-D2DF-47E3-9A3A-D9E6FCB7900C}" WorkUnitID="{CD972516-E528-45E3-924C-1A92AED52792}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="SE_Bus" ID="{C11EF226-DE26-4645-839C-B6AAC7747A63}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
+						</Reference>
+						<Reference Name="SwitchGroupOrStateGroup">
+							<ObjectRef Name="UI_Style" ID="{27B514A4-9B88-4924-9F04-3152157FF125}" WorkUnitID="{CD972516-E528-45E3-924C-1A92AED52792}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Sound Name="SE_UI_light_OK" ID="{1935ED7E-FE1C-4FD0-96D6-9720782F7CEB}" ShortID="645368438">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{921D0E90-002E-463C-9367-5E4AE7B95CF3}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="SE_UI_light_OK" ID="{E0605426-6563-4358-B979-B1F3E258670A}">
+									<Language>SFX</Language>
+									<AudioFile>SE_UI_light_OK.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="343977037"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="SE_UI_light_OK" ID="{E0605426-6563-4358-B979-B1F3E258670A}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="SE_ASMR_UI_light_OK" ID="{B921DDCB-CD0B-4191-9AE1-F9C6D9DB037C}" ShortID="120385357">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{921D0E90-002E-463C-9367-5E4AE7B95CF3}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="SE_ASMR_UI_light_OK" ID="{AE61A83D-E9C9-4907-86BE-EEBE30F0FDC9}">
+									<Language>SFX</Language>
+									<AudioFile>SE_ASMR_UI_light_OK.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="230890480"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="SE_ASMR_UI_light_OK" ID="{AE61A83D-E9C9-4907-86BE-EEBE30F0FDC9}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="SE_Game_UI_light_OK" ID="{9B106BE3-91EC-4EC4-B3DA-9E4B152413E2}" ShortID="1018473181">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{921D0E90-002E-463C-9367-5E4AE7B95CF3}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="SE_Game_UI_light_OK" ID="{07C690EE-1F82-4EFE-94AE-95E02E5EAF78}">
+									<Language>SFX</Language>
+									<AudioFile>SE_Game_UI_light_OK.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="666927495"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="SE_Game_UI_light_OK" ID="{07C690EE-1F82-4EFE-94AE-95E02E5EAF78}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="SE_Song_UI_light_OK" ID="{A4E9A4DB-B86F-42DE-82AF-10028F9A5212}" ShortID="107626743">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{921D0E90-002E-463C-9367-5E4AE7B95CF3}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{ECB558B7-6D22-40F4-9032-DD5B798BA4C1}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="SE_Song_UI_light_OK" ID="{523B1379-B1D7-4BEA-8027-6EE194555148}">
+									<Language>SFX</Language>
+									<AudioFile>SE_Song_UI_light_OK.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="708112012"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="SE_Song_UI_light_OK" ID="{523B1379-B1D7-4BEA-8027-6EE194555148}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+					<GroupingInfo>
+						<GroupingBehaviorList>
+							<GroupingBehavior>
+								<ItemRef Name="SE_UI_light_OK" ID="{1935ED7E-FE1C-4FD0-96D6-9720782F7CEB}"/>
+							</GroupingBehavior>
+							<GroupingBehavior>
+								<ItemRef Name="SE_ASMR_UI_light_OK" ID="{B921DDCB-CD0B-4191-9AE1-F9C6D9DB037C}"/>
+							</GroupingBehavior>
+							<GroupingBehavior>
+								<ItemRef Name="SE_Song_UI_light_OK" ID="{A4E9A4DB-B86F-42DE-82AF-10028F9A5212}"/>
+							</GroupingBehavior>
+							<GroupingBehavior>
+								<ItemRef Name="SE_Game_UI_light_OK" ID="{9B106BE3-91EC-4EC4-B3DA-9E4B152413E2}"/>
+							</GroupingBehavior>
+						</GroupingBehaviorList>
+						<GroupingList>
+							<Grouping>
+								<SwitchRef Name="Normal" ID="{907EE287-D2DF-47E3-9A3A-D9E6FCB7900C}"/>
+								<ItemList>
+									<ItemRef Name="SE_UI_light_OK" ID="{1935ED7E-FE1C-4FD0-96D6-9720782F7CEB}"/>
+								</ItemList>
+							</Grouping>
+							<Grouping>
+								<SwitchRef Name="ASMR" ID="{BAD5039C-F02E-45AF-80FC-A7D7DEC40343}"/>
+								<ItemList>
+									<ItemRef Name="SE_ASMR_UI_light_OK" ID="{B921DDCB-CD0B-4191-9AE1-F9C6D9DB037C}"/>
+								</ItemList>
+							</Grouping>
+							<Grouping>
+								<SwitchRef Name="Game" ID="{E9CC7AC1-F352-48D0-9323-8915B825D195}"/>
+								<ItemList>
+									<ItemRef Name="SE_Game_UI_light_OK" ID="{9B106BE3-91EC-4EC4-B3DA-9E4B152413E2}"/>
+								</ItemList>
+							</Grouping>
+							<Grouping>
+								<SwitchRef Name="Song" ID="{B1EAC8D4-D989-4809-9516-86D6EC6A4250}"/>
+								<ItemList>
+									<ItemRef Name="SE_Song_UI_light_OK" ID="{A4E9A4DB-B86F-42DE-82AF-10028F9A5212}"/>
+								</ItemList>
+							</Grouping>
+						</GroupingList>
+					</GroupingInfo>
+				</SwitchContainer>
 			</ChildrenList>
 		</WorkUnit>
 	</Containers>

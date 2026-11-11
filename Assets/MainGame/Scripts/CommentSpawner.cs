@@ -19,6 +19,7 @@ public class CommentSpawner : MonoBehaviour
     [SerializeField] ChatRowStyler styler;         // 行の見た目(任意。今のテーマに合わせて、通常・troll の見た目にする)
     [SerializeField] DifficultyScaler difficulty;  // 難易度(任意。あれば troll の割合とコメントの速さを難易度で決める)
     [SerializeField] GreetingPhase greeting;       // 挨拶フェーズ(任意。あれば挨拶中は自動コメントを流さない)
+    [SerializeField] GoodsEffect goods;            // グッズ(任意。アンチが減るグッズで、troll の割合を下げる。空なら、シーンから自動で探す)
 
     [Header("設定")]
     [SerializeField] bool autoComments = true;     // 自動コメントを流すか
@@ -32,24 +33,44 @@ public class CommentSpawner : MonoBehaviour
 
     void Start()
     {
+        if (goods == null) goods = FindFirstObjectByType<GoodsEffect>();
         if (autoComments) StartCoroutine(AutoCommentLoop());
     }
 
     /// 指定タグのコメントを1件流す(ゲームの出来事から呼べる)。例: PostComment("fail")
     public bool PostComment(string tag)
     {
+        return PostRow(tag) != null;
+    }
+
+    /// 指定タグのコメントを1件流して、その行を返す(流せなければ null)
+    public ChatRow PostRow(string tag)
+    {
         string text = database.PickText(tag);   // 指定タグのコメントから、直前と違うものを1つ選ぶ
         if (text == null)
         {
-            // 見つからなければfalse(タグの綴り違い・JSONへの追加忘れに気づけるよう警告を出す)
+            // 見つからなければnull(タグの綴り違い・JSONへの追加忘れに気づけるよう警告を出す)
             Debug.LogWarning("タグ「" + tag + "」のコメントが comments.json にありません");
-            return false;
+            return null;
         }
 
         ChatRow row = view.AddMessage(database.RandomUser(), text);
         ApplyStyle(row, tag);   // 今のテーマの見た目にする
         MakeSwipeable(row, tag);
-        return true;
+        return row;
+    }
+
+    /// 今のルール(悪いコメントの割合・雰囲気のタグ)で1件選んで流し、その行を返す(波の部品が、まとめて流すときに使う)
+    public ChatRow PostNext()
+    {
+        if (!database.IsReady) return null;
+
+        if (Random.value < CurrentTrollRate())
+        {
+            ChatRow troll = PostRow(trollTag);
+            if (troll != null) return troll;
+        }
+        return PostRow(mood.Tag);
     }
 
     /// JSONのスパチャから1件流す
@@ -59,6 +80,16 @@ public class CommentSpawner : MonoBehaviour
         if (!database.TryPickSuperChat(out s)) return false;
         superChats.Post(database.RandomUser(), s.yen, s.text);
         return true;
+    }
+
+    /// スパチャを、3回タップで獲得できる行として1件流して、その行を返す(波の部品が使う)。流せなければ null
+    public ChatRow PostSuperRow()
+    {
+        if (!database.IsReady) return null;
+
+        SuperChatEntry s;
+        if (!database.TryPickSuperChat(out s)) return null;
+        return superChats.PostTappable(database.RandomUser(), s.yen, s.text);
     }
 
     // タグから行の種類(通常 / troll)を決めて、見た目を当てる
@@ -102,8 +133,10 @@ public class CommentSpawner : MonoBehaviour
     // 悪いコメントの割合。難易度があればそちらを使う
     float CurrentTrollRate()
     {
-        if (difficulty != null) return difficulty.TrollRate;
-        return trollRate;
+        float rate = trollRate;
+        if (difficulty != null) rate = difficulty.TrollRate;
+        if (goods != null) rate *= goods.TrollRateScale;   // アンチが減るグッズ
+        return rate;
     }
 
     // 視聴者数に応じたコメント間隔(視聴者が多いほど短い)

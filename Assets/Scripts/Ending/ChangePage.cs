@@ -1,5 +1,5 @@
+using System.Collections;
 using UnityEngine;
-using UnityEngine.EventSystems;
 
 public class ChangePage : MonoBehaviour
 {
@@ -11,9 +11,19 @@ public class ChangePage : MonoBehaviour
     int currentPage = 0;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    IEnumerator Start()
     {
+        // 傘の遷移を待つ
+        while (SceneTransition.IsBusy)
+        {
+            yield return null;
+        }
+
+        // 一拍空ける
+        yield return new WaitForSeconds(0.7f);
+
         currentPage = 0;
+        
         PageChange();
     }
 
@@ -26,7 +36,7 @@ public class ChangePage : MonoBehaviour
     public void PageChange()
     {
         // ページが6ページ以内なら
-        if (currentPage < 6)
+        if (currentPage < 7)
         {
             // 現在のページのテキストを表示
             textController.MoveText(EndingManager.Instance.GetText()[currentPage]);
@@ -45,10 +55,10 @@ public class ChangePage : MonoBehaviour
 
             textController.SetIsMoveText(false);
         }
-        // ページが6ページなら別の処理
-        else if (currentPage == 5)
+        // ページが7ページ以上ならホームに戻る
+        else if (currentPage >= 6)
         {
-
+            ChangeScene.Instance.SceneChange("TitleScene");
         }
         else
         {

@@ -1,3 +1,4 @@
+using System;
 using System.Collections;
 using TMPro;
 using UnityEngine;
@@ -19,6 +20,7 @@ public class SuperChatManager : MonoBehaviour
     [Header("つなぐもの")]
     [SerializeField] ChatView view;          // チャット欄の表示
     [SerializeField] ChatRowStyler styler;   // 行の見た目(任意。今のテーマのスパチャ用の見た目にする。色は金額のまま)
+    [SerializeField] SwipeJudge judge;       // 任意。タップで獲得したとき点数にする / 失敗したときミスにする(空なら、シーンから自動で探す)
 
     [Header("表示(任意)")]
     [SerializeField] TMP_Text scTotalText;   // SC合計
@@ -46,8 +48,12 @@ public class SuperChatManager : MonoBehaviour
         get { return total; }
     }
 
+    /// タップが受け付けられたとき(行, 何回目か)。演出用
+    public event Action<SuperChatRow, int> TapAccepted;
+
     void Start()
     {
+        if (judge == null) judge = FindFirstObjectByType<SwipeJudge>();
         if (thanksText) thanksText.text = ""; // 再生時に消す
         Refresh();
     }
@@ -59,6 +65,51 @@ public class SuperChatManager : MonoBehaviour
         ChatRow row = view.AddSuperChat(user, yen, msg, tier.background, tier.text);
         if (styler != null) styler.Apply(row, ChatRowKind.Super);   // 今のテーマの見た目にする
 
+        Collect(user, yen);
+    }
+
+    /// スパチャを、3回タップで獲得する行として1件流す。合計と「ありがとう」は、獲得できたときに出す
+    public ChatRow PostTappable(string user, int yen, string msg)
+    {
+        Tier tier = GetTier(yen);
+        ChatRow row = view.AddSuperChat(user, yen, msg, tier.background, tier.text);
+        if (styler != null) styler.Apply(row, ChatRowKind.Super);
+
+        SuperChatRow tap = row.GetComponent<SuperChatRow>();
+        if (tap == null)
+        {
+            Debug.LogWarning("SuperChatManager: ChatRow の Prefab に SuperChatRow がありません。タップでは獲得できません。", row);
+            return row;
+        }
+
+        tap.Setup(user, yen);
+        tap.TapAccepted += (i, grade) => OnTapAccepted(tap, i);
+        tap.Succeeded += OnSucceeded;
+        tap.Failed += OnFailed;
+        return row;
+    }
+
+    void OnTapAccepted(SuperChatRow row, int index)
+    {
+        if (TapAccepted != null) TapAccepted(row, index);
+    }
+
+    // 3回タップできた。金額がそのまま点数になる
+    void OnSucceeded(SuperChatRow row, int yen, TimingGrade grade)
+    {
+        Collect(row.User, yen);
+        if (judge != null) judge.ReportSuperChat(yen, grade);
+    }
+
+    // タップを外した。ミスは通常のコメントと同じ扱い
+    void OnFailed(SuperChatRow row)
+    {
+        if (judge != null) judge.ReportMiss();
+    }
+
+    // 合計に足して、「ありがとう」を出す
+    void Collect(string user, int yen)
+    {
         total += yen;
         Refresh();
 

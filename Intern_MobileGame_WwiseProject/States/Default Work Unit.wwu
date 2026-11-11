@@ -1,6 +1,19 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{89941752-5781-40C6-99EF-0478568EDE2D}" SchemaVersion="133">
 	<States>
-		<WorkUnit Name="Default Work Unit" ID="{89941752-5781-40C6-99EF-0478568EDE2D}" PersistMode="Standalone"/>
+		<WorkUnit Name="Default Work Unit" ID="{89941752-5781-40C6-99EF-0478568EDE2D}" PersistMode="Standalone">
+			<ChildrenList>
+				<StateGroup Name="InGame_State" ID="{5A197A56-5A48-4CE8-A944-9A5D354BB15E}">
+					<ChildrenList>
+						<State Name="None" ID="{447BF343-0A20-48EB-9A38-175126E79388}"/>
+						<State Name="Stage3_Sequence_Normal" ID="{629B0D09-CA84-467A-888B-D058862951D5}"/>
+						<State Name="Stage3_Sequence_30" ID="{EB7A1C30-2B24-4C26-B65E-B0E04E3C8A03}"/>
+						<State Name="Stage3_Sequence_60" ID="{4FDD3A66-2FC1-4544-9A48-5C71991DE12D}"/>
+						<State Name="Stage1" ID="{35301A51-2DF4-4205-86F7-840FC10E7420}"/>
+						<State Name="Stage2" ID="{A68271C5-FBA9-4095-A075-0CB58B293290}"/>
+					</ChildrenList>
+				</StateGroup>
+			</ChildrenList>
+		</WorkUnit>
 	</States>
 </WwiseDocument>

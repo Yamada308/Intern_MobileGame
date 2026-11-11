@@ -10,18 +10,42 @@
     "Type": "User",
     "GUID": "{DB5967B5-BD9C-4DCD-985E-16E859B14114}",
     "Language": "SFX",
-    "Hash": "{ECCFE36A-3234-3E8A-711E-8738DDE3E322}",
+    "Hash": "{484C8D9E-5508-70AA-7C19-6CDC4FD3CF62}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Main",
     "ShortName": "Main",
     "Path": "Main.bnk",
     "Media": [
+     {
+      "Id": "39899899",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SE_Game_UI_Game_Start.wav",
+      "CachePath": "38/{381DD34F-3332-6590-E379-2732204F2CF8}.wem"
+     },
+     {
+      "Id": "88081043",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Title.wav",
+      "CachePath": "08/{08E05A41-1BFF-EB92-9DE9-0B1E3FAD0DE0}.wem"
+     },
      {
       "Id": "95939637",
       "Language": "SFX",
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "SE_UI_heavy_OK.wav",
-      "CachePath": "BC/{BC770A05-0136-62C3-01E2-186D796D78DD}.wem"
+      "CachePath": "B4/{B479234C-F6CC-829B-8178-D279BBD62401}.wem"
+     },
+     {
+      "Id": "98964831",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SE_UI_StageStart.wav",
+      "CachePath": "3E/{3EFDC370-9100-C784-5D31-5F9696C5D36E}.wem"
      },
      {
       "Id": "129021201",
@@ -29,7 +53,55 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "SE_UI_Cancel.wav",
-      "CachePath": "3A/{3AEC9DCE-6467-FD8F-8E05-1B4810D7F18B}.wem"
+      "CachePath": "8D/{8DA85451-782E-1632-117E-2EEAFBA8033F}.wem"
+     },
+     {
+      "Id": "147601118",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SE_Song_Membership_Buy.wav",
+      "CachePath": "16/{16430E4E-17C8-D4FD-1E21-2030355CB212}.wem"
+     },
+     {
+      "Id": "148723661",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Home.wav",
+      "CachePath": "0B/{0BF0DDAA-BDC5-DFE2-1A66-843563ACC323}.wem"
+     },
+     {
+      "Id": "169580903",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "InGame3_60.wav",
+      "CachePath": "9B/{9BD58AE6-D3B2-074E-520E-F886D1609BC9}.wem"
+     },
+     {
+      "Id": "177201767",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SE_UI_Comment_Sort_Count1.wav",
+      "CachePath": "11/{1193F817-FB13-223A-88AC-4D0FE3F80127}.wem"
+     },
+     {
+      "Id": "203458899",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SE_UI_Tap.wav",
+      "CachePath": "3E/{3EBEB322-6359-A7D7-1E91-58C4519BE771}.wem"
+     },
+     {
+      "Id": "210778062",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SE_Song_InGame_Chat.wav",
+      "CachePath": "93/{93760B9B-0195-69E6-B8BA-36FBB55327C7}.wem"
      },
      {
       "Id": "226622669",
@@ -37,7 +109,15 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "SE_UI_App_Tap.wav",
-      "CachePath": "46/{46B89068-C83B-5145-7235-5A1366609BF6}.wem"
+      "CachePath": "34/{34DED88A-94C8-1B11-AFEB-3A96F0913065}.wem"
+     },
+     {
+      "Id": "230890480",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SE_ASMR_UI_light_OK.wav",
+      "CachePath": "D0/{D0A3C640-160B-3D9E-5CB1-DFE76F5D47DB}.wem"
      },
      {
       "Id": "234751331",
@@ -45,7 +125,31 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "SE_UI_Shop_Buy.wav",
-      "CachePath": "2F/{2FAA8F2A-4DBB-F24F-C2EA-3CF6419BF58E}.wem"
+      "CachePath": "F8/{F84EB0A4-76EF-588D-6F4F-5F0A4C682CB0}.wem"
+     },
+     {
+      "Id": "236706361",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SE_ASMR_InGame_Chat.wav",
+      "CachePath": "06/{06E651F1-BF77-2B1D-997D-66A24AE4A951}.wem"
+     },
+     {
+      "Id": "248145726",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "InGame-Pre.wav",
+      "CachePath": "7F/{7FB306CD-37FE-E3C0-4A8A-2AA163956E3A}.wem"
+     },
+     {
+      "Id": "256969972",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SE_Song_InGame_SuperChat.wav",
+      "CachePath": "74/{747ECCD0-1B78-054B-7091-DDD77A521FDA}.wem"
      },
      {
       "Id": "257182196",
@@ -53,7 +157,47 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "SE_Hingle_fade_Fail.wav",
-      "CachePath": "0D/{0DF483AF-7A6E-6A0B-F345-B773E94525F1}.wem"
+      "CachePath": "36/{3688BE25-A2A8-DB9A-967E-322B4C88E743}.wem"
+     },
+     {
+      "Id": "268337993",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SE_ASMR_UI_heavy_OK.wav",
+      "CachePath": "C3/{C3F71CDF-36BA-CC6D-1EF8-AED70D542ED4}.wem"
+     },
+     {
+      "Id": "294983444",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SE_Song_Hingle_fade_Fail.wav",
+      "CachePath": "F6/{F6765D52-114E-74AB-A320-CE58A33F6043}.wem"
+     },
+     {
+      "Id": "300365671",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "InGame3_30.wav",
+      "CachePath": "76/{76F431F0-6087-E4D6-89D5-9A41E28A0DE8}.wem"
+     },
+     {
+      "Id": "320378088",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "InGame1.wav",
+      "CachePath": "E7/{E7641A59-98A7-3538-B59E-4F60DAB1F033}.wem"
+     },
+     {
+      "Id": "335505970",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Ending.wav",
+      "CachePath": "E0/{E07E259E-5071-FBBD-504B-E39B21AA0F22}.wem"
      },
      {
       "Id": "343977037",
@@ -61,7 +205,15 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "SE_UI_light_OK.wav",
-      "CachePath": "EE/{EECA996B-9264-FC50-E5AC-9C8CFC662912}.wem"
+      "CachePath": "27/{27335BC7-B888-6E5E-6915-518267EC87CD}.wem"
+     },
+     {
+      "Id": "361493124",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SE_InGame_Chat.wav",
+      "CachePath": "87/{876DC107-7A85-F570-7A09-622841448785}.wem"
      },
      {
       "Id": "373811146",
@@ -69,7 +221,55 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "SE_UI_Comment_Sort_Success.wav",
-      "CachePath": "A3/{A3C606B3-4CB5-1B93-8126-B7640DFE9FB0}.wem"
+      "CachePath": "48/{483B67CA-9635-72F3-4ED7-31F850EB6229}.wem"
+     },
+     {
+      "Id": "377386755",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SE_UI_Comment_Sort_Count2.wav",
+      "CachePath": "19/{199609EF-8062-0660-3B33-9985D748487A}.wem"
+     },
+     {
+      "Id": "412744677",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SE_UI_Comment_Sort_Count3.wav",
+      "CachePath": "EA/{EA60FAA6-803A-C8F9-9BD5-A31F228380A7}.wem"
+     },
+     {
+      "Id": "417066422",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SE_Game_InGame_Chat.wav",
+      "CachePath": "A3/{A3306A67-2509-83B6-9B33-C605F601D55C}.wem"
+     },
+     {
+      "Id": "424495547",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Ending_True.wav",
+      "CachePath": "BF/{BF25BF66-6A57-2C12-9E13-670E0FF0B2FF}.wem"
+     },
+     {
+      "Id": "455879938",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SE_ASMR_Hingle_fade_Fail.wav",
+      "CachePath": "27/{27C05977-C8F1-F90D-F7FE-0C02569D9C09}.wem"
+     },
+     {
+      "Id": "487963818",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Dress-up.wav",
+      "CachePath": "6E/{6EB0854B-3F65-3F1A-3263-FEE4602ACA91}.wem"
      },
      {
       "Id": "504822238",
@@ -77,7 +277,135 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "SE_UI_Comment_Sort_Fail.wav",
-      "CachePath": "47/{47B8A5E1-2985-8AB1-1BE3-414392517E17}.wem"
+      "CachePath": "A2/{A2E0AB9D-8553-8701-D16A-9003B2EC697B}.wem"
+     },
+     {
+      "Id": "529260724",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SE_Shop_Tab 2.wav",
+      "CachePath": "38/{38444347-60D3-A8CD-677A-998713A13709}.wem"
+     },
+     {
+      "Id": "556349321",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SE_Game_Membership_Buy.wav",
+      "CachePath": "16/{16DFE1D0-CAB3-A4BB-DCC2-7E400390E18D}.wem"
+     },
+     {
+      "Id": "585650251",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SE_ASMR_UI_Game_Start.wav",
+      "CachePath": "63/{6300E6DC-E82E-8C23-953B-3317633201F4}.wem"
+     },
+     {
+      "Id": "642758114",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SE_ASMR_Membership_Buy.wav",
+      "CachePath": "2A/{2A81CEC9-2D79-6B4F-E006-0ACDEDE5F78E}.wem"
+     },
+     {
+      "Id": "663247200",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "InGame3.wav",
+      "CachePath": "00/{0008F723-916D-D0A6-C85B-2C14C90434AB}.wem"
+     },
+     {
+      "Id": "666927495",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SE_Game_UI_light_OK.wav",
+      "CachePath": "3E/{3E96C494-AFD4-9479-3A53-365472FE749F}.wem"
+     },
+     {
+      "Id": "708112012",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SE_Song_UI_light_OK.wav",
+      "CachePath": "4C/{4CD9052C-683F-4D04-EA7C-623C69723B51}.wem"
+     },
+     {
+      "Id": "744591510",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Shop.wav",
+      "CachePath": "FE/{FE4CC0CF-C0FB-2475-BC1C-C3D324E1EF60}.wem"
+     },
+     {
+      "Id": "786205999",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Result.wav",
+      "CachePath": "69/{69089944-C3C0-916A-CD1D-1F1376FF2C07}.wem"
+     },
+     {
+      "Id": "810093639",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SE_Game_UI_heavy_OK.wav",
+      "CachePath": "BB/{BB091267-7A60-1184-6A0A-ABB177715E32}.wem"
+     },
+     {
+      "Id": "810438898",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SE_Song_UI_Game_Start.wav",
+      "CachePath": "39/{3987A0E3-F589-ED43-88B5-82BDE6D4BDDD}.wem"
+     },
+     {
+      "Id": "831471060",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "InGame2.wav",
+      "CachePath": "D2/{D27F912F-47F1-0166-65F1-E52B39F3504B}.wem"
+     },
+     {
+      "Id": "916631786",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SE_Game_InGame_SuperChat.wav",
+      "CachePath": "52/{521FC570-63AA-DD8A-B655-99D5F1C1665B}.wem"
+     },
+     {
+      "Id": "923344494",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Ending_Bad.wav",
+      "CachePath": "CC/{CC474C43-45A7-8751-7FDF-B5785485DBFD}.wem"
+     },
+     {
+      "Id": "943645452",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SE_ASMR_InGame_SuperChat.wav",
+      "CachePath": "46/{467F9A4F-BF8C-3DA3-E8C7-A185B351E133}.wem"
+     },
+     {
+      "Id": "946334255",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SE_UI_Screen_Tap.wav",
+      "CachePath": "B4/{B4ECD2CD-8DDE-B727-B41F-A48C9928F6ED}.wem"
      },
      {
       "Id": "968452513",
@@ -85,7 +413,7 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "SE_InGame_SuperChat.wav",
-      "CachePath": "B9/{B9CAE4C6-0CC6-9641-CCA7-67FDB20A934F}.wem"
+      "CachePath": "9D/{9D4E6F46-B487-3905-0692-C3F12E5A17FB}.wem"
      },
      {
       "Id": "972730046",
@@ -93,7 +421,23 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "SE_UI_ BuyCancel.wav",
-      "CachePath": "2C/{2CD84AFC-00C7-F51E-C31F-A641172A4002}.wem"
+      "CachePath": "AB/{ABEAE7D0-F403-7149-F07F-B95C7C669D2C}.wem"
+     },
+     {
+      "Id": "988610197",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SE_Song_UI_heavy_OK.wav",
+      "CachePath": "CF/{CF722935-3326-B2CC-2CCA-6A37F12539E1}.wem"
+     },
+     {
+      "Id": "1002405861",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SE_Game_Hingle_fade_Fail.wav",
+      "CachePath": "CC/{CC2CA494-AC4B-4742-8D11-92000D456D9A}.wem"
      },
      {
       "Id": "1032628934",
@@ -101,7 +445,7 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "SE_Membership_Buy.wav",
-      "CachePath": "5C/{5C0A6268-8478-E056-2FD6-20B136944B90}.wem"
+      "CachePath": "55/{552DB2E8-4210-91B4-248A-8D3BD9E68C9C}.wem"
      },
      {
       "Id": "1063780524",
@@ -109,57 +453,902 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "SE_UI_Game_Start.wav",
-      "CachePath": "5B/{5B08F328-FB88-435B-4E05-9F9E7F95F7FB}.wem"
+      "CachePath": "2F/{2F9C933B-543C-FA53-E21D-631B8C03FC85}.wem"
      }
     ],
     "Events": [
      {
-      "Id": "1346180692",
-      "Name": "Play_SE_Hingle_fade_Fail",
-      "ObjectPath": "\\Events\\Default Work Unit\\Play_SE_Hingle_fade_Fail",
-      "GUID": "{BF0AF763-D9EF-40AD-8D32-A7E06DB7CE6D}",
+      "Id": "33990855",
+      "Name": "Pause_Music_Dress_up",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music_Event\\Pause-Resume_Music\\Pause_Music_Dress_up",
+      "GUID": "{9BEA5B69-CD7E-40A6-98DB-B827FCEF79FF}",
+      "MaxAttenuation": "0",
       "DurationType": "OneShot",
-      "DurationMin": "5.3033333",
-      "DurationMax": "5.3033333",
+      "DurationMin": "0",
+      "DurationMax": "0",
       "MediaRefs": [
        {
-        "Id": "257182196"
+        "Id": "487963818"
+       }
+      ]
+     },
+     {
+      "Id": "2997895341",
+      "Name": "Pause_Music_Ending",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music_Event\\Pause-Resume_Music\\Pause_Music_Ending",
+      "GUID": "{3AFBE20C-2229-4D99-8644-F0559AA095AC}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0",
+      "MediaRefs": [
+       {
+        "Id": "335505970"
+       }
+      ]
+     },
+     {
+      "Id": "4028432217",
+      "Name": "Pause_Music_Ending_Bad",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music_Event\\Pause-Resume_Music\\Pause_Music_Ending_Bad",
+      "GUID": "{EE0AB6FF-0F13-4023-8062-3850FF960620}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0",
+      "MediaRefs": [
+       {
+        "Id": "923344494"
+       }
+      ]
+     },
+     {
+      "Id": "1160908528",
+      "Name": "Pause_Music_Ending_True",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music_Event\\Pause-Resume_Music\\Pause_Music_Ending_True",
+      "GUID": "{09B28193-6347-42B0-A8A8-505952870496}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0",
+      "MediaRefs": [
+       {
+        "Id": "424495547"
+       }
+      ]
+     },
+     {
+      "Id": "522805889",
+      "Name": "Pause_Music_Home",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music_Event\\Pause-Resume_Music\\Pause_Music_Home",
+      "GUID": "{2810FC6D-43D0-4413-89F9-15B9C4831647}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0",
+      "MediaRefs": [
+       {
+        "Id": "148723661"
+       }
+      ]
+     },
+     {
+      "Id": "21327379",
+      "Name": "Pause_Music_InGame",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music_Event\\Pause-Resume_Music\\Pause_Music_InGame",
+      "GUID": "{1ECBF1A2-44EE-466C-9F95-1D5853B3EEA0}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0",
+      "MediaRefs": [
+       {
+        "Id": "169580903"
+       },
+       {
+        "Id": "248145726"
+       },
+       {
+        "Id": "300365671"
+       },
+       {
+        "Id": "320378088"
+       },
+       {
+        "Id": "663247200"
+       },
+       {
+        "Id": "786205999"
+       },
+       {
+        "Id": "831471060"
+       }
+      ]
+     },
+     {
+      "Id": "1379892568",
+      "Name": "Pause_Music_Shop",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music_Event\\Pause-Resume_Music\\Pause_Music_Shop",
+      "GUID": "{2888A459-DBDE-4B24-8C99-4CE24833A79E}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0",
+      "MediaRefs": [
+       {
+        "Id": "744591510"
+       }
+      ]
+     },
+     {
+      "Id": "386834550",
+      "Name": "Pause_Music_Title",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music_Event\\Pause-Resume_Music\\Pause_Music_Title",
+      "GUID": "{BD9371F3-4578-4795-830F-21BB5C102ADA}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0",
+      "MediaRefs": [
+       {
+        "Id": "88081043"
+       }
+      ]
+     },
+     {
+      "Id": "3526662893",
+      "Name": "Play_Music_Dress_up",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music_Event\\Play_Music\\Play_Music_Dress_up",
+      "GUID": "{A69E8357-CAFB-4301-AE85-60A9BFBDF7EF}",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "487963818"
+       }
+      ]
+     },
+     {
+      "Id": "565149447",
+      "Name": "Play_Music_Ending",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music_Event\\Play_Music\\Play_Music_Ending",
+      "GUID": "{E6EA8AA6-4B22-411D-878A-E64E1B6CB2A8}",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "335505970"
+       }
+      ]
+     },
+     {
+      "Id": "3926015227",
+      "Name": "Play_Music_Ending_Bad",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music_Event\\Play_Music\\Play_Music_Ending_Bad",
+      "GUID": "{9D69CF50-1F03-4169-88E2-E78A0D5B2A12}",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "923344494"
+       }
+      ]
+     },
+     {
+      "Id": "742597398",
+      "Name": "Play_Music_Ending_True",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music_Event\\Play_Music\\Play_Music_Ending_True",
+      "GUID": "{A12B98E8-BF49-4312-B0CB-6A9629271311}",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "424495547"
+       }
+      ]
+     },
+     {
+      "Id": "2924111171",
+      "Name": "Play_Music_Home",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music_Event\\Play_Music\\Play_Music_Home",
+      "GUID": "{7D223BD3-0BF0-4866-B757-EDE7DC1D26E5}",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "148723661"
+       }
+      ]
+     },
+     {
+      "Id": "962944353",
+      "Name": "Play_Music_InGame",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music_Event\\Play_Music\\Play_Music_InGame",
+      "GUID": "{8E089E5A-8636-4C8D-9A67-A675F99E6494}",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "169580903"
+       },
+       {
+        "Id": "248145726"
+       },
+       {
+        "Id": "300365671"
+       },
+       {
+        "Id": "320378088"
+       },
+       {
+        "Id": "663247200"
+       },
+       {
+        "Id": "786205999"
+       },
+       {
+        "Id": "831471060"
+       }
+      ]
+     },
+     {
+      "Id": "2998270202",
+      "Name": "Play_Music_InGame_Pause",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music_Event\\Play_Music\\Play_Music_InGame_Pause",
+      "GUID": "{6E7068C7-27B5-46AC-B841-CE2291B48EEE}",
+      "DurationType": "Infinite",
+      "SwitchContainers": [
+       {
+        "SwitchValue": {
+         "GroupType": "State",
+         "GroupId": "2678566748",
+         "Id": "936729722",
+         "GUID": "{35301A51-2DF4-4205-86F7-840FC10E7420}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "320378088"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "State",
+         "GroupId": "2678566748",
+         "Id": "936729721",
+         "GUID": "{A68271C5-FBA9-4095-A075-0CB58B293290}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "831471060"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "State",
+         "GroupId": "2678566748",
+         "Id": "2718306738",
+         "GUID": "{EB7A1C30-2B24-4C26-B65E-B0E04E3C8A03}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "663247200"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "State",
+         "GroupId": "2678566748",
+         "Id": "2667973881",
+         "GUID": "{4FDD3A66-2FC1-4544-9A48-5C71991DE12D}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "663247200"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "State",
+         "GroupId": "2678566748",
+         "Id": "1654524390",
+         "GUID": "{629B0D09-CA84-467A-888B-D058862951D5}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "663247200"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "State",
+         "GroupId": "2678566748",
+         "Id": "936729722",
+         "GUID": "{35301A51-2DF4-4205-86F7-840FC10E7420}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "320378088"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "State",
+         "GroupId": "2678566748",
+         "Id": "936729721",
+         "GUID": "{A68271C5-FBA9-4095-A075-0CB58B293290}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "831471060"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "State",
+         "GroupId": "2678566748",
+         "Id": "2718306738",
+         "GUID": "{EB7A1C30-2B24-4C26-B65E-B0E04E3C8A03}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "663247200"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "State",
+         "GroupId": "2678566748",
+         "Id": "2667973881",
+         "GUID": "{4FDD3A66-2FC1-4544-9A48-5C71991DE12D}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "663247200"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "State",
+         "GroupId": "2678566748",
+         "Id": "1654524390",
+         "GUID": "{629B0D09-CA84-467A-888B-D058862951D5}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "663247200"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "Id": "2993643437",
+      "Name": "Play_Music_InGame_Resume",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music_Event\\Play_Music\\Play_Music_InGame_Resume",
+      "GUID": "{DFE7FF18-A9C5-43A1-8FFE-D0301CF47692}",
+      "DurationType": "OneShot",
+      "DurationMin": "6.8915625",
+      "DurationMax": "6.8915625",
+      "MediaRefs": [
+       {
+        "Id": "248145726"
+       }
+      ]
+     },
+     {
+      "Id": "689815390",
+      "Name": "Play_Music_Shop",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music_Event\\Play_Music\\Play_Music_Shop",
+      "GUID": "{E0494546-335E-414C-B522-E7A9F94FB0FC}",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "744591510"
+       }
+      ]
+     },
+     {
+      "Id": "1121121824",
+      "Name": "Play_Music_Title",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music_Event\\Play_Music\\Play_Music_Title",
+      "GUID": "{4E059321-F50A-495A-8147-3405237DE1EE}",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "88081043"
+       }
+      ]
+     },
+     {
+      "Id": "1346180692",
+      "Name": "Play_SE_Hingle_fade_Fail",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_SE\\Play_SE_Hingle_fade_Fail",
+      "GUID": "{7C0AF7A4-5DB0-411E-8755-F9E0C7C62BD8}",
+      "DurationType": "OneShot",
+      "DurationMin": "4.5",
+      "DurationMax": "5.3533335",
+      "SwitchContainers": [
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "845998113",
+         "Id": "1160234136",
+         "GUID": "{907EE287-D2DF-47E3-9A3A-D9E6FCB7900C}",
+         "Default": "true"
+        },
+        "MediaRefs": [
+         {
+          "Id": "257182196"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "845998113",
+         "Id": "3082395488",
+         "GUID": "{BAD5039C-F02E-45AF-80FC-A7D7DEC40343}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "455879938"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "845998113",
+         "Id": "702482391",
+         "GUID": "{E9CC7AC1-F352-48D0-9323-8915B825D195}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "1002405861"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "845998113",
+         "Id": "804823466",
+         "GUID": "{B1EAC8D4-D989-4809-9516-86D6EC6A4250}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "294983444"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "845998113",
+         "Id": "1160234136",
+         "GUID": "{907EE287-D2DF-47E3-9A3A-D9E6FCB7900C}",
+         "Default": "true"
+        },
+        "MediaRefs": [
+         {
+          "Id": "257182196"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "845998113",
+         "Id": "3082395488",
+         "GUID": "{BAD5039C-F02E-45AF-80FC-A7D7DEC40343}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "455879938"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "845998113",
+         "Id": "702482391",
+         "GUID": "{E9CC7AC1-F352-48D0-9323-8915B825D195}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "1002405861"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "845998113",
+         "Id": "804823466",
+         "GUID": "{B1EAC8D4-D989-4809-9516-86D6EC6A4250}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "294983444"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "Id": "3529857139",
+      "Name": "Play_SE_InGame_Chat",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_SE\\Play_SE_InGame_Chat",
+      "GUID": "{14CDBBAB-FFB5-4D04-BB04-644DF40451F5}",
+      "DurationType": "OneShot",
+      "DurationMin": "1.0633334",
+      "DurationMax": "1.5",
+      "SwitchContainers": [
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "845998113",
+         "Id": "1160234136",
+         "GUID": "{907EE287-D2DF-47E3-9A3A-D9E6FCB7900C}",
+         "Default": "true"
+        },
+        "MediaRefs": [
+         {
+          "Id": "361493124"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "845998113",
+         "Id": "3082395488",
+         "GUID": "{BAD5039C-F02E-45AF-80FC-A7D7DEC40343}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "236706361"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "845998113",
+         "Id": "702482391",
+         "GUID": "{E9CC7AC1-F352-48D0-9323-8915B825D195}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "417066422"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "845998113",
+         "Id": "804823466",
+         "GUID": "{B1EAC8D4-D989-4809-9516-86D6EC6A4250}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "210778062"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "845998113",
+         "Id": "1160234136",
+         "GUID": "{907EE287-D2DF-47E3-9A3A-D9E6FCB7900C}",
+         "Default": "true"
+        },
+        "MediaRefs": [
+         {
+          "Id": "361493124"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "845998113",
+         "Id": "3082395488",
+         "GUID": "{BAD5039C-F02E-45AF-80FC-A7D7DEC40343}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "236706361"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "845998113",
+         "Id": "702482391",
+         "GUID": "{E9CC7AC1-F352-48D0-9323-8915B825D195}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "417066422"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "845998113",
+         "Id": "804823466",
+         "GUID": "{B1EAC8D4-D989-4809-9516-86D6EC6A4250}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "210778062"
+         }
+        ]
        }
       ]
      },
      {
       "Id": "1361527580",
       "Name": "Play_SE_InGame_SuperChat",
-      "ObjectPath": "\\Events\\Default Work Unit\\Play_SE_InGame_SuperChat",
-      "GUID": "{F8F0B67D-C6BA-4251-9E3F-6E515FE69EAD}",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_SE\\Play_SE_InGame_SuperChat",
+      "GUID": "{65165C2A-577E-442A-8F98-C4931D066B42}",
       "DurationType": "OneShot",
-      "DurationMin": "2.5726666",
-      "DurationMax": "2.5726666",
-      "MediaRefs": [
+      "DurationMin": "2.5",
+      "DurationMax": "3",
+      "SwitchContainers": [
        {
-        "Id": "968452513"
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "845998113",
+         "Id": "1160234136",
+         "GUID": "{907EE287-D2DF-47E3-9A3A-D9E6FCB7900C}",
+         "Default": "true"
+        },
+        "MediaRefs": [
+         {
+          "Id": "968452513"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "845998113",
+         "Id": "3082395488",
+         "GUID": "{BAD5039C-F02E-45AF-80FC-A7D7DEC40343}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "943645452"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "845998113",
+         "Id": "702482391",
+         "GUID": "{E9CC7AC1-F352-48D0-9323-8915B825D195}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "916631786"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "845998113",
+         "Id": "804823466",
+         "GUID": "{B1EAC8D4-D989-4809-9516-86D6EC6A4250}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "256969972"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "845998113",
+         "Id": "1160234136",
+         "GUID": "{907EE287-D2DF-47E3-9A3A-D9E6FCB7900C}",
+         "Default": "true"
+        },
+        "MediaRefs": [
+         {
+          "Id": "968452513"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "845998113",
+         "Id": "3082395488",
+         "GUID": "{BAD5039C-F02E-45AF-80FC-A7D7DEC40343}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "943645452"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "845998113",
+         "Id": "702482391",
+         "GUID": "{E9CC7AC1-F352-48D0-9323-8915B825D195}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "916631786"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "845998113",
+         "Id": "804823466",
+         "GUID": "{B1EAC8D4-D989-4809-9516-86D6EC6A4250}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "256969972"
+         }
+        ]
        }
       ]
      },
      {
       "Id": "1151792820",
       "Name": "Play_SE_Membership_Buy",
-      "ObjectPath": "\\Events\\Default Work Unit\\Play_SE_Membership_Buy",
-      "GUID": "{E7BBE280-5FF3-4ED9-8455-7DAB857D0360}",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_SE\\Play_SE_Membership_Buy",
+      "GUID": "{3B734A6E-D86F-490D-A9C4-EBF7265F2035}",
       "DurationType": "OneShot",
-      "DurationMin": "2.5726666",
-      "DurationMax": "2.5726666",
+      "DurationMin": "2.5",
+      "DurationMax": "3",
+      "SwitchContainers": [
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "845998113",
+         "Id": "1160234136",
+         "GUID": "{907EE287-D2DF-47E3-9A3A-D9E6FCB7900C}",
+         "Default": "true"
+        },
+        "MediaRefs": [
+         {
+          "Id": "1032628934"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "845998113",
+         "Id": "3082395488",
+         "GUID": "{BAD5039C-F02E-45AF-80FC-A7D7DEC40343}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "642758114"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "845998113",
+         "Id": "702482391",
+         "GUID": "{E9CC7AC1-F352-48D0-9323-8915B825D195}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "556349321"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "845998113",
+         "Id": "804823466",
+         "GUID": "{B1EAC8D4-D989-4809-9516-86D6EC6A4250}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "147601118"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "845998113",
+         "Id": "1160234136",
+         "GUID": "{907EE287-D2DF-47E3-9A3A-D9E6FCB7900C}",
+         "Default": "true"
+        },
+        "MediaRefs": [
+         {
+          "Id": "1032628934"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "845998113",
+         "Id": "3082395488",
+         "GUID": "{BAD5039C-F02E-45AF-80FC-A7D7DEC40343}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "642758114"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "845998113",
+         "Id": "702482391",
+         "GUID": "{E9CC7AC1-F352-48D0-9323-8915B825D195}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "556349321"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "845998113",
+         "Id": "804823466",
+         "GUID": "{B1EAC8D4-D989-4809-9516-86D6EC6A4250}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "147601118"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "Id": "2501608917",
+      "Name": "Play_SE_Shop_Tab",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_SE\\Play_SE_Shop_Tab",
+      "GUID": "{636F6680-476B-43B9-8826-C06014F92108}",
+      "DurationType": "OneShot",
+      "DurationMin": "1.2563334",
+      "DurationMax": "1.2563334",
       "MediaRefs": [
        {
-        "Id": "1032628934"
+        "Id": "529260724"
        }
       ]
      },
      {
       "Id": "4117880273",
       "Name": "Play_SE_UI__BuyCancel",
-      "ObjectPath": "\\Events\\Default Work Unit\\Play_SE_UI__BuyCancel",
-      "GUID": "{7637D7AA-D20D-4024-B988-B2035D0992DE}",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_SE\\Play_SE_UI__BuyCancel",
+      "GUID": "{00666B09-7A5F-49CE-94A6-459B70476F85}",
       "DurationType": "OneShot",
       "DurationMin": "2.5",
       "DurationMax": "2.5",
@@ -172,11 +1361,11 @@
      {
       "Id": "168694649",
       "Name": "Play_SE_UI_App_Tap",
-      "ObjectPath": "\\Events\\Default Work Unit\\Play_SE_UI_App_Tap",
-      "GUID": "{311580D4-63C2-4439-8584-AF6718B26FA5}",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_SE\\Play_SE_UI_App_Tap",
+      "GUID": "{53256143-3CA3-4693-9A2F-224C6C334CDD}",
       "DurationType": "OneShot",
-      "DurationMin": "1.2073333",
-      "DurationMax": "1.2073333",
+      "DurationMin": "1.2573333",
+      "DurationMax": "1.2573333",
       "MediaRefs": [
        {
         "Id": "226622669"
@@ -186,8 +1375,8 @@
      {
       "Id": "1260200520",
       "Name": "Play_SE_UI_Cancel",
-      "ObjectPath": "\\Events\\Default Work Unit\\Play_SE_UI_Cancel",
-      "GUID": "{3C149ABD-508B-483F-8683-3C9746754199}",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_SE\\Play_SE_UI_Cancel",
+      "GUID": "{699D4E90-36B9-41FD-B88F-CF9EF2507F17}",
       "DurationType": "OneShot",
       "DurationMin": "2.5",
       "DurationMax": "2.5",
@@ -198,13 +1387,55 @@
       ]
      },
      {
+      "Id": "2644222345",
+      "Name": "Play_SE_UI_Comment_Sort_Count1",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_SE\\Play_SE_UI_Comment_Sort_Count1",
+      "GUID": "{E8EB16C9-AA32-440B-9145-1A9C4D18A1D8}",
+      "DurationType": "OneShot",
+      "DurationMin": "2",
+      "DurationMax": "2",
+      "MediaRefs": [
+       {
+        "Id": "177201767"
+       }
+      ]
+     },
+     {
+      "Id": "2644222346",
+      "Name": "Play_SE_UI_Comment_Sort_Count2",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_SE\\Play_SE_UI_Comment_Sort_Count2",
+      "GUID": "{BA88AB09-DD00-4124-9FEE-6B0389B50FE9}",
+      "DurationType": "OneShot",
+      "DurationMin": "2",
+      "DurationMax": "2",
+      "MediaRefs": [
+       {
+        "Id": "377386755"
+       }
+      ]
+     },
+     {
+      "Id": "2644222347",
+      "Name": "Play_SE_UI_Comment_Sort_Count3",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_SE\\Play_SE_UI_Comment_Sort_Count3",
+      "GUID": "{8D21C7B2-9EA7-4850-9BB3-E83E976CEB64}",
+      "DurationType": "OneShot",
+      "DurationMin": "2",
+      "DurationMax": "2",
+      "MediaRefs": [
+       {
+        "Id": "412744677"
+       }
+      ]
+     },
+     {
       "Id": "1437232595",
       "Name": "Play_SE_UI_Comment_Sort_Fail",
-      "ObjectPath": "\\Events\\Default Work Unit\\Play_SE_UI_Comment_Sort_Fail",
-      "GUID": "{9CA19761-F254-4954-A766-D0228171FF70}",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_SE\\Play_SE_UI_Comment_Sort_Fail",
+      "GUID": "{586DFE43-B052-489B-A297-1C65B2EA434A}",
       "DurationType": "OneShot",
-      "DurationMin": "1.2073333",
-      "DurationMax": "1.2073333",
+      "DurationMin": "1.2573333",
+      "DurationMax": "1.2573333",
       "MediaRefs": [
        {
         "Id": "504822238"
@@ -214,11 +1445,11 @@
      {
       "Id": "3284458956",
       "Name": "Play_SE_UI_Comment_Sort_Success",
-      "ObjectPath": "\\Events\\Default Work Unit\\Play_SE_UI_Comment_Sort_Success",
-      "GUID": "{06A2155A-7480-451D-B29C-077E18ABD101}",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_SE\\Play_SE_UI_Comment_Sort_Success",
+      "GUID": "{CD6BC7F6-A4CC-403F-9B21-99465A460D49}",
       "DurationType": "OneShot",
-      "DurationMin": "2.5726666",
-      "DurationMax": "2.5726666",
+      "DurationMin": "1.5",
+      "DurationMax": "1.5",
       "MediaRefs": [
        {
         "Id": "373811146"
@@ -228,50 +1459,373 @@
      {
       "Id": "3341297941",
       "Name": "Play_SE_UI_Game_Start",
-      "ObjectPath": "\\Events\\Default Work Unit\\Play_SE_UI_Game_Start",
-      "GUID": "{136A144D-FC57-4ACC-9936-373DCA34B17A}",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_SE\\Play_SE_UI_Game_Start",
+      "GUID": "{106D9CD2-EB8C-4873-973B-81B41ECEBF6B}",
       "DurationType": "OneShot",
-      "DurationMin": "5.3033333",
-      "DurationMax": "5.3033333",
-      "MediaRefs": [
+      "DurationMin": "4.5",
+      "DurationMax": "5.159333",
+      "SwitchContainers": [
        {
-        "Id": "1063780524"
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "845998113",
+         "Id": "1160234136",
+         "GUID": "{907EE287-D2DF-47E3-9A3A-D9E6FCB7900C}",
+         "Default": "true"
+        },
+        "MediaRefs": [
+         {
+          "Id": "1063780524"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "845998113",
+         "Id": "3082395488",
+         "GUID": "{BAD5039C-F02E-45AF-80FC-A7D7DEC40343}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "585650251"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "845998113",
+         "Id": "702482391",
+         "GUID": "{E9CC7AC1-F352-48D0-9323-8915B825D195}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "39899899"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "845998113",
+         "Id": "804823466",
+         "GUID": "{B1EAC8D4-D989-4809-9516-86D6EC6A4250}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "810438898"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "845998113",
+         "Id": "1160234136",
+         "GUID": "{907EE287-D2DF-47E3-9A3A-D9E6FCB7900C}",
+         "Default": "true"
+        },
+        "MediaRefs": [
+         {
+          "Id": "1063780524"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "845998113",
+         "Id": "3082395488",
+         "GUID": "{BAD5039C-F02E-45AF-80FC-A7D7DEC40343}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "585650251"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "845998113",
+         "Id": "702482391",
+         "GUID": "{E9CC7AC1-F352-48D0-9323-8915B825D195}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "39899899"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "845998113",
+         "Id": "804823466",
+         "GUID": "{B1EAC8D4-D989-4809-9516-86D6EC6A4250}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "810438898"
+         }
+        ]
        }
       ]
      },
      {
       "Id": "329688140",
       "Name": "Play_SE_UI_heavy_OK",
-      "ObjectPath": "\\Events\\Default Work Unit\\Play_SE_UI_heavy_OK",
-      "GUID": "{8F11770F-C25C-4AFA-B6E7-D21E8371D2ED}",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_SE\\Play_SE_UI_heavy_OK",
+      "GUID": "{70642499-4B49-406C-8F54-7E82BE061245}",
       "DurationType": "OneShot",
-      "DurationMin": "2.5726666",
-      "DurationMax": "2.5726666",
-      "MediaRefs": [
+      "DurationMin": "2.5",
+      "DurationMax": "3",
+      "SwitchContainers": [
        {
-        "Id": "95939637"
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "845998113",
+         "Id": "1160234136",
+         "GUID": "{907EE287-D2DF-47E3-9A3A-D9E6FCB7900C}",
+         "Default": "true"
+        },
+        "MediaRefs": [
+         {
+          "Id": "95939637"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "845998113",
+         "Id": "3082395488",
+         "GUID": "{BAD5039C-F02E-45AF-80FC-A7D7DEC40343}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "268337993"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "845998113",
+         "Id": "702482391",
+         "GUID": "{E9CC7AC1-F352-48D0-9323-8915B825D195}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "810093639"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "845998113",
+         "Id": "804823466",
+         "GUID": "{B1EAC8D4-D989-4809-9516-86D6EC6A4250}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "988610197"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "845998113",
+         "Id": "1160234136",
+         "GUID": "{907EE287-D2DF-47E3-9A3A-D9E6FCB7900C}",
+         "Default": "true"
+        },
+        "MediaRefs": [
+         {
+          "Id": "95939637"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "845998113",
+         "Id": "3082395488",
+         "GUID": "{BAD5039C-F02E-45AF-80FC-A7D7DEC40343}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "268337993"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "845998113",
+         "Id": "702482391",
+         "GUID": "{E9CC7AC1-F352-48D0-9323-8915B825D195}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "810093639"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "845998113",
+         "Id": "804823466",
+         "GUID": "{B1EAC8D4-D989-4809-9516-86D6EC6A4250}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "988610197"
+         }
+        ]
        }
       ]
      },
      {
       "Id": "2216475119",
       "Name": "Play_SE_UI_light_OK",
-      "ObjectPath": "\\Events\\Default Work Unit\\Play_SE_UI_light_OK",
-      "GUID": "{1DD3F82D-E70D-47D8-8960-A913DC2B0BD8}",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_SE\\Play_SE_UI_light_OK",
+      "GUID": "{6AED4940-EBFA-4870-B69A-85450235F0F1}",
       "DurationType": "OneShot",
       "DurationMin": "1.5",
-      "DurationMax": "1.5",
+      "DurationMax": "2.4286666",
+      "SwitchContainers": [
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "845998113",
+         "Id": "1160234136",
+         "GUID": "{907EE287-D2DF-47E3-9A3A-D9E6FCB7900C}",
+         "Default": "true"
+        },
+        "MediaRefs": [
+         {
+          "Id": "343977037"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "845998113",
+         "Id": "3082395488",
+         "GUID": "{BAD5039C-F02E-45AF-80FC-A7D7DEC40343}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "230890480"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "845998113",
+         "Id": "702482391",
+         "GUID": "{E9CC7AC1-F352-48D0-9323-8915B825D195}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "666927495"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "845998113",
+         "Id": "804823466",
+         "GUID": "{B1EAC8D4-D989-4809-9516-86D6EC6A4250}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "708112012"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "845998113",
+         "Id": "1160234136",
+         "GUID": "{907EE287-D2DF-47E3-9A3A-D9E6FCB7900C}",
+         "Default": "true"
+        },
+        "MediaRefs": [
+         {
+          "Id": "343977037"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "845998113",
+         "Id": "3082395488",
+         "GUID": "{BAD5039C-F02E-45AF-80FC-A7D7DEC40343}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "230890480"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "845998113",
+         "Id": "702482391",
+         "GUID": "{E9CC7AC1-F352-48D0-9323-8915B825D195}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "666927495"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "845998113",
+         "Id": "804823466",
+         "GUID": "{B1EAC8D4-D989-4809-9516-86D6EC6A4250}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "708112012"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "Id": "2562197396",
+      "Name": "Play_SE_UI_Screen_Tap",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_SE\\Play_SE_UI_Screen_Tap",
+      "GUID": "{950645BD-45BA-480D-B03A-4E547B6D6AE2}",
+      "DurationType": "OneShot",
+      "DurationMin": "1.2573333",
+      "DurationMax": "1.2573333",
       "MediaRefs": [
        {
-        "Id": "343977037"
+        "Id": "946334255"
        }
       ]
      },
      {
       "Id": "2664541043",
       "Name": "Play_SE_UI_Shop_Buy",
-      "ObjectPath": "\\Events\\Default Work Unit\\Play_SE_UI_Shop_Buy",
-      "GUID": "{C2201490-CC8A-406A-99A2-63FC1AE3A861}",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_SE\\Play_SE_UI_Shop_Buy",
+      "GUID": "{5440FCC0-AB37-4DFF-9D94-87479FCA23C7}",
       "DurationType": "OneShot",
       "DurationMin": "2.5",
       "DurationMax": "2.5",
@@ -280,10 +1834,486 @@
         "Id": "234751331"
        }
       ]
+     },
+     {
+      "Id": "434917848",
+      "Name": "Play_SE_UI_StageStart",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_SE\\Play_SE_UI_StageStart",
+      "GUID": "{F07C0B47-3AFB-4AEE-A6F8-1117A0AF9ACF}",
+      "DurationType": "OneShot",
+      "DurationMin": "1.2573333",
+      "DurationMax": "1.2573333",
+      "MediaRefs": [
+       {
+        "Id": "98964831"
+       }
+      ]
+     },
+     {
+      "Id": "3756964913",
+      "Name": "Play_SE_UI_Tap",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_SE\\Play_SE_UI_Tap",
+      "GUID": "{8FE1CAEB-092C-4BA9-AA45-AAF7844239A7}",
+      "DurationType": "OneShot",
+      "DurationMin": "1.2573333",
+      "DurationMax": "1.2573333",
+      "MediaRefs": [
+       {
+        "Id": "203458899"
+       }
+      ]
+     },
+     {
+      "Id": "3495291992",
+      "Name": "Resume_Music_Dress_up",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music_Event\\Pause-Resume_Music\\Resume_Music_Dress_up",
+      "GUID": "{B320F09E-936B-4AB8-8F7A-16A34BDA42CF}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0",
+      "MediaRefs": [
+       {
+        "Id": "487963818"
+       }
+      ]
+     },
+     {
+      "Id": "3879594178",
+      "Name": "Resume_Music_Ending",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music_Event\\Pause-Resume_Music\\Resume_Music_Ending",
+      "GUID": "{7A8E7784-4073-4BF2-BB73-EF6330AEEB34}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0",
+      "MediaRefs": [
+       {
+        "Id": "335505970"
+       }
+      ]
+     },
+     {
+      "Id": "4252605674",
+      "Name": "Resume_Music_Ending_Bad",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music_Event\\Pause-Resume_Music\\Resume_Music_Ending_Bad",
+      "GUID": "{0FA661B8-DD6A-4BBF-99FD-B9B1BE56DE78}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0",
+      "MediaRefs": [
+       {
+        "Id": "923344494"
+       }
+      ]
+     },
+     {
+      "Id": "3138408189",
+      "Name": "Resume_Music_Ending_True",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music_Event\\Pause-Resume_Music\\Resume_Music_Ending_True",
+      "GUID": "{E0F095C6-B219-44A0-A43B-4021204EDEDC}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0",
+      "MediaRefs": [
+       {
+        "Id": "424495547"
+       }
+      ]
+     },
+     {
+      "Id": "1189013674",
+      "Name": "Resume_Music_Home",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music_Event\\Pause-Resume_Music\\Resume_Music_Home",
+      "GUID": "{6477E323-C62E-4390-9564-1474E90041CA}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0",
+      "MediaRefs": [
+       {
+        "Id": "148723661"
+       }
+      ]
+     },
+     {
+      "Id": "1059710860",
+      "Name": "Resume_Music_InGame",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music_Event\\Pause-Resume_Music\\Resume_Music_InGame",
+      "GUID": "{D0E30C5D-2A10-4724-A24E-7C5035F31718}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0",
+      "MediaRefs": [
+       {
+        "Id": "169580903"
+       },
+       {
+        "Id": "248145726"
+       },
+       {
+        "Id": "300365671"
+       },
+       {
+        "Id": "320378088"
+       },
+       {
+        "Id": "663247200"
+       },
+       {
+        "Id": "786205999"
+       },
+       {
+        "Id": "831471060"
+       }
+      ]
+     },
+     {
+      "Id": "1593343107",
+      "Name": "Resume_Music_Shop",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music_Event\\Pause-Resume_Music\\Resume_Music_Shop",
+      "GUID": "{3B99F542-A6B5-4FA6-BDF3-6DEF67994C99}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0",
+      "MediaRefs": [
+       {
+        "Id": "744591510"
+       }
+      ]
+     },
+     {
+      "Id": "3025838403",
+      "Name": "Resume_Music_Title",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music_Event\\Pause-Resume_Music\\Resume_Music_Title",
+      "GUID": "{90B63467-AE19-4581-BECA-25614B4E4E6A}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0",
+      "MediaRefs": [
+       {
+        "Id": "88081043"
+       }
+      ]
+     },
+     {
+      "Id": "1349091839",
+      "Name": "Stop_Music_Dress_up",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music_Event\\Stop_Music\\Stop_Music_Dress_up",
+      "GUID": "{8D442237-3A76-43E2-9526-C8F8D17A73E4}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0",
+      "MediaRefs": [
+       {
+        "Id": "487963818"
+       }
+      ]
+     },
+     {
+      "Id": "4186588453",
+      "Name": "Stop_Music_Ending",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music_Event\\Stop_Music\\Stop_Music_Ending",
+      "GUID": "{424832D3-9417-4C91-B7DB-35ADDC7AB9CC}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0",
+      "MediaRefs": [
+       {
+        "Id": "335505970"
+       }
+      ]
+     },
+     {
+      "Id": "3567221729",
+      "Name": "Stop_Music_Ending_Bad",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music_Event\\Stop_Music\\Stop_Music_Ending_Bad",
+      "GUID": "{76C47CF0-AB7B-40EB-9633-0DA76DD6AA83}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0",
+      "MediaRefs": [
+       {
+        "Id": "923344494"
+       }
+      ]
+     },
+     {
+      "Id": "1684014280",
+      "Name": "Stop_Music_Ending_True",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music_Event\\Stop_Music\\Stop_Music_Ending_True",
+      "GUID": "{8E2AFDDD-8289-4DD7-B649-D768BCEEBBE8}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0",
+      "MediaRefs": [
+       {
+        "Id": "424495547"
+       }
+      ]
+     },
+     {
+      "Id": "1831996345",
+      "Name": "Stop_Music_Home",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music_Event\\Stop_Music\\Stop_Music_Home",
+      "GUID": "{B23F0D57-2EAE-4594-AD8F-85835B2B8E3D}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0",
+      "MediaRefs": [
+       {
+        "Id": "148723661"
+       }
+      ]
+     },
+     {
+      "Id": "555622955",
+      "Name": "Stop_Music_InGame",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music_Event\\Stop_Music\\Stop_Music_InGame",
+      "GUID": "{DED5B3DA-0A79-4598-ACD2-AF63B04B7B0C}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0",
+      "MediaRefs": [
+       {
+        "Id": "169580903"
+       },
+       {
+        "Id": "248145726"
+       },
+       {
+        "Id": "300365671"
+       },
+       {
+        "Id": "320378088"
+       },
+       {
+        "Id": "663247200"
+       },
+       {
+        "Id": "786205999"
+       },
+       {
+        "Id": "831471060"
+       }
+      ]
+     },
+     {
+      "Id": "2750332596",
+      "Name": "Stop_Music_InGame_Pause",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music_Event\\Stop_Music\\Stop_Music_InGame_Pause",
+      "GUID": "{C385DE10-EAD0-4482-A462-64F431E8A2BA}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0",
+      "SwitchContainers": [
+       {
+        "SwitchValue": {
+         "GroupType": "State",
+         "GroupId": "2678566748",
+         "Id": "936729722",
+         "GUID": "{35301A51-2DF4-4205-86F7-840FC10E7420}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "320378088"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "State",
+         "GroupId": "2678566748",
+         "Id": "936729721",
+         "GUID": "{A68271C5-FBA9-4095-A075-0CB58B293290}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "831471060"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "State",
+         "GroupId": "2678566748",
+         "Id": "2718306738",
+         "GUID": "{EB7A1C30-2B24-4C26-B65E-B0E04E3C8A03}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "663247200"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "State",
+         "GroupId": "2678566748",
+         "Id": "2667973881",
+         "GUID": "{4FDD3A66-2FC1-4544-9A48-5C71991DE12D}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "663247200"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "State",
+         "GroupId": "2678566748",
+         "Id": "1654524390",
+         "GUID": "{629B0D09-CA84-467A-888B-D058862951D5}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "663247200"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "Id": "1219482855",
+      "Name": "Stop_Music_InGame_Resume",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music_Event\\Stop_Music\\Stop_Music_InGame_Resume",
+      "GUID": "{33EB7283-9DD8-4D42-A54D-FAEB36029B34}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0",
+      "MediaRefs": [
+       {
+        "Id": "248145726"
+       }
+      ]
+     },
+     {
+      "Id": "3951622848",
+      "Name": "Stop_Music_Shop",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music_Event\\Stop_Music\\Stop_Music_Shop",
+      "GUID": "{55C43DF4-1E4A-4040-8C90-3152A2C680BB}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0",
+      "MediaRefs": [
+       {
+        "Id": "744591510"
+       }
+      ]
+     },
+     {
+      "Id": "3717731566",
+      "Name": "Stop_Music_Title",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music_Event\\Stop_Music\\Stop_Music_Title",
+      "GUID": "{41AD28D6-6EF2-42CB-9932-6A89607C4228}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0",
+      "MediaRefs": [
+       {
+        "Id": "88081043"
+       }
+      ]
+     }
+    ],
+    "StateGroups": [
+     {
+      "Id": "2678566748",
+      "Name": "InGame_State",
+      "ObjectPath": "\\States\\Default Work Unit\\InGame_State",
+      "GUID": "{5A197A56-5A48-4CE8-A944-9A5D354BB15E}",
+      "States": [
+       {
+        "Id": "748895195",
+        "Name": "None",
+        "ObjectPath": "\\States\\Default Work Unit\\InGame_State\\None",
+        "GUID": "{447BF343-0A20-48EB-9A38-175126E79388}"
+       },
+       {
+        "Id": "936729721",
+        "Name": "Stage2",
+        "ObjectPath": "\\States\\Default Work Unit\\InGame_State\\Stage2",
+        "GUID": "{A68271C5-FBA9-4095-A075-0CB58B293290}"
+       },
+       {
+        "Id": "936729722",
+        "Name": "Stage1",
+        "ObjectPath": "\\States\\Default Work Unit\\InGame_State\\Stage1",
+        "GUID": "{35301A51-2DF4-4205-86F7-840FC10E7420}"
+       },
+       {
+        "Id": "1654524390",
+        "Name": "Stage3_Sequence_Normal",
+        "ObjectPath": "\\States\\Default Work Unit\\InGame_State\\Stage3_Sequence_Normal",
+        "GUID": "{629B0D09-CA84-467A-888B-D058862951D5}"
+       },
+       {
+        "Id": "2667973881",
+        "Name": "Stage3_Sequence_60",
+        "ObjectPath": "\\States\\Default Work Unit\\InGame_State\\Stage3_Sequence_60",
+        "GUID": "{4FDD3A66-2FC1-4544-9A48-5C71991DE12D}"
+       },
+       {
+        "Id": "2718306738",
+        "Name": "Stage3_Sequence_30",
+        "ObjectPath": "\\States\\Default Work Unit\\InGame_State\\Stage3_Sequence_30",
+        "GUID": "{EB7A1C30-2B24-4C26-B65E-B0E04E3C8A03}"
+       }
+      ]
+     }
+    ],
+    "SwitchGroups": [
+     {
+      "Id": "845998113",
+      "Name": "UI_Style",
+      "ObjectPath": "\\Switches\\Default Work Unit\\UI_Style",
+      "GUID": "{27B514A4-9B88-4924-9F04-3152157FF125}",
+      "Switches": [
+       {
+        "Id": "702482391",
+        "Name": "Game",
+        "ObjectPath": "\\Switches\\Default Work Unit\\UI_Style\\Game",
+        "GUID": "{E9CC7AC1-F352-48D0-9323-8915B825D195}"
+       },
+       {
+        "Id": "804823466",
+        "Name": "Song",
+        "ObjectPath": "\\Switches\\Default Work Unit\\UI_Style\\Song",
+        "GUID": "{B1EAC8D4-D989-4809-9516-86D6EC6A4250}"
+       },
+       {
+        "Id": "1160234136",
+        "Name": "Normal",
+        "ObjectPath": "\\Switches\\Default Work Unit\\UI_Style\\Normal",
+        "GUID": "{907EE287-D2DF-47E3-9A3A-D9E6FCB7900C}"
+       },
+       {
+        "Id": "3082395488",
+        "Name": "ASMR",
+        "ObjectPath": "\\Switches\\Default Work Unit\\UI_Style\\ASMR",
+        "GUID": "{BAD5039C-F02E-45AF-80FC-A7D7DEC40343}"
+       }
+      ]
      }
     ]
    }
   ],
-  "FileHash": "{E8F9D018-42B1-50E5-4A26-89AFC7091CC6}"
+  "FileHash": "{005B40AC-F9BB-6836-B3D5-CCDFDE32940A}"
  }
 }

@@ -1,0 +1,1690 @@
+fileFormatVersion: 2
+guid: cb80eba2172b0f649bdafed362fd384e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6324102069262563849
+    second: effect_superchat_3_00013_0
+  - first:
+      213: 2847393497250557159
+    second: effect_superchat_3_00013_1
+  - first:
+      213: 8250252709550572243
+    second: effect_superchat_3_00013_2
+  - first:
+      213: 5503307753063577460
+    second: effect_superchat_3_00013_3
+  - first:
+      213: 2629784009206352445
+    second: effect_superchat_3_00013_4
+  - first:
+      213: 833037184814912652
+    second: effect_superchat_3_00013_5
+  - first:
+      213: -7010346753917355108
+    second: effect_superchat_3_00013_6
+  - first:
+      213: -1689682143172367106
+    second: effect_superchat_3_00013_7
+  - first:
+      213: 1624653327027424219
+    second: effect_superchat_3_00013_8
+  - first:
+      213: -6517308176692145092
+    second: effect_superchat_3_00013_9
+  - first:
+      213: 4473387949747482080
+    second: effect_superchat_3_00013_10
+  - first:
+      213: -6115898816022766033
+    second: effect_superchat_3_00013_11
+  - first:
+      213: 7870494155370314400
+    second: effect_superchat_3_00013_12
+  - first:
+      213: -8312227875506459714
+    second: effect_superchat_3_00013_13
+  - first:
+      213: -8923640255167091110
+    second: effect_superchat_3_00013_14
+  - first:
+      213: 3971112797717430051
+    second: effect_superchat_3_00013_15
+  - first:
+      213: -8410972581215711673
+    second: effect_superchat_3_00013_16
+  - first:
+      213: 8635016649064978339
+    second: effect_superchat_3_00013_17
+  - first:
+      213: -6699991691338431118
+    second: effect_superchat_3_00013_18
+  - first:
+      213: 6210854474806815663
+    second: effect_superchat_3_00013_19
+  - first:
+      213: -3988007918011239072
+    second: effect_superchat_3_00013_20
+  - first:
+      213: -4145024308311288511
+    second: effect_superchat_3_00013_21
+  - first:
+      213: -2114867052642677197
+    second: effect_superchat_3_00013_22
+  - first:
+      213: -3162822971052424442
+    second: effect_superchat_3_00013_23
+  - first:
+      213: -4910591639790279746
+    second: effect_superchat_3_00013_24
+  - first:
+      213: -2179177362976742081
+    second: effect_superchat_3_00013_25
+  - first:
+      213: -2042061908608488225
+    second: effect_superchat_3_00013_26
+  - first:
+      213: 8927745642652856056
+    second: effect_superchat_3_00013_27
+  - first:
+      213: -6026951823346345262
+    second: effect_superchat_3_00013_28
+  - first:
+      213: 4603723331428109324
+    second: effect_superchat_3_00013_29
+  - first:
+      213: -9096780835636743989
+    second: effect_superchat_3_00013_30
+  - first:
+      213: 1084728580263479402
+    second: effect_superchat_3_00013_31
+  - first:
+      213: 5889569343675197266
+    second: effect_superchat_3_00013_32
+  - first:
+      213: -4061258249874898520
+    second: effect_superchat_3_00013_33
+  - first:
+      213: 2425747969515178633
+    second: effect_superchat_3_00013_34
+  - first:
+      213: -6512282178688518474
+    second: effect_superchat_3_00013_35
+  - first:
+      213: 1501647289687658438
+    second: effect_superchat_3_00013_36
+  - first:
+      213: 8526168590807934188
+    second: effect_superchat_3_00013_37
+  - first:
+      213: 8373350298439717657
+    second: effect_superchat_3_00013_38
+  - first:
+      213: -4246936010467083975
+    second: effect_superchat_3_00013_39
+  - first:
+      213: -1793353283913911396
+    second: effect_superchat_3_00013_40
+  - first:
+      213: 5220284987976128721
+    second: effect_superchat_3_00013_41
+  - first:
+      213: -4419205147872821393
+    second: effect_superchat_3_00013_42
+  - first:
+      213: -5737491008439282423
+    second: effect_superchat_3_00013_43
+  - first:
+      213: -2365506752604863591
+    second: effect_superchat_3_00013_44
+  - first:
+      213: 6099854134279764230
+    second: effect_superchat_3_00013_45
+  - first:
+      213: 8185172035818854339
+    second: effect_superchat_3_00013_46
+  - first:
+      213: 8806863941436589374
+    second: effect_superchat_3_00013_47
+  - first:
+      213: -8416665266100500907
+    second: effect_superchat_3_00013_48
+  - first:
+      213: 851152140748627936
+    second: effect_superchat_3_00013_49
+  - first:
+      213: 8624919426564173334
+    second: effect_superchat_3_00013_50
+  - first:
+      213: 851552832206775590
+    second: effect_superchat_3_00013_51
+  - first:
+      213: 3425004131695287449
+    second: effect_superchat_3_00013_52
+  - first:
+      213: 6499852433595065208
+    second: effect_superchat_3_00013_53
+  - first:
+      213: 6592445914282836586
+    second: effect_superchat_3_00013_54
+  - first:
+      213: -2152961401861311124
+    second: effect_superchat_3_00013_55
+  - first:
+      213: 6497669897184976328
+    second: effect_superchat_3_00013_56
+  - first:
+      213: -3972480836253049482
+    second: effect_superchat_3_00013_57
+  - first:
+      213: 8865924890953089659
+    second: effect_superchat_3_00013_58
+  - first:
+      213: 218314184586796023
+    second: effect_superchat_3_00013_59
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: effect_superchat_3_00013_0
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 802
+        width: 27
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f5ca4eaca64c38a0800000000000000
+      internalID: -6324102069262563849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_superchat_3_00013_1
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 780
+        width: 26
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ec6063bc49f38720800000000000000
+      internalID: 2847393497250557159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_superchat_3_00013_2
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 745
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d247fba029ce7270800000000000000
+      internalID: 8250252709550572243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_superchat_3_00013_3
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 717
+        width: 46
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 477f10f5e3daf5c40800000000000000
+      internalID: 5503307753063577460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_superchat_3_00013_4
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 728
+        width: 26
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3a4fb88f9ede7420800000000000000
+      internalID: 2629784009206352445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_superchat_3_00013_5
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 747
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c84959de7ea8f8b00800000000000000
+      internalID: 833037184814912652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_superchat_3_00013_6
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 702
+        width: 24
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9b717c05ce36be90800000000000000
+      internalID: -7010346753917355108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_superchat_3_00013_7
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 699
+        width: 29
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efce3e80b0b0d88e0800000000000000
+      internalID: -1689682143172367106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_superchat_3_00013_8
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 677
+        width: 35
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdb40a8d79deb8610800000000000000
+      internalID: 1624653327027424219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_superchat_3_00013_9
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 698
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3414845ebedd85a0800000000000000
+      internalID: -6517308176692145092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_superchat_3_00013_10
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 613
+        width: 48
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ed2637a3aaa41e30800000000000000
+      internalID: 4473387949747482080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_superchat_3_00013_11
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 662
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2e1bb42e66ff1ba0800000000000000
+      internalID: -6115898816022766033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_superchat_3_00013_12
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 652
+        width: 32
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0aab2a11cbc993d60800000000000000
+      internalID: 7870494155370314400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_superchat_3_00013_13
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 619
+        width: 62
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebb665c89c805ac80800000000000000
+      internalID: -8312227875506459714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_superchat_3_00013_14
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 652
+        width: 23
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5ea367a77cd82480800000000000000
+      internalID: -8923640255167091110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_superchat_3_00013_15
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 611
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32f74f6bc0a3c1730800000000000000
+      internalID: 3971112797717430051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_superchat_3_00013_16
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 616
+        width: 26
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74e46192009364b80800000000000000
+      internalID: -8410972581215711673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_superchat_3_00013_17
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 593
+        width: 89
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a71a1d54edb5d770800000000000000
+      internalID: 8635016649064978339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_superchat_3_00013_18
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 584
+        width: 24
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27544b70e09d403a0800000000000000
+      internalID: -6699991691338431118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_superchat_3_00013_19
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 566
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fab61820d33613650800000000000000
+      internalID: 6210854474806815663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_superchat_3_00013_20
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 544
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 065be7d8defb7a8c0800000000000000
+      internalID: -3988007918011239072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_superchat_3_00013_21
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 520
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1451fb55a5ae976c0800000000000000
+      internalID: -4145024308311288511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_superchat_3_00013_22
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 546
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33e4e04ee9b76a2e0800000000000000
+      internalID: -2114867052642677197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_superchat_3_00013_23
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 527
+        width: 8
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60389f2e3456b14d0800000000000000
+      internalID: -3162822971052424442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_superchat_3_00013_24
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 497
+        width: 106
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb32c49cbe21adbb0800000000000000
+      internalID: -4910591639790279746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_superchat_3_00013_25
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 482
+        width: 64
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f35e231fbb102c1e0800000000000000
+      internalID: -2179177362976742081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_superchat_3_00013_26
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 516
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdce800738329a3e0800000000000000
+      internalID: -2042061908608488225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_superchat_3_00013_27
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 510
+        width: 48
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fe6d5b5c59b5eb70800000000000000
+      internalID: 8927745642652856056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_superchat_3_00013_28
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 519
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2da5c03bf37fb5ca0800000000000000
+      internalID: -6026951823346345262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_superchat_3_00013_29
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 517
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0c43f57af5b3ef30800000000000000
+      internalID: 4603723331428109324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_superchat_3_00013_30
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 445
+        width: 44
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc07a4cd60eb1c180800000000000000
+      internalID: -9096780835636743989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_superchat_3_00013_31
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 481
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a68815885eabd0f00800000000000000
+      internalID: 1084728580263479402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_superchat_3_00013_32
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 469
+        width: 42
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2576ac12d14fbb150800000000000000
+      internalID: 5889569343675197266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_superchat_3_00013_33
+      rect:
+        serializedVersion: 2
+        x: 759
+        y: 482
+        width: 30
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a10513a32383a7c0800000000000000
+      internalID: -4061258249874898520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_superchat_3_00013_34
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 443
+        width: 16
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98ac3951decf9a120800000000000000
+      internalID: 2425747969515178633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_superchat_3_00013_35
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 450
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b6f92eacd9bf95a0800000000000000
+      internalID: -6512282178688518474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_superchat_3_00013_36
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 426
+        width: 37
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cfc2cff04ce6d410800000000000000
+      internalID: 1501647289687658438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_superchat_3_00013_37
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 432
+        width: 69
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce42336e829035670800000000000000
+      internalID: 8526168590807934188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_superchat_3_00013_38
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 371
+        width: 37
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91319668bbd143470800000000000000
+      internalID: 8373350298439717657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_superchat_3_00013_39
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 403
+        width: 70
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9397b40233adf05c0800000000000000
+      internalID: -4246936010467083975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_superchat_3_00013_40
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 361
+        width: 62
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c93f78b90babc17e0800000000000000
+      internalID: -1793353283913911396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_superchat_3_00013_41
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 366
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d81f9ec98d227840800000000000000
+      internalID: 5220284987976128721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_superchat_3_00013_42
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 393
+        width: 31
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6f767bf454dba2c0800000000000000
+      internalID: -4419205147872821393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_superchat_3_00013_43
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 354
+        width: 56
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9059afb83565060b0800000000000000
+      internalID: -5737491008439282423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_superchat_3_00013_44
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 372
+        width: 48
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 993033934280c2fd0800000000000000
+      internalID: -2365506752604863591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_superchat_3_00013_45
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 355
+        width: 28
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6097177440907a450800000000000000
+      internalID: 6099854134279764230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_superchat_3_00013_46
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 335
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c791748992979170800000000000000
+      internalID: 8185172035818854339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_superchat_3_00013_47
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 330
+        width: 31
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e35468e0814483a70800000000000000
+      internalID: 8806863941436589374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_superchat_3_00013_48
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 340
+        width: 36
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55606bca88ff13b80800000000000000
+      internalID: -8416665266100500907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_superchat_3_00013_49
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 325
+        width: 29
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ef9227cc56efcb00800000000000000
+      internalID: 851152140748627936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_superchat_3_00013_50
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 294
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61e29bc858ed1b770800000000000000
+      internalID: 8624919426564173334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_superchat_3_00013_51
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 306
+        width: 21
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 625a9270ac251db00800000000000000
+      internalID: 851552832206775590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_superchat_3_00013_52
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 295
+        width: 27
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99c51ff7c1f088f20800000000000000
+      internalID: 3425004131695287449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_superchat_3_00013_53
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 276
+        width: 15
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87364e4c95d143a50800000000000000
+      internalID: 6499852433595065208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_superchat_3_00013_54
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 250
+        width: 48
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a62cdc971a21d7b50800000000000000
+      internalID: 6592445914282836586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_superchat_3_00013_55
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 246
+        width: 22
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c65fdea03052f12e0800000000000000
+      internalID: -2152961401861311124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_superchat_3_00013_56
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 213
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cd9579685c5c2a50800000000000000
+      internalID: 6497669897184976328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_superchat_3_00013_57
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 232
+        width: 30
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67d171ef9b9eed8c0800000000000000
+      internalID: -3972480836253049482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_superchat_3_00013_58
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 185
+        width: 49
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b728d82f6b71a0b70800000000000000
+      internalID: 8865924890953089659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_superchat_3_00013_59
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 141
+        width: 27
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fb99bd189b970300800000000000000
+      internalID: 218314184586796023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      effect_superchat_3_00013_0: -6324102069262563849
+      effect_superchat_3_00013_1: 2847393497250557159
+      effect_superchat_3_00013_10: 4473387949747482080
+      effect_superchat_3_00013_11: -6115898816022766033
+      effect_superchat_3_00013_12: 7870494155370314400
+      effect_superchat_3_00013_13: -8312227875506459714
+      effect_superchat_3_00013_14: -8923640255167091110
+      effect_superchat_3_00013_15: 3971112797717430051
+      effect_superchat_3_00013_16: -8410972581215711673
+      effect_superchat_3_00013_17: 8635016649064978339
+      effect_superchat_3_00013_18: -6699991691338431118
+      effect_superchat_3_00013_19: 6210854474806815663
+      effect_superchat_3_00013_2: 8250252709550572243
+      effect_superchat_3_00013_20: -3988007918011239072
+      effect_superchat_3_00013_21: -4145024308311288511
+      effect_superchat_3_00013_22: -2114867052642677197
+      effect_superchat_3_00013_23: -3162822971052424442
+      effect_superchat_3_00013_24: -4910591639790279746
+      effect_superchat_3_00013_25: -2179177362976742081
+      effect_superchat_3_00013_26: -2042061908608488225
+      effect_superchat_3_00013_27: 8927745642652856056
+      effect_superchat_3_00013_28: -6026951823346345262
+      effect_superchat_3_00013_29: 4603723331428109324
+      effect_superchat_3_00013_3: 5503307753063577460
+      effect_superchat_3_00013_30: -9096780835636743989
+      effect_superchat_3_00013_31: 1084728580263479402
+      effect_superchat_3_00013_32: 5889569343675197266
+      effect_superchat_3_00013_33: -4061258249874898520
+      effect_superchat_3_00013_34: 2425747969515178633
+      effect_superchat_3_00013_35: -6512282178688518474
+      effect_superchat_3_00013_36: 1501647289687658438
+      effect_superchat_3_00013_37: 8526168590807934188
+      effect_superchat_3_00013_38: 8373350298439717657
+      effect_superchat_3_00013_39: -4246936010467083975
+      effect_superchat_3_00013_4: 2629784009206352445
+      effect_superchat_3_00013_40: -1793353283913911396
+      effect_superchat_3_00013_41: 5220284987976128721
+      effect_superchat_3_00013_42: -4419205147872821393
+      effect_superchat_3_00013_43: -5737491008439282423
+      effect_superchat_3_00013_44: -2365506752604863591
+      effect_superchat_3_00013_45: 6099854134279764230
+      effect_superchat_3_00013_46: 8185172035818854339
+      effect_superchat_3_00013_47: 8806863941436589374
+      effect_superchat_3_00013_48: -8416665266100500907
+      effect_superchat_3_00013_49: 851152140748627936
+      effect_superchat_3_00013_5: 833037184814912652
+      effect_superchat_3_00013_50: 8624919426564173334
+      effect_superchat_3_00013_51: 851552832206775590
+      effect_superchat_3_00013_52: 3425004131695287449
+      effect_superchat_3_00013_53: 6499852433595065208
+      effect_superchat_3_00013_54: 6592445914282836586
+      effect_superchat_3_00013_55: -2152961401861311124
+      effect_superchat_3_00013_56: 6497669897184976328
+      effect_superchat_3_00013_57: -3972480836253049482
+      effect_superchat_3_00013_58: 8865924890953089659
+      effect_superchat_3_00013_59: 218314184586796023
+      effect_superchat_3_00013_6: -7010346753917355108
+      effect_superchat_3_00013_7: -1689682143172367106
+      effect_superchat_3_00013_8: 1624653327027424219
+      effect_superchat_3_00013_9: -6517308176692145092
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
