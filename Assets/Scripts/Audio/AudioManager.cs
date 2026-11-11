@@ -24,6 +24,8 @@ public class AudioManager : MonoBehaviour
     public float BGMVolume { get; private set; } = 1f;
     public float SEVolume { get; private set; } = 1f;
 
+    //スライダー最小の時の音量
+    private const float MinDb = -60f;
     void Awake()
     {
          Debug.Log("AudioManager Awake 実行");   
@@ -144,7 +146,14 @@ public class AudioManager : MonoBehaviour
     //インスペクターで設定するスライドの値をｄＢに変換 
     private static float ToDb(float linear)
     {
-        return Mathf.Log10(Mathf.Clamp(linear, 0.0001f, 1f)) * 20f;
+        if(linear <= 0.0001f)
+        {
+            return -80f; //最小値
+        }
+
+        float t = Mathf.Clamp01(linear);
+
+        return Mathf.Lerp(MinDb, 0f, t*t);
     }
 
 }

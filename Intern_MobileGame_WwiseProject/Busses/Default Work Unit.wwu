@@ -34,6 +34,11 @@
 																<Flags>5</Flags>
 															</Point>
 															<Point>
+																<XPos>-79</XPos>
+																<YPos>-79</YPos>
+																<Flags>0</Flags>
+															</Point>
+															<Point>
 																<XPos>0</XPos>
 																<YPos>0</YPos>
 																<Flags>37</Flags>
@@ -69,6 +74,11 @@
 																<XPos>-80</XPos>
 																<YPos>-200</YPos>
 																<Flags>5</Flags>
+															</Point>
+															<Point>
+																<XPos>-79</XPos>
+																<YPos>-79</YPos>
+																<Flags>0</Flags>
 															</Point>
 															<Point>
 																<XPos>0</XPos>
