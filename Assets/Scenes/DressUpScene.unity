@@ -1472,6 +1472,7 @@ MonoBehaviour:
   - {fileID: 1064404242}
   - {fileID: 64757390}
   selectedScale: 1.2
+  fullScreenButton: {fileID: 1260061287}
   steamScreen: {fileID: 1305583083}
   characterPanel: {fileID: 630715436}
   steamPanel: {fileID: 738672573}

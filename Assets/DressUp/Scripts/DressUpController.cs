@@ -11,6 +11,7 @@ public class DressUpController : MonoBehaviour
     [SerializeField] ClothListView equippedList;
     [SerializeField] RectTransform[] tabButtons;
     [SerializeField] float selectedScale = 1.2f;
+    [SerializeField] GameObject fullScreenButton;
 
     //îzêMâÊñ íÖÇπë÷Ç¶
     [SerializeField] SteamScreenView steamScreen;
@@ -147,6 +148,11 @@ public class DressUpController : MonoBehaviour
         {
             LayoutRebuilder.ForceRebuildLayoutImmediate(equippedScroll.content);
             equippedScroll.verticalNormalizedPosition = 1f;
+        }
+
+        if(fullScreenButton != null)
+        {
+            fullScreenButton.SetActive(!isStreamMode);
         }
     }
 
