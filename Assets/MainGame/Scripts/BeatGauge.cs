@@ -24,6 +24,8 @@ public class BeatGauge : MonoBehaviour
 
     [SerializeField] BeatClock clock;               // 空なら、シーンから自動で探す
     [SerializeField] float missAfterSeconds = 0.30f; // 満タンから、この秒数を過ぎたら放置扱い(判定の上々の幅と同じ)
+    [SerializeField] bool missAfterMatchesStep = true;   // ON: 放置扱いまでの秒数を、矢印1本が進む間隔と同じにする(上の秒数は使わない)
+    [SerializeField] float minMissAfterSeconds = 0.42f;  // ON のとき、これより短くはしない(判定の「遅い側」の幅 = 上々 + ずれ)
 
     [Header("試すとき用(Wave の部品ができるまで)")]
     [SerializeField] int testLengthBeats = 0;       // 0 以外なら、付いたらすぐ、この長さで始める(0 なら何もしない)
@@ -156,12 +158,22 @@ public class BeatGauge : MonoBehaviour
 
         if (litCount >= length && state == GaugeState.Charging) state = GaugeState.Filled;
 
-        if (state == GaugeState.Filled && SignedErrorSeconds > missAfterSeconds)
+        if (state == GaugeState.Filled && SignedErrorSeconds > MissAfter())
         {
             state = GaugeState.Missed;
             restartAt = Time.unscaledTime + 1.0f;
             if (Missed != null) Missed();
         }
+    }
+
+    // 満タンから放置扱いになるまでの秒数
+    float MissAfter()
+    {
+        if (!missAfterMatchesStep) return missAfterSeconds;
+        if (clock == null) return missAfterSeconds;
+
+        float stepSeconds = stepBeats * clock.BeatSeconds;   // 矢印1本が進む秒数
+        return Mathf.Max(stepSeconds, minMissAfterSeconds);
     }
 
     // 試すときだけ、灰色になって少し待ったら、また始める
