@@ -2701,6 +2701,10 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3916368155844534805, guid: 0d01ac0cb3502d044b195a9c51f98a3d, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 320
+      objectReference: {fileID: 0}
+    - target: {fileID: 3916368155844534805, guid: 0d01ac0cb3502d044b195a9c51f98a3d, type: 3}
       propertyPath: m_AnchoredPosition.y
       value: -926
       objectReference: {fileID: 0}
@@ -4509,7 +4513,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4704168741318915281, guid: 410b8d1faa8e38343860b0665fe9ebb9, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -110
+      value: -320
       objectReference: {fileID: 0}
     - target: {fileID: 4704168741318915281, guid: 410b8d1faa8e38343860b0665fe9ebb9, type: 3}
       propertyPath: m_AnchoredPosition.y
@@ -6225,6 +6229,7 @@ GameObject:
   - component: {fileID: 906416677}
   - component: {fileID: 906416680}
   - component: {fileID: 906416681}
+  - component: {fileID: 906416682}
   m_Layer: 5
   m_Name: Count-
   m_TagString: Untagged
@@ -6276,7 +6281,7 @@ MonoBehaviour:
     m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
     m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
     m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_DisabledColor: {r: 0.74509805, g: 0.74509805, b: 0.74509805, a: 0.6666667}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
@@ -6406,6 +6411,19 @@ MonoBehaviour:
             m_StringArgument: 
             m_BoolArgument: 0
           m_CallState: 2
+--- !u!114 &906416682
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 906416675}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5a384bf2a3ffa4140959022038ecc005, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonAddMinus
+  itemDisplayManager: {fileID: 1243403409}
 --- !u!224 &908647273 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 4704168741318915281, guid: 410b8d1faa8e38343860b0665fe9ebb9, type: 3}
@@ -7641,7 +7659,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4243566373411263424, guid: af88e287512281a429ff69527759df34, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 110
+      value: -110
       objectReference: {fileID: 0}
     - target: {fileID: 4243566373411263424, guid: af88e287512281a429ff69527759df34, type: 3}
       propertyPath: m_AnchoredPosition.y
@@ -9948,6 +9966,7 @@ GameObject:
   - component: {fileID: 1471702466}
   - component: {fileID: 1471702469}
   - component: {fileID: 1471702470}
+  - component: {fileID: 1471702471}
   m_Layer: 5
   m_Name: Count+
   m_TagString: Untagged
@@ -9999,7 +10018,7 @@ MonoBehaviour:
     m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
     m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
     m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_DisabledColor: {r: 0.74509805, g: 0.74509805, b: 0.74509805, a: 0.6666667}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
@@ -10129,6 +10148,19 @@ MonoBehaviour:
             m_StringArgument: 
             m_BoolArgument: 0
           m_CallState: 2
+--- !u!114 &1471702471
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1471702464}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5a384bf2a3ffa4140959022038ecc005, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonAddMinus
+  itemDisplayManager: {fileID: 1243403409}
 --- !u!1 &1474889616
 GameObject:
   m_ObjectHideFlags: 0
@@ -11050,7 +11082,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &1596867475
 RectTransform:
   m_ObjectHideFlags: 0
@@ -11218,7 +11250,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 110, y: 0}
+  m_AnchoredPosition: {x: -110, y: 0}
   m_SizeDelta: {x: 170, y: 170}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1635639457
@@ -11929,7 +11961,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5737474346770621339, guid: 92df85a879fbeea4eb8a1b840d35e3cd, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 320
+      value: 110
       objectReference: {fileID: 0}
     - target: {fileID: 5737474346770621339, guid: 92df85a879fbeea4eb8a1b840d35e3cd, type: 3}
       propertyPath: m_AnchoredPosition.y
